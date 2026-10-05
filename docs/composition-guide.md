@@ -10,6 +10,38 @@ product, architecture, change, and program can cross those axes; see the
 [scope vocabulary](skill-boundaries.md#scope-vocabulary). Choose skills by the
 decisions needed, regardless of how large the subject sounds.
 
+## Choose the actual work unit
+
+Use the lifecycle to locate work, then choose the skill by the decision or action
+still needed. These rows are entry points, not stages that every change must visit.
+Learning, design, verification, and operational feedback can recur within one slice.
+
+| Work in progress | Start with | Add another lens only when |
+| --- | --- | --- |
+| Decide whether a customer problem merits investment | `product-opportunity-discovery` | Competing opportunities need allocation: `product-opportunity-prioritization` |
+| Understand an existing path | `architecture-surface-mapping` | Structural opportunities need ranking: `architecture-assessment` |
+| Diagnose an unexplained failure or regression | `software-failure-diagnosis` | A supported cause defines an authorized repair: `scoped-change-implementation` |
+| Resolve an accepted change's intended behavior | `software-change-specification` | Meaning or invariants are disputed: `domain-modeling`; consequential user interaction is unsettled: `experience-design-specification` |
+| Choose a technical arrangement | `software-system-design` for interacting responsibilities, state, and execution; `deep-module-design` for one interface or knowledge boundary | A separate deployment, data-authority, or failure-enforcement choice needs `service-boundary-design` |
+| Answer one question by running a disposable artifact | `prototype-to-learn` | Observations expose a missing product, semantic, experience, or technical decision |
+| Deliver a ready behavior change | `scoped-change-implementation` | A missing specialist decision blocks the affected slice; routine code choices stay with the executor |
+| Improve structure while preserving supported behavior | `behavior-preserving-refactoring` | An unresolved interface decision needs `deep-module-design`; changed meaning or support needs a separate behavior-change decision |
+| Challenge a fixed candidate or establish evidence | `specification-review` for artifact integrity; `code-review` for a software diff; `software-verification` for claims and evidence | Consequential architecture assumptions need independent `architecture-risk-evaluation` |
+| Control exposure or transfer existing authority | `controlled-release-design` for exposure; `migration-planning` for movement and retirement | Independently evolving contracts need `software-contract-evolution`; concurrent workstreams need `technical-program-orchestration` |
+| Observe, restore, or learn from operation | `observability-design` for signals and their use; `incident-response-coordination` during a live incident; `incident-learning` after it | Cause is uncertain: `software-failure-diagnosis`; later learning changes one completed design's premises: `retrospective-architecture-review` |
+
+For an agent-assisted delivery slice, keep one primary executor responsible for
+integration, checks, cleanup, and the completion report. Bring specialist advice
+and evidence planning into the work while decisions are still cheap to change,
+without creating a serial handoff chain. This execution role keeps the slice
+coherent; it does not prescribe a one-person team or replace specialist judgment.
+Preserve required review independence and accountable release authority.
+
+Security, capacity, compatibility, operating ownership, and platform concerns can
+arise throughout the lifecycle. Apply their specialist lenses where the question
+arises; the lifecycle position alone does not require them. A small clear change
+can start with its executor and repository checks.
+
 ## Choose an interaction mode
 
 Start with the lightest mode that can answer the request:

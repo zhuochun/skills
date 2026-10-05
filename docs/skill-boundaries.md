@@ -74,7 +74,12 @@ repository count, or team count.
 
 ## The relationship model
 
-The skills form a directed graph. A downstream skill consumes an upstream artifact only when the decision warrants it.
+The graph shows common relationships between current owners, not a required
+sequence or a complete route inventory. A downstream skill consumes an upstream
+result only when its decision needs it. Journey tracing belongs to
+`architecture-surface-mapping`; verification strategy and execution belong to
+`software-verification`; prospective measurement and operational audit belong to
+`observability-design`.
 
 ```mermaid
 flowchart LR
@@ -84,10 +89,10 @@ flowchart LR
     RS -.-> TGC["Technical growth coaching"]
 
     PD["Product opportunity discovery"] <--> PP["Product opportunity prioritization"]
-    PD -.-> JNY["End-to-end journey trace"]
+    PD -.-> SM
     PD <--> PTL["Prototype to learn"]
     PD --> DM["Domain modeling"]
-    JNY <--> DM
+    SM <--> DM
     DM <--> PTL
     PD -.-> OD["Observability design"]
     PD -.-> CR["Controlled release design"]
@@ -95,11 +100,23 @@ flowchart LR
     PP --> SPEC["Software change specification"]
     PP --> SCI["Scoped change implementation"]
 
-    SM["Architecture surface mapping"] --> DM["Domain modeling"]
-    SM <--> JNY
+    SM["Architecture surface mapping"]
     SM --> SB["Service boundary design"]
     SM --> MD["Deep module design"]
     SM --> OD["Observability design"]
+
+    PD -.-> UX["Experience design specification"]
+    UX <--> PTL
+    UX --> SPEC
+    SPEC -.-> SSD["Software system design"]
+    SM -.-> SSD
+    SSD -.-> DM
+    SSD -.-> SB
+    SSD -.-> MD
+    SSD -.-> SEC["Software security design"]
+    SSD -.-> AR
+    SSD --> SCI
+    SEC --> SPEC
 
     DM --> SB
     SB --> MD["Deep module design"]
@@ -125,52 +142,50 @@ flowchart LR
     CE --> SPEC
     CE --> HR["Migration planning"]
     CE --> OD
-    CE --> VS
+    CE --> VER
     CE --> SCI
     DF --> HR["Migration planning"]
     MD --> OD
     SB --> OD
     MD --> CR["Controlled release design"]
-    MD --> VS["Verification strategy design"]
+    MD --> VER["Software verification"]
     MD --> SCI["Scoped change implementation"]
     MD --> BPR["Behavior-preserving refactoring"]
     MD <--> PTL
-    JNY -.-> PTL
+    SM -.-> PTL
     PTL -.-> SPEC
     PTL -.-> SCI
     HR -.-> CR
     HR --> OD
-    HR --> VS
+    HR --> VER
     CR --> SCI
     OD --> SCI
     HR --> SCI
     TP -.-> HR
     TP -.-> CR
     TP -.-> OD
-    TP -.-> VS
+    TP -.-> VER
     TP -.-> SPEC
     SPEC -.-> SPR["Specification review"]
     SPR -.-> SPEC
-    SPEC --> VS
+    SPEC --> VER
     SPEC --> SCI
     TP --> SCI
     SFD -.-> SPEC
     SFD["Software failure diagnosis"] --> SCI
     SCI --> SCR["Code review"]
     BPR --> SCR
-    VS --> VE["Verification execution"]
-    SCI --> VE
-    BPR --> VE
+    SCI --> VER
+    BPR --> VER
     SCR --> DEC["Accountable promotion or cutover"]
-    VE --> DEC
-    DEC --> OF["Operational feedback audit"]
-    OF -.-> OD
+    VER --> DEC
+    DEC --> OD
 
     IRC["Incident response coordination"] -.-> SFD
     IRC --> IL["Incident learning"]
-    OF --> IL["Incident learning"]
+    OD --> IL["Incident learning"]
     IL --> OD
-    IL --> VS
+    IL --> VER
     IL --> CAP
     IL --> OWN
     IL --> CR
