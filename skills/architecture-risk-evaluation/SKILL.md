@@ -28,7 +28,12 @@ Expose the decisions and assumptions controlling important outcomes. Produce ris
 6. **Trace scenarios.** Follow each high-priority scenario through modules, services, connectors, processes, data, infrastructure, controls, teams, and operational procedures.
 7. **Identify findings.** Record risks, non-risks, sensitivity points, tradeoff points, assumptions, and unknowns. Explain which architectural parameter controls the response.
 8. **Compare options.** Weight consequences by current drivers; use rough models or prototypes to eliminate implausible options cheaply.
-9. **Plan evidence and decisions.** Define needed tests, experiments, measurements, rollout evidence, and operational signals. Record consequential decisions and accepted consequences.
+9. **Plan evidence and decisions.** Name evidence that could falsify material scenario judgments and assign evidence owners. Record consequential decisions and accepted consequences.
+
+Route unresolved methods and oracles to `software-verification`, deployed signal
+semantics to `observability-design`, and exposure controls to `controlled-release-design`.
+Reuse sufficient accepted contracts without repeating their design. An evidence
+plan does not establish an executed result or authorize release.
 
 ## Classify findings
 
