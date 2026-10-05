@@ -20,6 +20,18 @@ Use these prompts proportionately. They support a design decision; they are not 
 
 Create alternatives that move the knowledge boundary or change the interface strategy—not only names. Include the current shape.
 
+When alternatives remain too abstract to compare, sketch the same representative
+caller operation through each candidate. Keep behavior and compatibility commitments
+fixed so a smaller interface cannot win by dropping obligations. For each sketch,
+show what the caller knows, what the module owns, and which dependency or lifecycle
+semantics cross the seam.
+
+Explore materially different ownership or interface strategies: hide more
+coordination, simplify the common caller, or keep independently varying behavior
+composable. Compare against the current shape using the dimensions below.
+Do not force a fixed candidate count, parallel agents, or a separate design artifact.
+Retain the current boundary when an alternative cannot justify its adoption cost.
+
 | Dimension | Current shape | Deep capability interface | Composable exchange interface | Other candidate |
 | --- | --- | --- | --- | --- |
 | Hidden decision and owner | | | | |
