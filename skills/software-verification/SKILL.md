@@ -8,6 +8,9 @@ description: Design or execute risk-proportionate software verification by bindi
 Own the claim-to-evidence lifecycle without changing acceptance criteria after
 results are visible. Verification can guide execution or challenge a completed
 candidate; it does not approve release, cutover, risk, or support policy.
+Testing is one verification method. Routine test writing and feedback may stay
+with the implementation owner; use this skill for missing evidence strategy,
+disputed coverage or oracles, fixed-claim execution, or an independent verdict.
 
 ## Select the mode and independence
 
@@ -68,7 +71,9 @@ unavailable, report the narrower tested result and unverified runtime claim.
    assumptions.
 4. **Choose falsifying evidence.** Select the cheapest credible method that can
    disprove each claim. Add layers only for distinct uncertainty or justified
-   defense in depth. When runtime evidence is selected, consume named
+   defense in depth. For tests, distinguish exercised level, concern, and
+   execution suite; broader scope does not supersede a failed narrow invariant.
+   When runtime evidence is selected, consume named
    `observability-design` signal contracts and define falsification and limits
    without recreating their population, window, missing-data, navigation, or
    routing semantics.
@@ -80,11 +85,13 @@ unavailable, report the narrower tested result and unverified runtime claim.
    coherent human labels and held-out cases while preserving genuine unknowns.
 6. **Sequence and own the portfolio.** Put fast deterministic feedback early;
    reserve expensive, risky, or production-like evidence for claims that need
-   it. Name execution point, evidence owner, location, and remaining gaps.
+   it. Select the smallest credible set for iteration while preserving required
+   gates. Name execution point, evidence owner, location, and remaining gaps.
 
 Read the relevant section of [references/evidence-portfolio.md](references/evidence-portfolio.md)
 when method, oracle, coverage, fidelity, or independence is missing or suspect,
-or a durable strategy matrix is needed. A fixed sufficient contract proceeds to
+test classification or suite scope needs design, or a durable strategy matrix
+is needed. A fixed sufficient contract proceeds to
 execution without a new method survey merely because it crosses a boundary.
 Preserve required calibration, negative controls, and fresh evidence obligations.
 For agent or tool-system evaluation, use the reference's **Agent and tool-using
@@ -125,7 +132,7 @@ sufficient merely because its positive output cases pass.
 
 Read [references/evidence-execution.md](references/evidence-execution.md) when
 execution needs a durable ledger, attempt or counterexample record, non-obvious
-method-boundary prompts, or independence calibration.
+method-boundary prompts, reviewable expectations, or independence calibration.
 
 ## Quality gates
 

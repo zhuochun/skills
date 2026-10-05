@@ -1,5 +1,56 @@
 # Software Verification Evidence Portfolio
 
+## Testing levels, concerns, and suites
+
+Classify tests by the boundary they exercise, not their runner, language,
+duration, or number of assertions. Preserve local terminology when its meaning
+is explicit; do not impose a new taxonomy on a sufficient existing contract.
+
+| Dimension | Meaning | Typical distinctions |
+| --- | --- | --- |
+| Level | Scope of the exercised software | Unit: one cohesive behavior or module; component: one bounded part with controlled collaborators; integration: communication between parts; system: the declared complete system through supported interfaces |
+| Concern | Property being checked | Functional behavior, interface contracts, UI interaction, visual output, accessibility, security, performance, persistence, recovery |
+| Execution suite | Selection for a purpose or run point | Targeted iteration, coherent change, integration gate, release |
+
+A unit need not be one class. Component and integration checks may share a
+local selection, but record their actual dependencies and boundaries. A short
+browser test against the complete system remains a system test. An E2E test
+exercises a complete journey across declared ends; state excluded systems and
+controlled substitutes rather than implying an unlimited production chain.
+Contract testing checks interface semantics and compatibility; its exercised
+level depends on the selected boundary. UI and UX are not testing levels.
+
+Acceptance testing evaluates agreed user needs and acceptance criteria; it may
+reuse evidence from several levels. Automated acceptance checks, owner acceptance
+of disputed expectations, and release authority remain distinct.
+
+Use complementary boundaries rather than a mandatory ladder. Focused checks
+protect rules and localize failures; broader checks expose composition and
+deployment assumptions. A system pass does not replace a failed unit invariant.
+Select broad journeys for risks narrower checks cannot credibly exercise.
+
+## Feedback selection and coverage maintenance
+
+- Choose the smallest credible set for the changed claim during iteration.
+  Expand for affected shared behavior, dependencies, and required gates. If
+  impact is uncertain, broaden selection or report an unresolved gap; a targeted
+  pass establishes only the selected scope.
+- Reuse existing test names, tags, commands, and CI records. Add selection
+  machinery only when repeated work justifies it. Preserve complete required
+  inventories and failure propagation when adding faster entry points.
+- Set feedback budgets for the work context. Measure setup/build cost separately
+  from execution when it changes the decision. Improve isolation, fixtures,
+  synchronization, or valid reuse instead of removing consequential assertions
+  to meet a budget. Speed and meaningful failure detection are separate claims.
+- Keep durable checks on stable behavior and supported contracts. Name cases
+  and representative inputs so a failure identifies the contradicted claim.
+  Hide incidental driver mechanics only where doing so improves readability;
+  keep critical transitions and assertions inspectable.
+- When coverage moves to a smaller seam, trace each retained obligation to
+  matching executed evidence before retiring its former check. Retain broader
+  cases for distinct integration or journey risks. Route production-code seam
+  changes and structural implementation to their existing owners.
+
 ## Method selection
 
 | Evidence method | Strongest use | Common boundary |
@@ -7,6 +58,7 @@
 | Static analysis and types | Structural and interface properties, including resolved dependency direction, cycles, and access boundaries | Resolution and discovery scope; runtime behavior and semantic intent |
 | Unit tests | Fast deterministic behavior of one module | Real integration, deployment, and partial failure |
 | Integration/component tests | Adapter and dependency behavior | Full consumer estate and production topology |
+| System tests and E2E journeys | Complete-system behavior and representative cross-boundary composition | Excluded dependencies, rare paths, and unexercised environments or failures |
 | Contract/compatibility tests | Producer-consumer semantics and version combinations | Emergent multi-service behavior |
 | Characterization tests | Preserve observed legacy behavior while opening a seam | Whether old behavior is desirable or complete |
 | Property-based tests | Generated input spaces with explicit invariants | Properties not encoded in the oracle |
