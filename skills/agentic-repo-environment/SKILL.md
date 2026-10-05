@@ -191,19 +191,6 @@ freeze pre-change claims, exercised and omitted scope, skips, and exit semantics
 pre/post scope delta. Use a fixed negative control or independent evidence; the changed
 control cannot certify itself.
 
-### Go source work
-
-When a representative task writes or changes Go code, make formatting, linting, and static
-analysis required parts of the same stable local verification path used by CI. Format with
-`gofmt` (or an accepted stricter formatter); pin the lint tool and its configuration, and
-include idiomatic/static checks plus `go vet`. Run focused tests while editing and the
-repository's broader Go tests and build before handoff, adding race checks where supported.
-Run formatters before reviewing the diff, and fail verification when source is not formatted.
-Resolve findings in the changed scope; do not hide them with broad exclusions or treat a
-green formatter as proof that dense logic is easy to understand. Inspect changed code for
-unclear names, ignored errors, and nested or oversized responsibilities, routing structural
-redesign to its owner when it exceeds the bounded task.
-
 ## Quality gates
 
 - Bootstrap produces an accepted or safely reversible walking skeleton; renewal intake is
