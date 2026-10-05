@@ -16,7 +16,19 @@ Reduce uncertainty about the customer, problem, behavior, value mechanism, and s
 - Preserve the existing strategy, product outcome, and mandatory constraints as inputs. Surface their absence or conflict instead of inventing strategy through a discovery exercise.
 - For `discuss`, `review`, `assess`, `design`, or `plan`, stay read-only and return the discovery decision and next learning move.
 
-## Discovery workflow
+## Choose execution depth
+
+For a narrow customer-context, feasibility, or evidence-interpretation question,
+use a compact pass. Frame the question, examine relevant evidence and counterevidence,
+and return its limits, a conditional disposition, and the next useful probe if needed.
+Compare alternatives when a solution choice is at issue. Do not require an
+opportunity tree, hypothesis keys, or an experiment plan for an inline answer.
+
+Use the full workflow when commitment, conflicting evidence, experiment design,
+or reuse requires a broader opportunity model or evidence contract. Apply the
+relevant steps; an advisory result does not require building or running a probe.
+
+## Full discovery workflow
 
 1. **Frame the decision.** State customer and business outcome, product boundary, audience and circumstance, decision, runway, cost of error, current commitment, owner, and deliberate exclusions.
 2. **Recover evidence for the question.** Start from supplied evidence, constraints, prior decisions, and the current customer uncertainty. Use a provisional opportunity or competing hypotheses to select further observation, interviews, support, analytics, experiments, market evidence, or abandoned attempts. Seek counterevidence; stop collecting when another source cannot change the disposition, confidence, or next learning move. Distinguish observation, preference, behavioral measure, inference, and unknown; preserve contradictions, sampling limits, and freshness.
@@ -56,8 +68,8 @@ Keep the discovery state in the team's existing product, research, or decision s
 - Decision, outcome, boundary, audience, and owner are explicit; solutions remain separate from opportunity and genuine constraints.
 - Context, preference, behavior, prevalence, inference, assumptions, and counterevidence remain distinct.
 - Comparisons use real alternatives; the method tests the named uncertainty and preserves its mechanism.
-- Metrics define population, behavior, denominator, window, gaps, and decision use.
-- Success, disconfirmation, inconclusive results, safety stops, and limits precede execution.
+- When using metrics, define population, behavior, denominator, window, gaps, and decision use.
+- For a planned or executed probe, fix success, disconfirmation, inconclusive results, safety stops, and limits before execution.
 - Disposition follows evidence without inventing certainty or delivery authority.
 
 ## Reject discovery theater
@@ -69,4 +81,5 @@ Keep the discovery state in the team's existing product, research, or decision s
 
 ## Completion
 
-Return the decision frame, evidence inventory and limitations, opportunity model, named hypotheses, alternative solutions, next learning test or executed result, evidence-based disposition, unresolved uncertainty, and routed follow-up. Make clear whether the work is opportunity discovery, solution comparison, experiment design, evidence interpretation, or an investment-readiness recommendation.
+Return the decision frame, evidence and limits, disposition, and any needed next probe or owner. For the full workflow, add the relevant opportunity model, hypotheses, alternatives, learning test or result, unresolved uncertainty, and routed follow-up.
+Make clear whether the work is opportunity discovery, solution comparison, experiment design, evidence interpretation, or an investment-readiness recommendation.

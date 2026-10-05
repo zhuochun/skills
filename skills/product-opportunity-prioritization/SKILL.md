@@ -31,7 +31,7 @@ Allocate scarce product attention and capacity through inspectable judgment. Pri
 
 ## Keep prioritization and discovery connected
 
-Discovery tests opportunities and solutions; prioritization allocates attention among sufficiently framed bets. Fund discovery for material uncertainty and reopen priority when evidence reframes the opportunity. Cite `DSC-*` hypotheses with labels, links, and limits in the existing surface; require no handoff artifact.
+Discovery tests opportunities and solutions; prioritization allocates attention among sufficiently framed bets. Fund discovery for material uncertainty and reopen priority when evidence reframes the opportunity. Preserve supplied hypothesis keys and labels. Cite evidence links and limits in the existing surface; require no handoff artifact.
 
 ## Quality gates
 
