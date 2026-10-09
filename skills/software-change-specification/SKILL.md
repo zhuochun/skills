@@ -31,12 +31,21 @@ Turn an intended change into a reviewable behavioral contract an implementer can
 1. **Frame the decision.** State outcome, urgency, request and decision authority, users/callers, environment, obligation, and consequence. Separate accepted direction from implementation permission.
 2. **Recover current behavior.** Trace the relevant user or caller path through inputs, decisions, state, effects, outputs, contracts, and operating controls. Distinguish documented intent, observed behavior, supported behavior, accidental behavior, and unknown behavior. Do not let the requested solution become the only description of the problem.
 3. **Separate requirement from solution.** Classify each material statement as desired outcome or behavior, hard constraint, accepted design decision, proposed implementation, or open question. Preserve mandated implementation constraints with their source and rationale; reopen unverified prescriptions as options. Do not promote a proposed baseline, familiar pattern, or agent recommendation into the change contract unless the accountable owner has accepted it. Do not demote behavior that the accountable owner explicitly accepted because repository evidence exposes an implementation consequence. Keep the accepted behavior confirmed and route only a genuinely uncovered decision.
+   Preserve why the requested mechanism is expected to achieve the outcome and
+   the evidence or assumption behind that connection. When a workaround,
+   limitation, or unexpected cost weakens it, expose the affected decision
+   rather than treating a reasonable request as either infallible or invalid.
 4. **Map affected surfaces.** Name relevant journey, entry points, domain decisions, state authority, data lifecycle, consumers, contracts, permissions, dependencies, trust or tenant boundaries, attacker-controlled inputs, protected effects, failure/recovery, telemetry, release controls, and owners. Record confidence; omit irrelevant fields.
    When the change involves UX, apply the experience-design composition below
    before finalizing dependent behavior or readiness. UX includes changes to
    user-facing concepts, flows, information hierarchy, interaction states,
    feedback, access, or platform continuity, even without a new screen.
 5. **Probe with examples.** Start with positive and negative cases, then vary boundaries, order, identity, timing, retries, failures, permissions, direct entry points, and unsafe defaults. Collect disagreeing roles independently. Treat scenarios as probes until an owner resolves the rule; retain only representative acceptance cases. When credible abuse paths or security controls remain undecided, route them to `software-security-design` instead of inventing threat or control policy.
+   Where the mechanism's fit is uncertain, include a case where it behaves as
+   requested but the intended outcome remains unmet. Recover relevant data
+   bounds, demand, and user-visible quality targets with their evidence;
+   label missing bounds instead of inferring scale from repository size.
+   Keep sizing methods and capacity decisions with their specialist owners.
 6. **Define the change contract.** State confirmed desired behavior, preserved behavior, invariants, validation and authorization rules, state transitions and authority, effects, error and failure semantics, compatibility expectations, quality constraints, recovery expectations, and explicit non-goals. Preserve accepted `SEC-*` requirements, enforcement boundaries, secure defaults, and exception behavior from `software-security-design`. Where an owning decision is unresolved, state the obligation and conditional alternatives without selecting one; keep dependent claims conditional. Describe what must be true without prescribing file edits, service ownership, protocol shape, migration policy, or implementation choreography.
 7. **Bound delivery.** Identify the smallest useful end-to-end slice and independent follow-ons. Name prerequisites and cross-slice invariants; route workstream steering to `technical-program-orchestration` and replacement-state movement to `migration-planning`.
 8. **Name acceptance claims.** Give each consequential claim a stable key and plain-language label, such as `CHG-refund-once — One approved refund produces at most one transfer`. State the behavior and representative conditions that make the claim meaningful. Do not select test methods, environments, or production signals here; route those to `software-verification` and `observability-design`.
@@ -52,8 +61,9 @@ choosing a compact result alone does not require the reference.
 ## Compose without taking over
 
 - Consume accepted scope, claims, evidence, and the current question. Preserve
-  meaning, reopen only contradictions or blockers, and return the contract and
-  readiness delta to the active task.
+  meaning and reopen only the decision affected by contradictory evidence,
+  weakened outcome or operating fit, or a blocker. Return the contract and
+  readiness delta; a proposed revision does not supersede accepted behavior.
 - Send a fixed consequential candidate to `specification-review` for independent
   ambiguity, contradiction, loophole, and readiness judgment. Apply accepted
   repairs here; the reviewer does not rewrite or settle routed decisions.

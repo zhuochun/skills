@@ -479,7 +479,20 @@ Use `observability-design` outside the urgent command loop to evaluate whether t
 
 The agent supports a human incident commander by default. It may maintain the operational picture, draft updates, detect conflicts, and coordinate within explicit delegation; consequential production actions, customer commitments, risk acceptance, and incident closure require accountable authorization or a pre-approved bounded runbook.
 
+Implementation also checks whether the approach fits the intended outcome and
+the affected path's workload. A newly discovered workaround, limitation, or
+resource cost can reopen the smallest affected decision even when the literal
+ticket is executable. Specification preserves the outcome, the mechanism's
+rationale, relevant operating constraints, and any proposed contract revision.
+Implementation can choose suitable alternatives within accepted authority;
+changing accepted behavior or a mandated design remains an owner decision.
+Use `decision-facilitation` only for consequential or contested tradeoffs.
+Routine sizing stays with implementation; consequential capacity decisions
+belong to `service-capacity-engineering`, and verification methods to
+`software-verification`. A small bounded operation needs no mandatory capacity
+plan, and repository size does not establish runtime demand.
 ### Specification review, change review, and software verification
+
 
 Use `specification-review` before downstream use to challenge a fixed
 specification, RFC, requirements set, behavioral contract, or decision-bearing
