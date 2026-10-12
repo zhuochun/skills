@@ -6,6 +6,15 @@ For the distinction between subject, decision lens, and coordination unit, see
 the [scope vocabulary](skill-boundaries.md#scope-vocabulary).
 
 ```text
+Use $autonomous-delivery: go fix the duplicate-save bug in this repository.
+Discover the cause, check which specialist judgments the actual change needs,
+apply or reuse sufficient results, and integrate them into implementation and
+verification through the save path. Continue on routine reversible choices and give
+me a debrief for post-review. Pause only affected work for an unaccepted domain
+concept, consequential schema decision, risk, or action outside existing authority.
+```
+
+```text
 Use $software-system-design to design resumable document imports in our existing
 application. Inspect the current path and preserve accepted behavior. Propose how
 request handling, durable progress, background execution, and applied effects work

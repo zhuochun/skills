@@ -3,6 +3,7 @@ agentic-repo-environment
 architecture-assessment
 architecture-risk-evaluation
 architecture-surface-mapping
+autonomous-delivery
 behavior-preserving-refactoring
 code-review
 controlled-release-design

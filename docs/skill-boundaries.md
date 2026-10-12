@@ -7,6 +7,26 @@ production from evaluation. For common multi-skill routes, see the
 Each skill has a defined scope and authority; a broad request does not expand
 them. Independent evaluation requires more than the producer's confidence.
 
+## Autonomous delivery and specialist ownership
+
+`autonomous-delivery` owns the primary executor's continuity for one authorized
+change, including discovery, routing, integration, repair, verification, and
+the debrief. It checks material specialist triggers before dependent work and
+closure, integrating applied or sufficient reused results into the change.
+Specialist skills retain their decisions and evidence contracts;
+the executor reads and applies needed workflows rather than treating a route
+as completed work. `scoped-change-implementation` owns ready behavior changes,
+while `technical-program-orchestration` owns shared steering only when concurrent
+or interdependent workstreams need it. A small fix needs neither program
+machinery nor separate lifecycle documents.
+
+Routine reversible choices proceed within accepted intent and authority.
+Consequential meaning, schema, policy, compatibility, or architecture decisions
+remain with the accountable owner when not already accepted. Prepare concrete
+proposals and isolated evidence before pausing the dependent action; continue
+safe independent work. Post-review does not authorize prior irreversible effects
+or replace required independent evaluation, release controls, or cutover authority.
+
 ## Scope vocabulary
 
 Do not force module, codebase, service, platform, product, change, and program
@@ -463,6 +483,19 @@ unnecessary coupling, competing owners, and unrelated changes, while completing
 the ownership and cleanup the behavior requires. Diff size alone does not
 measure that focus.
 
+Implementation also checks whether the approach fits the intended outcome and
+the affected path's workload. A newly discovered workaround, limitation, or
+resource cost can reopen the smallest affected decision even when the literal
+ticket is executable. Specification preserves the outcome, the mechanism's
+rationale, relevant operating constraints, and any proposed contract revision.
+Implementation can choose suitable alternatives within accepted authority;
+changing accepted behavior or a mandated design remains an owner decision.
+Use `decision-facilitation` only for consequential or contested tradeoffs.
+Routine sizing stays with implementation; consequential capacity decisions
+belong to `service-capacity-engineering`, and verification methods to
+`software-verification`. A small bounded operation needs no mandatory capacity
+plan, and repository size does not establish runtime demand.
+
 ### Failure diagnosis versus repair
 
 Use `software-failure-diagnosis` while the cause of a bug, regression, intermittent failure, or performance degradation remains uncertain. It owns symptom preservation, evidence loops, competing hypotheses, causal explanation, and the smallest faithful reproduction or observation recipe. It defaults to read-only diagnosis.
@@ -479,20 +512,7 @@ Use `observability-design` outside the urgent command loop to evaluate whether t
 
 The agent supports a human incident commander by default. It may maintain the operational picture, draft updates, detect conflicts, and coordinate within explicit delegation; consequential production actions, customer commitments, risk acceptance, and incident closure require accountable authorization or a pre-approved bounded runbook.
 
-Implementation also checks whether the approach fits the intended outcome and
-the affected path's workload. A newly discovered workaround, limitation, or
-resource cost can reopen the smallest affected decision even when the literal
-ticket is executable. Specification preserves the outcome, the mechanism's
-rationale, relevant operating constraints, and any proposed contract revision.
-Implementation can choose suitable alternatives within accepted authority;
-changing accepted behavior or a mandated design remains an owner decision.
-Use `decision-facilitation` only for consequential or contested tradeoffs.
-Routine sizing stays with implementation; consequential capacity decisions
-belong to `service-capacity-engineering`, and verification methods to
-`software-verification`. A small bounded operation needs no mandatory capacity
-plan, and repository size does not establish runtime demand.
 ### Specification review, change review, and software verification
-
 
 Use `specification-review` before downstream use to challenge a fixed
 specification, RFC, requirements set, behavioral contract, or decision-bearing
