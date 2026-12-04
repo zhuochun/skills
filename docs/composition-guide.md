@@ -328,18 +328,54 @@ Do not remove the old contract because a deadline elapsed or current telemetry i
 
 ### Inheriting a brownfield service
 
+Start with the **Inherited service** and **Ownership handover** paths in
+[Architecture Surface Mapping](../skills/architecture-surface-mapping/references/architecture-surface-map.md#fast-paths).
+Build two linked artifacts for the handover decision.
+
+- **Feature catalog or map.** Use one row per capability. Record the consumer
+  and promised outcome, trigger and entry point, main runtime and data path,
+  dependencies, owner, and current status with dated evidence. Reconcile the
+  handover inventory with deployed routes, jobs, subscriptions, flags, older
+  consumers, historical data paths, and manual procedures as applicable.
+  Mark where use, reachability, or ownership remains unknown. Include low-frequency
+  and compatibility paths even when ordinary traffic does not exercise them.
+- **Handover risk list.** Link each item to a feature or shared dependency.
+  Record the triggering condition, affected consumers or outcomes, detection
+  and recovery, available evidence, and what remains to confirm. Give each
+  consequential item a person or team to ask or a specific check to run, and
+  name the handover decision that the answer could change.
+
+Walk through features in depth when a broken promise would have material
+consequences, a path crosses a trust boundary or creates a durable or external
+effect, or failure would be hard to detect or recover from. Use the cross-view
+journey to compare the outgoing team's description with available evidence
+from code, deployed configuration, or observed runs. Follow the trigger
+through visible completion and inspect the failure, retry, or manual recovery
+branches that matter for that feature.
+
 ```text
-architecture-surface-mapping
-  -> domain-modeling, service-boundary-design, or deep-module-design for the discovered problem
-  -> software-verification for characterization and change claims
-  -> software-failure-diagnosis when an observed failure is still unexplained
-  -> behavior-preserving-refactoring for an authorized structure-only repair
-  -> design mode of observability-design when prospective evidence is missing
-  -> audit mode of observability-design when the live response loop needs evaluation
-  -> controlled-release-design before the first consequential feature rollout
+architecture-surface-mapping for the inventory and selected journeys
+  -> architecture-risk-evaluation for consequential change, failure, and recovery scenarios
+  -> software-security-design when the mapped trust boundaries or controls raise
+     a material security design decision
+  -> software-verification for consequential claims that need evidence
 ```
 
-Orientation should stop once the immediate decision can move into focused work. It need not document the entire service.
+For an annual export still scheduled for legacy tenants, check the last
+eligible run and evidence of delivery. Ask the outgoing team how they would
+detect a missed run, who can rerun it, and whether a rerun can send duplicate
+exports. If telemetry covers only the last 30 days, leave annual execution
+unverified until evidence covers an eligible run.
+
+Stop the initial pass when the team can explain the mapped capabilities and
+has a confirmation or verification action for each material open risk. Route
+observed, unexplained failures to `software-failure-diagnosis`. Use the audit
+mode of `observability-design` to evaluate the live response loop, or its design
+mode when future signals need to be defined. Route unresolved business meaning
+or structural decisions to `domain-modeling`, `service-boundary-design`, or
+`deep-module-design` as applicable. Use `behavior-preserving-refactoring` for
+authorized structure-only repair and `controlled-release-design` before the
+first consequential feature rollout.
 
 ### Existing software scope with recurring structural friction
 
