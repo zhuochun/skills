@@ -1,6 +1,6 @@
 # Retrospective architecture review
 
-Use this reference to reconsider one selected completed design after a material knowledge delta, without turning the reasoning into a user-maintained handoff artifact. For a broad search and ranking of architecture opportunities, use `$architecture-assessment` instead.
+Use this reference to reconsider one selected completed design after a material knowledge delta, without turning the reasoning into a user-maintained handoff artifact. For a broad search and ranking of architecture opportunities, use `$architecture-improvement-assessment` instead.
 
 Use these prompts proportionately to system lifetime, consequence, and available evidence; they are not universal thresholds.
 

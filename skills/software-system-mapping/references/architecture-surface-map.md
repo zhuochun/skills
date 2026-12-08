@@ -107,8 +107,8 @@ Route to:
 - `domain-modeling` for disputed meaning or invariants;
 - `service-boundary-design` for split, merge, data, deployment, or failure boundaries;
 - `deep-module-design` for a selected code seam or interface;
-- `architecture-assessment` for discovering and ranking structural investment opportunities;
-- `software-risk-assessment` for consequential scenario and quality-risk judgment;
+- `architecture-improvement-assessment` for discovering and ranking structural investment opportunities;
+- `software-risk-assessment` to evaluate architecture scenarios or discover latent risks in existing paths, including low-frequency and recovery paths;
 - `controlled-release-design` for flags, cohorts, and exposure control;
 - design mode of `observability-design` for missing prospective telemetry;
 - audit mode of `observability-design` for whether the live operating loop works;

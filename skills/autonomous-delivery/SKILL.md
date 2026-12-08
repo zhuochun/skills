@@ -137,7 +137,7 @@ A sufficient accepted result may satisfy a trigger without rerunning its skill.
 | --- | --- |
 | Unexplained bug, regression, or performance symptom; cause not established by a plausible patch or passing test alone | `software-failure-diagnosis` |
 | Accepted change leaves desired behavior, failure cases, or acceptance claims ambiguous | `software-change-specification` |
-| Existing cross-surface path is unclear | `architecture-surface-mapping` |
+| Existing cross-surface path is unclear | `software-system-mapping` |
 | New or changed business concepts, identity, classifications, invariants, lifecycle, translations, or repeated semantic exceptions | `domain-modeling` |
 | Consequential user flows, interaction states, feedback, access, or recovery remain unsettled | `experience-design-specification` |
 | Responsibilities, state ownership, interfaces, and execution need resolution together | `software-system-design` |

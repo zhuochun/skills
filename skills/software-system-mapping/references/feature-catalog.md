@@ -18,6 +18,9 @@ semantic disputes to `domain-modeling`.
    main path, authoritative state or external effect, critical dependencies,
    and owner. Distinguish implemented, deployed or eligible, recently observed,
    and still supported claims. Cite evidence and contradictions. Mark unknown freshness.
+   Where one feature affects another, link the initiating operation through the
+   event, state change, or call to the downstream feature or consumer outcome.
+   Reuse existing architecture or journey evidence. Mark unverified links.
 5. Report inspected sources and blind spots. Keep unmatched entries visible.
    Age and silence alone cannot establish retirement. Name the next check or
    person for consequential unknowns. Stop once the requested scope is accounted

@@ -48,7 +48,7 @@ Reuse sufficient accepted contracts without repeating their design. An evidence
 plan does not establish an executed result or authorize release.
 
 Route an unexplained symptom to `software-failure-diagnosis`, structural
-investment ranking to `architecture-assessment`, capacity modeling to
+investment ranking to `architecture-improvement-assessment`, capacity modeling to
 `service-capacity-engineering`, and security control design to
 `software-security-design`. For transfer conditions use `service-ownership-design`.
 

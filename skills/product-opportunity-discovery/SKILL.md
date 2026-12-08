@@ -47,7 +47,7 @@ Read [references/experiment-inference.md](references/experiment-inference.md) wh
 ## Compose without losing ownership
 
 - `product-opportunity-prioritization` owns allocation; discovery supplies evidence and reopens weak bets.
-- `architecture-surface-mapping` aligns an accepted or proposed experience path with operational, domain, system, and interface views; discovery retains customer need, value, adoption, and opportunity hypotheses.
+- `software-system-mapping` aligns an accepted or proposed experience path with operational, domain, system, and interface views; discovery retains customer need, value, adoption, and opportunity hypotheses.
 - `prototype-to-learn` builds an authorized disposable software artifact; discovery owns the customer, value, adoption, and solution hypothesis that the artifact informs.
 - `experience-design-specification` owns the reviewable experience proposal,
   including flows, hierarchy, interaction states, and feedback. Discovery keeps

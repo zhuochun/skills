@@ -39,7 +39,7 @@ it available for hands-on learning without treating its code as maintained.
   needs both mechanisms together to evaluate the question.
 
 Route a non-runnable cross-view journey—story, matrix, flowchart, sequence
-diagram, or state trace—to `architecture-surface-mapping`, and other representations
+diagram, or state trace—to `software-system-mapping`, and other representations
 to their design owner. A visual needs hands-on execution to qualify as a prototype.
 
 Route customer need, demand, adoption, value, or experiment design to

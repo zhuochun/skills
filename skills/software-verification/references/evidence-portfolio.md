@@ -108,7 +108,7 @@ Check payload meaning, identifiers, optional or missing fields, ordering, duplic
   not prove state ownership, recovery, or other runtime properties.
 - Show only relationships needed to interpret the claim, reusing existing views.
   Keep untested qualities explicit; broader judgments about structural change
-  and investment remain with `architecture-assessment`.
+  and investment remain with `architecture-improvement-assessment`.
 
 ## Security claim prompts
 

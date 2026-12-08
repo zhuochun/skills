@@ -17,7 +17,7 @@ Install one or more individual skills with
 
 ```sh
 npx skills add zhuochun/skills --list
-npx skills add zhuochun/skills --skill architecture-surface-mapping
+npx skills add zhuochun/skills --skill software-system-mapping
 ```
 
 Add `--global` for a user-scoped installation.
@@ -126,14 +126,14 @@ For a project target, add its existing root:
 
 ```sh
 sh install/install.sh \
-  --skill architecture-surface-mapping \
+  --skill software-system-mapping \
   --target project-agents \
   --project-root /path/to/project
 ```
 
 ```powershell
 .\install\install.ps1 `
-  -Skill architecture-surface-mapping `
+  -Skill software-system-mapping `
   -Target project-agents `
   -ProjectRoot 'D:\path\to\project'
 ```
@@ -194,9 +194,6 @@ sh install/install.sh uninstall \
 The installers do not keep receipts. Package uninstall therefore uses the
 current manifest rather than reconstructing an older installation. An explicit
 dangling link can still be removed when its stored target matches this checkout.
-
-The former `architecture-risk-evaluation` skill is now `software-risk-assessment`.
-Update saved prompts and explicit install selections to use the new name.
 
 After an update renames or retires skills, run Doctor for each installed target.
 Package reinstall does not prune old names; follow the reported explicit-skill

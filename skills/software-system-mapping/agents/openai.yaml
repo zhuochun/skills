@@ -1,0 +1,7 @@
+interface:
+  display_name: "Software System Mapping"
+  short_description: "Map features, architecture, runtime, and journeys"
+  default_prompt: "Use $software-system-mapping to orient me to the critical architecture surfaces, recover a feature catalog, or trace one bounded end-to-end journey, then identify contradictions and the next evidence to gather."
+
+policy:
+  allow_implicit_invocation: true

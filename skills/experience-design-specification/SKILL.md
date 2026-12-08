@@ -105,7 +105,7 @@ design proposal whose choices, evidence, and unresolved dependencies are visible
 - `software-change-specification` owns the broader behavior delta and readiness
   of a bounded software change. It consumes accepted experience decisions;
   neither owner maintains a second copy of the other's authoritative contract.
-- `architecture-surface-mapping` connects the experience to operations, systems,
+- `software-system-mapping` connects the experience to operations, systems,
   data, and owners. This skill proposes the user experience, not that topology.
 - `prototype-to-learn` builds an authorized disposable artifact for a named
   design uncertainty. Supply the question, candidate behavior, and fidelity

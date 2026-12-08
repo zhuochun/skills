@@ -41,7 +41,7 @@ credible learning test. Do not contact customers or build production code.
 ```
 
 ```text
-Use $architecture-surface-mapping to walk me through how an order moves from
+Use $software-system-mapping to walk me through how an order moves from
 customer checkout through merchant acceptance, warehouse fulfillment, carrier
 handoff, and delivery. Recover what the current evidence supports, keep one
 stable step spine across product, operational, domain, system, and interface
@@ -131,7 +131,7 @@ deferred work, and define evidence-timed continue, pivot, or stop reviews.
 ```
 
 ```text
-Use $architecture-surface-mapping to recover a feature catalog for this service.
+Use $software-system-mapping to recover a feature catalog for this service.
 Show unmatched triggers, promised features with missing evidence, and uncertain
 ownership. Walk the most consequential discrepancy through recovery.
 ```
@@ -149,7 +149,7 @@ cover, and what we can investigate later.
 ```
 
 ```text
-Use $architecture-surface-mapping to orient me to this inherited payments service
+Use $software-system-mapping to orient me to this inherited payments service
 before I change refund behavior. Time-box the investigation, trace the refund
 and recovery paths, distinguish observed from declared evidence, and identify
 the next focused review. Do not change anything.
@@ -176,7 +176,7 @@ runtime dependencies, incidents, and on-call ownership. Recommend only.
 ```
 
 ```text
-Use $architecture-assessment to decide which structural improvement deserves
+Use $architecture-improvement-assessment to decide which structural improvement deserves
 investment first across this checkout capability. Declare the included
 services, codebases, data paths, and ownership boundary; compare recurring
 change, defect, runtime, testing, and ownership pressure; rank a small
@@ -184,7 +184,7 @@ portfolio; and stop before focused redesign or implementation.
 ```
 
 ```text
-Use $architecture-assessment in a counterview posture for this fresh-eye
+Use $architecture-improvement-assessment in a counterview posture for this fresh-eye
 portfolio reassessment. Reconsider which structural opportunity deserves
 investment first. Preserve supported behavior and hard constraints, but treat
 the current topology and prior recommendations as candidates rather than

@@ -1,4 +1,4 @@
-# Architecture Assessment Playbook
+# Architecture Improvement Assessment Playbook
 
 ## Scope
 

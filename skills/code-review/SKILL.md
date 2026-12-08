@@ -1,6 +1,6 @@
 ---
 name: code-review
-description: Review a proposed or completed software change against its intent, constraints, supported behavior, evidence, and future change cost without modifying it. Use for working-tree, commit, branch, pull-request, generated-code, migration, or configuration review before merge or release. Route whole-architecture scenarios to software-risk-assessment and portfolio diagnosis to architecture-assessment.
+description: Review a proposed or completed software change against its intent, constraints, supported behavior, evidence, and future change cost without modifying it. Use for working-tree, commit, branch, pull-request, generated-code, migration, or configuration review before merge or release. Route whole-architecture scenarios to software-risk-assessment and portfolio diagnosis to architecture-improvement-assessment.
 ---
 
 # Code Review

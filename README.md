@@ -17,7 +17,7 @@ To install selected skills across supported agents, use `skills.sh`:
 
 ```sh
 npx skills add zhuochun/skills --list
-npx skills add zhuochun/skills --skill architecture-surface-mapping
+npx skills add zhuochun/skills --skill software-system-mapping
 ```
 
 Codex users can add the marketplace below, then install the `bicrement` plugin
@@ -49,7 +49,7 @@ Invoke a directly installed skill by name. Plugin runtimes may add a namespace;
 the Codex plugin uses `$bicrement:skill-name`.
 
 ```text
-Use $architecture-surface-mapping to orient me to this unfamiliar system before I change it.
+Use $software-system-mapping to orient me to this unfamiliar system before I change it.
 Map the critical runtime, data, dependency, observability, and recovery
 surfaces, distinguish confirmed evidence from unknowns, and recommend the next
 probes. Do not modify the repository.
@@ -63,7 +63,7 @@ specialist explicitly.
 | When you need to... | Start with |
 | --- | --- |
 | Determine what several high-trust sources collectively support about a bounded question | [`research-synthesis`](skills/research-synthesis/) |
-| Orient to unfamiliar software before changing or operating it | [`architecture-surface-mapping`](skills/architecture-surface-mapping/) |
+| Orient to unfamiliar software before changing or operating it | [`software-system-mapping`](skills/software-system-mapping/) |
 | Specify an accepted but behaviorally ambiguous software change | [`software-change-specification`](skills/software-change-specification/) |
 | Implement an authorized bounded behavior change | [`scoped-change-implementation`](skills/scoped-change-implementation/) |
 | Improve structure without intentionally changing supported behavior | [`behavior-preserving-refactoring`](skills/behavior-preserving-refactoring/) |

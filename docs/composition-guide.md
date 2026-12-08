@@ -19,7 +19,10 @@ Learning, design, verification, and operational feedback can recur within one sl
 | Work in progress | Start with | Add another lens only when |
 | --- | --- | --- |
 | Decide whether a customer problem merits investment | `product-opportunity-discovery` | Competing opportunities need allocation: `product-opportunity-prioritization` |
-| Understand an existing path | `architecture-surface-mapping` | Structural opportunities need ranking: `architecture-assessment` |
+| Understand what existing software does and how it works | `software-system-mapping` | A failure scenario needs risk judgment with `software-risk-assessment` |
+| Find latent risks or assess a consequential architecture scenario | `software-risk-assessment` | A consequential claim needs `software-verification` |
+| Find and rank structural improvements | `architecture-improvement-assessment` | A selected capability needs end-to-end design with `software-system-design` |
+| Reconsider one completed design after material new learning | `retrospective-architecture-review` | A replacement option has consequential scenarios for `software-risk-assessment` |
 | Diagnose an unexplained failure or regression | `software-failure-diagnosis` | A supported cause defines an authorized repair: `scoped-change-implementation` |
 | Resolve an accepted change's intended behavior | `software-change-specification` | Meaning or invariants are disputed: `domain-modeling`; consequential user interaction is unsettled: `experience-design-specification` |
 | Choose a technical arrangement | `software-system-design` for interacting responsibilities, state, and execution; `deep-module-design` for one interface or knowledge boundary | A separate deployment, data-authority, or failure-enforcement choice needs `service-boundary-design` |
@@ -110,7 +113,7 @@ A fixed consequential proposal may receive
 
 ```text
 research-synthesis for the bounded cross-source question
-  + architecture-surface-mapping when applicability depends on how a current software subject actually works
+  + software-system-mapping when applicability depends on how a current software subject actually works
   -> product-opportunity-discovery for customer opportunity and product-value learning
   -> domain-modeling, software-risk-assessment, or another specialist for subject-matter judgment
   -> decision-facilitation when accountable weighting and closure are still needed
@@ -233,11 +236,11 @@ Keep specifications, plans, ADRs, issues, commits, diffs, and program surfaces c
 
 ```text
 supplied, recovered, expected, or current-versus-expected cross-view journey
-  -> architecture-surface-mapping for one stable scenario spine across experience, operations, domain state, systems, and interfaces
+  -> software-system-mapping for one stable scenario spine across experience, operations, domain state, systems, and interfaces
 customer-only touchpoints, pain, emotion, adoption, need, or value
   -> product-opportunity-discovery directly
   -> domain-modeling when terms, rules, events, states, or invariants are disputed
-  -> broaden architecture-surface-mapping orientation when the current-system path is still missing
+  -> broaden software-system-mapping orientation when the current-system path is still missing
   -> prototype-to-learn only when a runnable artifact is needed
 ```
 
@@ -248,7 +251,7 @@ Keep product, operational, domain, and system views as aligned lanes of one jour
 ```text
 product-opportunity-discovery
   <-> product-opportunity-prioritization when opportunities or bets compete
-  <-> architecture-surface-mapping when one outcome must be aligned across experience, operations, domain state, systems, and interfaces
+  <-> software-system-mapping when one outcome must be aligned across experience, operations, domain state, systems, and interfaces
   <-> prototype-to-learn when a local runnable artifact can retire one behavior, state, UI, or interaction uncertainty
   -> domain-modeling when business meaning, rules, or invariants need design
   -> service-boundary-design and deep-module-design when structure is in question
@@ -329,7 +332,7 @@ Do not remove the old contract because a deadline elapsed or current telemetry i
 ### Inheriting a brownfield service
 
 Start with the **Inherited service** and **Ownership handover** paths in
-[Architecture Surface Mapping](../skills/architecture-surface-mapping/references/architecture-surface-map.md#fast-paths).
+[Software System Mapping](../skills/software-system-mapping/references/architecture-surface-map.md#fast-paths).
 Build two linked artifacts for the handover decision.
 
 - **Feature catalog or map.** Use one row per capability. Record the consumer
@@ -354,7 +357,7 @@ through visible completion and inspect the failure, retry, or manual recovery
 branches that matter for that feature.
 
 ```text
-architecture-surface-mapping for the inventory and selected journeys
+software-system-mapping for the inventory and selected journeys
   -> software-risk-assessment for latent risk discovery and consequential architecture scenarios
   -> software-security-design when the mapped trust boundaries or controls raise
      a material security design decision
@@ -381,8 +384,8 @@ first consequential feature rollout.
 ### Existing software scope with recurring structural friction
 
 ```text
-architecture-assessment
-  -> architecture-surface-mapping, when an unfamiliar module, service, subsystem, or capability needs evidence-ranked orientation
+architecture-improvement-assessment
+  -> software-system-mapping, when an unfamiliar module, service, subsystem, or capability needs evidence-ranked orientation
   -> domain-modeling, for semantic confusion
   -> service-boundary-design, for deployment/data/ownership coupling
   -> deep-module-design, for local structure and interfaces
@@ -396,7 +399,7 @@ Use this route when the decision is which structural opportunity deserves attent
 
 For accepted architecture commitments, start directly with `software-verification`
 to define or run architecture tests, including check-effectiveness controls and
-enforcement evidence. Use `architecture-assessment` when the question is which
+enforcement evidence. Use `architecture-improvement-assessment` when the question is which
 structural costs or drift deserve investment; consume test results without treating
 them as proof of untested qualities.
 
@@ -407,7 +410,7 @@ agentic-repo-environment
   -> choose evidence-first Bootstrap, task-centered Retrofit, or correction-driven Renew
   -> trace grounded representative scenarios from effective AGENTS instructions through minimum sufficient authority, including plausible competing authorities until resolved, commands, focused feedback, and broader evidence
   -> improve document function and retrieval through technical-writing when accepted meaning is fixed
-  -> compose domain-modeling for semantic conflict, architecture-surface-mapping for an unfamiliar path, or architecture-assessment only when several structural opportunities need ranking
+  -> compose domain-modeling for semantic conflict, software-system-mapping for an unfamiliar path, or architecture-improvement-assessment only when several structural opportunities need ranking
   -> use software-verification strategy mode to fix a missing or stale claim-to-evidence contract, then implement or wire the fixed repository-owned artifacts
   -> software-contract-evolution before changing, deprecating, or retiring the semantics of a supported or independently consumed command
   -> skill-creator when repeated local procedure warrants a new or materially revised repo skill
@@ -523,7 +526,7 @@ incident-response-coordination, during an active incident
   -> software-verification for escaped behavior, claim, oracle, or evidence gaps
   -> software-failure-diagnosis for an unresolved technical cause
   -> software-verification for a defined regression or resilience claim
-  -> domain-modeling, architecture-assessment, deep-module-design,
+  -> domain-modeling, architecture-improvement-assessment, deep-module-design,
      or service-boundary-design for focused model or structure gaps
   -> service-capacity-engineering for overload and recovery gaps
   -> controlled-release-design for exposure gaps, or migration-planning for

@@ -117,7 +117,7 @@ For authorized lifecycle work, resolve missing specialist decisions, then resume
 active mode; a route is not completion. Read-only diagnosis ends with its owned result.
 
 - Use `technical-writing` for document function, `domain-modeling` for semantic conflict,
-  `architecture-surface-mapping` for an unfamiliar path, and `software-system-design`
+  `software-system-mapping` for an unfamiliar path, and `software-system-design`
   for unresolved application structure.
 - Use `software-failure-diagnosis` for an unexplained mechanism and `software-verification`
   for an unfixed claim, method, oracle, scope, or independent verdict.

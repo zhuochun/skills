@@ -97,7 +97,7 @@ repository count, or team count.
 The graph shows common relationships between current owners, not a required
 sequence or a complete route inventory. A downstream skill consumes an upstream
 result only when its decision needs it. Journey tracing belongs to
-`architecture-surface-mapping`; verification strategy and execution belong to
+`software-system-mapping`; verification strategy and execution belong to
 `software-verification`; prospective measurement and operational audit belong to
 `observability-design`.
 
@@ -120,7 +120,7 @@ flowchart LR
     PP --> SPEC["Software change specification"]
     PP --> SCI["Scoped change implementation"]
 
-    SM["Architecture surface mapping"]
+    SM["Software system mapping"]
     SM --> SB["Service boundary design"]
     SM --> MD["Deep module design"]
     SM --> OD["Observability design"]
@@ -140,7 +140,7 @@ flowchart LR
 
     DM --> SB
     SB --> MD["Deep module design"]
-    CA["Architecture assessment"] --> DM
+    CA["Architecture improvement assessment"] --> DM
     CA --> SB
     CA --> MD
 
@@ -326,7 +326,7 @@ elsewhere; writing a document does not itself require a continuation record.
 
 ### End-to-end journey tracing, customer journeys, and scenario planning
 
-- `architecture-surface-mapping` owns broad evidence-ranked orientation to
+- `software-system-mapping` owns broad evidence-ranked orientation to
   current software and one bounded evidence-labeled journey spine aligned
   across experience touchpoints, operational work, domain transitions,
   systems, data authority, interfaces, and owners. It may explain a supplied
@@ -398,20 +398,20 @@ the requested end-to-end outcome.
 
 Use `research-synthesis` when the missing artifact is a bounded answer assembled across papers, standards, official guidance, reports, datasets, or other high-trust sources. It owns source strategy, exact claim provenance, comparison, contradiction, applicability, confidence, and the decision to stop or return an inconclusive result. It does not own the customer, architecture, domain, causal, verification, or accountable decision judgment that may consume the brief.
 
-Use `architecture-surface-mapping` when the question is how a declared current software subject actually works. Its primary evidence is the subject's semantics, code, configuration, interfaces, data, runtime, dependencies, change paths, controls, recovery, and ownership. When external evidence and current-system facts both matter, the research synthesis and surface map remain separate inputs to the relevant specialist; neither substitutes for the other.
+Use `software-system-mapping` when the question is how a declared current software subject actually works. Its primary evidence is the subject's semantics, code, configuration, interfaces, data, runtime, dependencies, change paths, controls, recovery, and ownership. When external evidence and current-system facts both matter, the research synthesis and surface map remain separate inputs to the relevant specialist; neither substitutes for the other.
 
 Route direct customer learning to `product-opportunity-discovery`, a concrete unexplained software failure to `software-failure-diagnosis`, local meaning and rules to `domain-modeling`, engineering claim design or execution to `software-verification`, regulated applicability to the accountable domain owner, and accountable weighting or closure to `decision-facilitation`. Capturing or summarizing one source is not cross-source research synthesis unless the user also asks what broader evidence supports; when no repository-native workflow exists, summarize or extract that source directly without research-record machinery.
 
 ### Orientation versus assessment
 
-Use `architecture-surface-mapping` to understand unfamiliar software within a
+Use `software-system-mapping` to understand unfamiliar software within a
 declared module, service, subsystem, platform, codebase, or capability. It traces
 critical workflows, reconciles declared, executable, and observed structure,
 locates controls and owners, and ranks the next probes. It does not evaluate
 architecture fitness, score readiness, prescribe a portfolio, or design the
 target architecture.
 
-Use `architecture-assessment` to diagnose and rank structural improvement opportunities across a declared module, service, subsystem, platform, codebase, capability, or estate scope. Use `software-risk-assessment` to challenge architecture against stakeholder scenarios or discover latent risks in existing software. Mapping owns feature coverage and journey evidence. Service ownership owns transfer conditions. Verification owns methods and results for fixed claims.
+Use `architecture-improvement-assessment` to diagnose and rank structural improvement opportunities across a declared module, service, subsystem, platform, codebase, capability, or estate scope. Use `software-risk-assessment` to challenge architecture against stakeholder scenarios or discover latent risks in existing software. Mapping owns feature coverage and journey evidence. Service ownership owns transfer conditions. Verification owns methods and results for fixed claims.
 
 ### System synthesis and focused boundaries
 
@@ -423,7 +423,7 @@ entry point for unsettled end-to-end technical design, not a mandatory stage for
 every feature or a replacement for the specialist judgments below.
 
 `software-change-specification` owns the behavioral contract; system design consumes
-it without redefining accepted behavior. `architecture-surface-mapping` recovers the
+it without redefining accepted behavior. `software-system-mapping` recovers the
 observed path; system design proposes a path. `software-risk-assessment` independently
 challenges consequential quality claims; a producer's self-check does not replace it.
 
@@ -444,13 +444,13 @@ software-system-design
 
 For existing service sprawl, boundary evidence may expose semantic confusion and route back through domain modeling before the boundary is reconsidered.
 
-### Architecture assessment versus focused design
+### Architecture improvement assessment versus focused design
 
-Use `architecture-assessment` to discover and rank structural problems across a declared existing architecture scope. Use `deep-module-design` for one selected module or interface, and `software-system-design` when the selected capability needs interacting responsibilities, state, and execution designed together. A ready implementation bypasses both.
+Use `architecture-improvement-assessment` to discover and rank structural problems across a declared existing architecture scope. Use `deep-module-design` for one selected module or interface, and `software-system-design` when the selected capability needs interacting responsibilities, state, and execution designed together. A ready implementation bypasses both.
 
 ### Portfolio assessment versus retrospective review
 
-- `architecture-assessment` starts before a redesign target is selected. It compares structural pressures across a declared module, service, subsystem, platform, codebase, capability, or estate scope and ranks which opportunities deserve focused investigation or investment.
+- `architecture-improvement-assessment` starts before a redesign target is selected. It compares structural pressures across a declared module, service, subsystem, platform, codebase, capability, or estate scope and ranks which opportunities deserve focused investigation or investment.
 - `retrospective-architecture-review` starts with one selected completed design and a material knowledge delta from implementation, repeated change, operation, support, or ownership. It recovers durable commitments, compares the current design with materially different alternatives—including a credible lower-complexity option when optional machinery has cost but no demonstrated benefit—and recommends retain, quarantine, prune, reshape, or rebuild without presuming removal.
 
 Route by the decision, not by shared evidence. “Where should we invest in architecture?” belongs to portfolio assessment. “Has what we learned changed the right design for this capability?” belongs to retrospective review. Do not run both as serial general assessments; route a selected portfolio candidate to the focused design skill it needs, and use retrospective review only when accumulated learning creates its distinct decision.
@@ -535,7 +535,7 @@ For architecture testing, design owners supply accepted boundaries and quality
 commitments; `software-verification` owns methods, check-effectiveness controls,
 coverage limits, and evidence verdicts. `agentic-repo-environment` can implement
 fixed repository checks and their local/CI wiring within authorized scope.
-`architecture-assessment` uses those results alongside history and real change
+`architecture-improvement-assessment` uses those results alongside history and real change
 cost to distinguish harmful drift, justified evolution, and unknowns when
 ranking investment. Passing architecture tests do not replace that judgment;
 an assessment is not a prerequisite for implementing already-accepted checks.

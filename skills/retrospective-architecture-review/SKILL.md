@@ -1,6 +1,6 @@
 ---
 name: retrospective-architecture-review
-description: Reconsider one completed software design after implementation, repeated change, operation, incidents, support, or ownership creates a material knowledge delta. Recover commitments, compare alternatives, and recommend retain, quarantine, prune, reshape, or rebuild without modification. Exclude portfolio discovery, routine implementation review, weak first design passes, and already-decided refactors; use architecture-assessment for broad investment ranking.
+description: Reconsider one completed software design after implementation, repeated change, operation, incidents, support, or ownership creates a material knowledge delta. Recover commitments, compare alternatives, and recommend retain, quarantine, prune, reshape, or rebuild without modification. Exclude portfolio discovery, routine implementation review, weak first design passes, and already-decided refactors; use architecture-improvement-assessment for broad investment ranking.
 ---
 
 # Retrospective Architecture Review
@@ -9,7 +9,7 @@ Reconsider one selected design after real work materially changes what is known.
 
 ## Require a material knowledge delta
 
-- Own route selection for one completed design, not portfolio discovery. Use `$architecture-assessment` to rank investment across a wider scope.
+- Own route selection for one completed design, not portfolio discovery. Use `$architecture-improvement-assessment` to rank investment across a wider scope.
 - Establish what implementation, change, production, incidents, support, or ownership revealed that was uncertain during design.
 - Without a material delta, stop or route proposals to `$software-risk-assessment`, implementations to `$code-review`, module questions to `$deep-module-design`, and accepted refactors to `$behavior-preserving-refactoring`.
 - A second context is not automatically independent evaluation; it needs distinct criteria, evidence, and permission to reject.

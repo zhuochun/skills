@@ -1,15 +1,15 @@
 ---
-name: architecture-assessment
-description: Discover and rank architecture improvement opportunities across an existing software scope before one redesign target is selected. Use for portfolio health checks, accumulated architecture drift, fresh-eye reassessment, modernization priorities, fragile hotspots, testing difficulty, or ownership friction. Route one proposal to software-risk-assessment, completed-design learning to retrospective-architecture-review, and architecture testing to software-verification.
+name: architecture-improvement-assessment
+description: Discover and rank architecture improvement opportunities across an existing software scope before one redesign target is selected. Use for portfolio health checks, accumulated architecture drift, fresh-eye reassessment, modernization priorities, fragile hotspots, testing difficulty, or ownership friction. Route scenario and latent risk judgments to software-risk-assessment, completed-design learning to retrospective-architecture-review, and architecture testing to software-verification.
 ---
 
-# Architecture Assessment
+# Architecture Improvement Assessment
 
 Rank what deserves focused architecture investment across a declared existing-software scope. Ground one portfolio in change, defect, test, runtime, data, and ownership evidence; do not redesign the estate or treat unfamiliarity as a defect.
 
 ## Preserve scope and authority
 
-- Own portfolio discovery before target selection. Route one proposed target to `$software-risk-assessment`; route a selected completed design with material later learning to `$retrospective-architecture-review`.
+- Own portfolio discovery before target selection. Route the risk of a proposed target or latent risks in an existing path to `$software-risk-assessment`. Route a selected completed design with material later learning to `$retrospective-architecture-review`.
 - Work read-only until the user selects and authorizes a candidate. Return reports inline or outside the repository unless a tracked artifact is requested.
 - Read applicable repository instructions, decisions, domain and service records, ownership sources, and standards. Preserve unrelated work and sensitive information.
 - Bound the subject by portfolio, value stream, dependency region, or history window; samples do not prove whole-estate coverage.
@@ -40,7 +40,7 @@ Choose a posture only while the decision remains which opportunity deserves inve
 7. **Rank one portfolio.** Classify candidates as strong, worth exploring, or speculative using consequence, reach, frequency, evidence, migration risk, reversibility, coordination, option value, and posture sensitivity. Prefer an enabling move over a broad rewrite; trace posture disagreements to evidence, assumptions, constraints, or migration economics.
 8. **Report and stop.** Lead with the supported ranking or no-investment conclusion and decisive evidence. State posture, delta, prior-decision reconciliation, benefits, risks, migration outline, and uncertainty as applicable. When structure affects rank, include the smallest self-contained text comparison of current and candidate responsibility, state, control, data, or ownership; keep candidates unselected. Ask which candidate to select or explore only when candidates are supported.
 
-Read [references/architecture-assessment.md](references/architecture-assessment.md) only when a formal candidate card, ranking rubric, or durable assessment report is needed.
+Read [references/architecture-improvement-assessment.md](references/architecture-improvement-assessment.md) only when a formal candidate card, ranking rubric, or durable assessment report is needed.
 
 ## Quality gates
 

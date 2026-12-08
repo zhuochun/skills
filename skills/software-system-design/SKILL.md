@@ -99,7 +99,7 @@ needs a deeper trace. Crossing several components alone does not require the ref
   is not independent approval. `software-verification` owns evidence methods and verdicts;
   `prototype-to-learn` owns authorized disposable runnable probes.
 - After design acceptance, keep implementation with `scoped-change-implementation` or
-  `behavior-preserving-refactoring`. Route portfolio ranking to `architecture-assessment` and
+  `behavior-preserving-refactoring`. Route portfolio ranking to `architecture-improvement-assessment` and
   reconsideration of a completed design from later learning to `retrospective-architecture-review`.
 
 ## Quality and completion

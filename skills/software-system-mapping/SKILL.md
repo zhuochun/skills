@@ -1,9 +1,9 @@
 ---
-name: architecture-surface-mapping
-description: Map unfamiliar software across architecture surfaces, recover a feature catalog from business promises and technical entry points, or trace one bounded end-to-end journey across experience, operations, state, systems, and owners. Use when a decision depends on cross-surface relationships or expected and observed paths disagree. Keep simple lookups direct; route architecture judgment, product discovery, and redesign elsewhere.
+name: software-system-mapping
+description: Map how existing software works across features, structure, runtime, and ownership. Use for service orientation, feature inventories, or a bounded end-to-end journey whose path needs tracing or comparison. Reconcile repository and runtime evidence. Keep simple lookups direct. Route risk judgment, product discovery, and design to their owners.
 ---
 
-# Architecture Surface Mapping
+# Software System Mapping
 
 Build the smallest trustworthy map needed for the next decision. The subject may be a module, service, subsystem, platform, codebase, or end-to-end capability; avoid exhaustive documentation.
 
@@ -21,9 +21,9 @@ at catalog depth. Trace representative or consequential journeys as needed.
 For one actor-visible outcome, use the same evidence model across the journey.
 For an existing feature review, start directly with the flow. Compare its
 promise and invariants with recovered behavior through completion or recovery.
-Report discrepancies, disputed expectations, and untested branches. Route
-scenario judgment to `software-risk-assessment` and verification of fixed
-claims to `software-verification`.
+Report discrepancies, disputed expectations, and untested branches. When the
+question concerns feature impact, follow consequential calls, events, and state
+changes to downstream consumers and outcomes. Mark any unverified link.
 
 - Name the mode as **supplied**, **recovered**, **expected**, or **comparison**.
   Expected paths remain proposed unless an accountable source accepted them.
@@ -41,9 +41,8 @@ claims to `software-verification`.
   what participants can observe or do.
 - Route customer need or value to `product-opportunity-discovery`, disputed
   meaning to `domain-modeling`, end-to-end technical design to `software-system-design`,
-  boundary or contract decisions to their design
-  owner, architecture fitness to `software-risk-assessment`, and runnable
-  experiments to `prototype-to-learn`.
+  boundary or contract decisions to their design owner, and runnable experiments
+  to `prototype-to-learn`.
 - Route migration states, authority transfer, and cutover behavior to
   `migration-planning`; leave operating and recovery policy with its
   accountable owner. Do not use one bounded journey to decide
@@ -59,6 +58,9 @@ facilitated walkthrough.
 - Inspect read-only by default. Do not change code, configuration, alerts, ownership, deployments, or production state unless explicitly authorized.
 - Start with the immediate decision and time budget; do not turn a feature check into an unbounded study.
 - Name subject and boundary. Mark surfaces not applicable, unknown, or outside scope instead of forcing a service template.
+- Route consequential scenario judgment and latent risk discovery to
+  `software-risk-assessment`. Route verification of fixed claims to
+  `software-verification`.
 - Label evidence observed, executable, declared, reported, or inferred; record recency and disagreements. Trace ownership and live state to actual authority, not placement or naming.
 - Do not declare the architecture fit, safe, ready, compliant, or transferable from orientation evidence alone. Do not rank improvement investments or propose a redesign before routing focused judgment to its owner.
 
