@@ -131,6 +131,24 @@ deferred work, and define evidence-timed continue, pivot, or stop reviews.
 ```
 
 ```text
+Use $architecture-surface-mapping to recover a feature catalog for this service.
+Show unmatched triggers, promised features with missing evidence, and uncertain
+ownership. Walk the most consequential discrepancy through recovery.
+```
+
+```text
+Use $software-risk-assessment to find latent risks before we inherit billing.
+Which assumptions could fail at the next settlement? Rank the scenarios,
+challenge them with available evidence, and identify the next checks.
+```
+
+```text
+Use $service-ownership-design to prepare our last handover meeting. Identify
+what only the outgoing team can explain or demonstrate, what needs temporary
+cover, and what we can investigate later.
+```
+
+```text
 Use $architecture-surface-mapping to orient me to this inherited payments service
 before I change refund behavior. Time-box the investigation, trace the refund
 and recovery paths, distinguish observed from declared evidence, and identify
@@ -195,7 +213,7 @@ local workstream artifacts into status theater.
 ```
 
 ```text
-Use $architecture-risk-evaluation to challenge this proposed multi-region
+Use $software-risk-assessment to challenge this proposed multi-region
 ledger architecture against correctness, availability, recovery, latency,
 operability, and cost scenarios. Identify evidence needed before a decision.
 ```

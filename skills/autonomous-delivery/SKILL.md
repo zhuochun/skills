@@ -151,7 +151,7 @@ A sufficient accepted result may satisfy a trigger without rerunning its skill.
 | Runtime signal semantics and control visibility | `observability-design` |
 | Consequential or contested tradeoff | `decision-facilitation` |
 | Fixed specification integrity | `specification-review` |
-| Consequential architecture quality assumptions need independent scenario challenge | `architecture-risk-evaluation` |
+| Consequential architecture quality assumptions need independent scenario challenge | `software-risk-assessment` |
 | Material consequence, novelty, uncertainty, or repository policy requires independent diff review | `code-review` |
 | Missing verification methods or independent evidence | `software-verification` |
 | Concurrent workstreams need shared steering | `technical-program-orchestration` |

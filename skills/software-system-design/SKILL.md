@@ -94,7 +94,7 @@ needs a deeper trace. Crossing several components alone does not require the ref
   owns compatibility and retirement policy. Name security and coexistence obligations
   here without inventing those policies. `migration-planning` owns a material transition
   between accepted current and target states; a plausible target is not a migration plan.
-- `architecture-risk-evaluation` independently challenges consequential quality scenarios.
+- `software-risk-assessment` independently challenges consequential quality scenarios.
   Use distinct evaluation when uncertainty or consequence warrants it; self-challenge
   is not independent approval. `software-verification` owns evidence methods and verdicts;
   `prototype-to-learn` owns authorized disposable runnable probes.

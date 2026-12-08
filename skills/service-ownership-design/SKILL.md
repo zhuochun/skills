@@ -1,6 +1,6 @@
 ---
 name: service-ownership-design
-description: Design or assess whether a team and its enabling environment can sustainably own a production service across delivery, operation, support, improvement, and retirement. Use before ownership transfer, expanded full-cycle responsibility, reduced handoffs, on-call change, or review of nominal ownership. Exclude headcount justification, work dumping, and unsafe consolidation of regulated or high-risk duties.
+description: Design or assess whether a team and its enabling environment can sustainably own a production service across delivery, operation, support, improvement, and retirement. Use for handover due diligence, ownership transfer, expanded full-cycle responsibility, reduced handoffs, on-call change, or review of nominal ownership. Exclude headcount justification, work dumping, and unsafe consolidation of regulated or high-risk duties.
 ---
 
 # Service Ownership Design
@@ -13,6 +13,27 @@ Evaluate the operating system around ownership. Responsibility fails when author
 - Include builders, operators, support, security, compliance, data, platform, product, and downstream owners proportionately.
 - Preserve independent review and separation of duties where safety, regulation, fraud risk, or conflicts of interest require them.
 - Treat staffing health and interrupt load as system constraints, not individual commitment problems.
+
+## Handover due diligence
+
+For a bounded transfer question, use the steps below that affect that decision.
+Return the relevant readiness findings and conditions directly. Expand to the
+full model comparison only when the operating model is open.
+
+1. Reuse available feature, risk, incident, and support evidence or inspect
+   the affected duties directly. Identify rare obligations, manual interventions,
+   and dependencies on departing people.
+2. Rank questions by what becomes difficult to recover after departure.
+   Track operational severity separately. Tie each question to evidence,
+   a person or team, and the decision their answer changes.
+3. Identify what the receiving team needs to obtain or demonstrate. Check
+   access, alert routing, authority, and recovery against an actual duty.
+   Distinguish reported practice from demonstrated capability. Request a
+   walkthrough or evidence where needed. Keep credentials out of the record.
+4. Recommend transfer conditions by duty. Identify blockers, temporary cover,
+   escalation, exit evidence, and work that can wait with an owner and revisit
+   trigger. Mark missing owners and unresolved authority. Leave acceptance
+   with the accountable parties. Stop when they can act or the blocker is clear.
 
 ## Readiness workflow
 
@@ -47,4 +68,4 @@ Read [references/service-ownership-readiness.md](references/service-ownership-re
 
 ## Completion
 
-Return the service frame, ownership trace, handoff and authority findings, load and readiness assessment, model comparison, recommendation, prerequisites, transition stages, sustainability signals, retreat conditions, and decision owners.
+For a full ownership assessment, return the service frame, ownership trace, handoff and authority findings, load and readiness assessment, model comparison, recommendation, prerequisites, transition stages, sustainability signals, retreat conditions, and decision owners.

@@ -72,7 +72,7 @@ next use. Find disagreements before they propagate; do not become the author.
    verification strategy and execution to `software-verification`.
 8. **Route specialist judgment.** Keep product value and customer evidence with
    `product-opportunity-discovery`; domain meaning with `domain-modeling`;
-   architecture fitness with `architecture-risk-evaluation`; shared contract
+   architecture fitness with `software-risk-assessment`; shared contract
    compatibility with `software-contract-evolution`; threat, security
    requirement, secure-default, and control-ownership decisions with
    `software-security-design`; and accountable choice closure with

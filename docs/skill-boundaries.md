@@ -144,7 +144,7 @@ flowchart LR
     CA --> SB
     CA --> MD
 
-    PC["Platform capability design"] --> AR["Architecture risk evaluation"]
+    PC["Platform capability design"] --> AR["Software risk assessment"]
     SB --> AR
     MD --> AR
     CAP["Service capacity engineering"] --> AR
@@ -249,7 +249,7 @@ A skill that creates an artifact should not silently certify that artifact. For 
 | Technical document or blog post | Source and domain owners challenge consequential claims; representative readers test whether the artifact performs its declared learning, action, reference, understanding, or argument job |
 | Session handoff | The next agent rechecks freshness and completion against linked canonical state before consequential continuation; the handoff does not certify the artifacts it compresses |
 | Architecture surface map | Source-owner review and focused follow-up; orientation does not certify architecture fitness, readiness, or safety |
-| Domain, service-boundary, module, or platform design | `architecture-risk-evaluation` for consequential quality and operating scenarios |
+| Domain, service-boundary, module, or platform design | `software-risk-assessment` for consequential quality and operating scenarios |
 | Architecture improvement portfolio or selected candidate | Local evidence review, followed by the relevant focused design skill |
 | Architecture option comparison | `decision-facilitation` for accountable weighting and closure |
 | Technical program orchestration state | Accountable outcome owner and integrated delivery evidence; activity and coordinator confidence do not certify the outcome |
@@ -299,7 +299,7 @@ the reader what it means.
 - Artifact integrity does not establish subject-matter correctness. Keep
   customer opportunity and product evidence with `product-opportunity-discovery`,
   domain meaning with `domain-modeling`, architecture fitness with
-  `architecture-risk-evaluation`, contract compatibility with
+  `software-risk-assessment`, contract compatibility with
   `software-contract-evolution`, and accountable closure with
   `decision-facilitation`.
 - A fresh agent supports independence only when it directly inspects the fixed
@@ -411,7 +411,7 @@ locates controls and owners, and ranks the next probes. It does not evaluate
 architecture fitness, score readiness, prescribe a portfolio, or design the
 target architecture.
 
-Use `architecture-assessment` to diagnose and rank structural improvement opportunities across a declared module, service, subsystem, platform, codebase, capability, or estate scope. Use `architecture-risk-evaluation` to challenge a consequential proposal against stakeholder and quality scenarios.
+Use `architecture-assessment` to diagnose and rank structural improvement opportunities across a declared module, service, subsystem, platform, codebase, capability, or estate scope. Use `software-risk-assessment` to challenge architecture against stakeholder scenarios or discover latent risks in existing software. Mapping owns feature coverage and journey evidence. Service ownership owns transfer conditions. Verification owns methods and results for fixed claims.
 
 ### System synthesis and focused boundaries
 
@@ -424,7 +424,7 @@ every feature or a replacement for the specialist judgments below.
 
 `software-change-specification` owns the behavioral contract; system design consumes
 it without redefining accepted behavior. `architecture-surface-mapping` recovers the
-observed path; system design proposes a path. `architecture-risk-evaluation` independently
+observed path; system design proposes a path. `software-risk-assessment` independently
 challenges consequential quality claims; a producer's self-check does not replace it.
 
 - `domain-modeling` owns disputed or materially complex meaning, behavior, invariants, vocabulary, consequential classifications, and bounded contexts. It exposes category exclusions, affected perspectives, and contest or revision authority while leaving legal, privacy, fairness, and safety judgments with accountable owners. It first locates both the requested-surface owner and the preserved semantic or state owner; settled local presentation or technical policy stays with those owners or a compact implementation rather than creating another model.
@@ -554,10 +554,10 @@ Use `migration-planning` after those contract decisions are accepted when consum
 
 ### Architecture risk versus migration planning
 
-Use `architecture-risk-evaluation` to ask whether the proposed target architecture can satisfy important scenarios and quality drivers. Use `migration-planning` only after a target direction exists and its adoption requires material movement of consumers, state, an authoritative traffic path, execution, infrastructure, or authority through controlled transition states, cutover, retireability, and retirement.
+Use `software-risk-assessment` to ask whether the proposed target architecture can satisfy important scenarios and quality drivers. Use `migration-planning` only after a target direction exists and its adoption requires material movement of consumers, state, an authoritative traffic path, execution, infrastructure, or authority through controlled transition states, cutover, retireability, and retirement.
 
 ```text
-architecture-risk-evaluation
+software-risk-assessment
   -> decision-facilitation
   -> migration-planning
   -> co-design verification, observability, and optional controlled release

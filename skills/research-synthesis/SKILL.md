@@ -46,7 +46,7 @@ Use [references/evidence-synthesis-record.md](references/evidence-synthesis-reco
 - `architecture-surface-mapping` owns software orientation; repository inspection is not research synthesis.
 - `product-opportunity-discovery` owns customer context and product hypotheses; literature cannot replace customer evidence.
 - `software-failure-diagnosis` owns causal bug and performance investigation.
-- `architecture-risk-evaluation` owns architecture verdicts; synthesis may supply external evidence.
+- `software-risk-assessment` owns architecture verdicts; synthesis may supply external evidence.
 - `software-verification` owns project-specific engineering claims, methods,
   fixed oracles, execution, and adjudication.
 - `domain-modeling` owns local meaning, behavior, rules, invariants, and translations. External definitions are evidence, not authority for the local model.

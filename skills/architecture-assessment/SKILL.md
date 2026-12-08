@@ -1,6 +1,6 @@
 ---
 name: architecture-assessment
-description: Discover and rank architecture improvement opportunities across an existing software scope before one redesign target is selected. Use for portfolio health checks, accumulated architecture drift, fresh-eye reassessment, modernization priorities, fragile hotspots, testing difficulty, or ownership friction. Route one proposal to architecture-risk-evaluation, completed-design learning to retrospective-architecture-review, and architecture testing to software-verification.
+description: Discover and rank architecture improvement opportunities across an existing software scope before one redesign target is selected. Use for portfolio health checks, accumulated architecture drift, fresh-eye reassessment, modernization priorities, fragile hotspots, testing difficulty, or ownership friction. Route one proposal to software-risk-assessment, completed-design learning to retrospective-architecture-review, and architecture testing to software-verification.
 ---
 
 # Architecture Assessment
@@ -9,7 +9,7 @@ Rank what deserves focused architecture investment across a declared existing-so
 
 ## Preserve scope and authority
 
-- Own portfolio discovery before target selection. Route one proposed target to `$architecture-risk-evaluation`; route a selected completed design with material later learning to `$retrospective-architecture-review`.
+- Own portfolio discovery before target selection. Route one proposed target to `$software-risk-assessment`; route a selected completed design with material later learning to `$retrospective-architecture-review`.
 - Work read-only until the user selects and authorizes a candidate. Return reports inline or outside the repository unless a tracked artifact is requested.
 - Read applicable repository instructions, decisions, domain and service records, ownership sources, and standards. Preserve unrelated work and sensitive information.
 - Bound the subject by portfolio, value stream, dependency region, or history window; samples do not prove whole-estate coverage.

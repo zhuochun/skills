@@ -195,6 +195,9 @@ The installers do not keep receipts. Package uninstall therefore uses the
 current manifest rather than reconstructing an older installation. An explicit
 dangling link can still be removed when its stored target matches this checkout.
 
+The former `architecture-risk-evaluation` skill is now `software-risk-assessment`.
+Update saved prompts and explicit install selections to use the new name.
+
 After an update renames or retires skills, run Doctor for each installed target.
 Package reinstall does not prune old names; follow the reported explicit-skill
 uninstall corrections.

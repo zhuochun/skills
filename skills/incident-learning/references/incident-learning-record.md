@@ -69,7 +69,7 @@ Balance quick containment, deeper prevention, detection, recovery, and preservat
 | Escaped invariant, behavior, or evidence layer | `software-verification` strategy and execution modes |
 | Ambiguous business meaning or policy | `domain-modeling` |
 | Local interface, state, seam, or change-locality problem | `deep-module-design` or `architecture-assessment` |
-| Deployable, data, failure, or ownership boundary | `service-boundary-design` or `architecture-risk-evaluation` |
+| Deployable, data, failure, or ownership boundary | `service-boundary-design` or `software-risk-assessment` |
 | Queueing, overload, retry, headroom, or recovery capacity | `service-capacity-engineering` |
 | Exposure assignment, staged rollout, flags, canaries, or kill controls | `controlled-release-design` |
 | Technical movement, controlled transition states, authority transfer, cutover, retreat, retireability, or retirement | `migration-planning` |

@@ -11,7 +11,7 @@ Reconsider one selected design after real work materially changes what is known.
 
 - Own route selection for one completed design, not portfolio discovery. Use `$architecture-assessment` to rank investment across a wider scope.
 - Establish what implementation, change, production, incidents, support, or ownership revealed that was uncertain during design.
-- Without a material delta, stop or route proposals to `$architecture-risk-evaluation`, implementations to `$code-review`, module questions to `$deep-module-design`, and accepted refactors to `$behavior-preserving-refactoring`.
+- Without a material delta, stop or route proposals to `$software-risk-assessment`, implementations to `$code-review`, module questions to `$deep-module-design`, and accepted refactors to `$behavior-preserving-refactoring`.
 - A second context is not automatically independent evaluation; it needs distinct criteria, evidence, and permission to reject.
 - Activate after representative learning, not automatically after every feature, incident, or release.
 
@@ -28,8 +28,8 @@ Reconsider one selected design after real work materially changes what is known.
 Resolve review unit and scale before deriving a target. Use the smallest sufficient lenses; widen only when learning crosses the boundary and the owner accepts the larger decision surface.
 
 - **Module or capability:** Review interface depth, state ownership, seams, behavior, and testability; compose `$deep-module-design` only for a separate judgment.
-- **Service or subsystem:** Review internals and learned deployment, data, failure, and ownership consequences; compose `$deep-module-design`, `$service-boundary-design`, or `$architecture-risk-evaluation` only for unresolved specialist judgments.
-- **Multi-service system or estate:** Review systemic scenarios and tradeoffs; compose `$architecture-risk-evaluation`, `$service-boundary-design`, or `$decision-facilitation` only for separate judgment or closure.
+- **Service or subsystem:** Review internals and learned deployment, data, failure, and ownership consequences; compose `$deep-module-design`, `$service-boundary-design`, or `$software-risk-assessment` only for unresolved specialist judgments.
+- **Multi-service system or estate:** Review systemic scenarios and tradeoffs; compose `$software-risk-assessment`, `$service-boundary-design`, or `$decision-facilitation` only for separate judgment or closure.
 
 Propose the scale and consequence classification. Let the accountable human confirm, narrow, or override them.
 

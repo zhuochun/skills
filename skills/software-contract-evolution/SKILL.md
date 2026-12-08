@@ -36,7 +36,7 @@ Preserve independent change without reducing a contract to its signature. Design
 - `technical-program-orchestration` owns adoption workstreams; `controlled-release-design` owns exposure.
 - `observability-design` owns measurement; `software-verification` owns methods,
   fixed oracles, and claim execution.
-- `architecture-risk-evaluation` independently challenges consequential scenarios.
+- `software-risk-assessment` independently challenges consequential scenarios.
 
 Keep composed work in the existing flow. Reference contract claims by key and plain-language label rather than creating a mandatory handoff document.
 

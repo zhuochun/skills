@@ -27,7 +27,7 @@ Learning, design, verification, and operational feedback can recur within one sl
 | Deliver a ready behavior change | `scoped-change-implementation` | A missing specialist decision blocks the affected slice; routine code choices stay with the executor |
 | Take an authorized change through completion | `autonomous-delivery` | Check actual specialist triggers before dependent work; apply or reuse sufficient judgments and integrate their results through verification |
 | Improve structure while preserving supported behavior | `behavior-preserving-refactoring` | An unresolved interface decision needs `deep-module-design`; changed meaning or support needs a separate behavior-change decision |
-| Challenge a fixed candidate or establish evidence | `specification-review` for artifact integrity; `code-review` for a software diff; `software-verification` for claims and evidence | Consequential architecture assumptions need independent `architecture-risk-evaluation` |
+| Challenge a fixed candidate or establish evidence | `specification-review` for artifact integrity; `code-review` for a software diff; `software-verification` for claims and evidence | Consequential architecture assumptions need independent `software-risk-assessment` |
 | Control exposure or transfer existing authority | `controlled-release-design` for exposure; `migration-planning` for movement and retirement | Independently evolving contracts need `software-contract-evolution`; concurrent workstreams need `technical-program-orchestration` |
 | Observe, restore, or learn from operation | `observability-design` for signals and their use; `incident-response-coordination` during a live incident; `incident-learning` after it | Cause is uncertain: `software-failure-diagnosis`; later learning changes one completed design's premises: `retrospective-architecture-review` |
 
@@ -81,7 +81,7 @@ unaccepted technical choices conditional.
 System design traces the complete operation, compares a consequential alternative,
 and identifies missing evidence. Compose focused domain, module, service, security,
 or compatibility judgment only where needed, then integrate the result into the
-same design. Use `architecture-risk-evaluation` to independently challenge
+same design. Use `software-risk-assessment` to independently challenge
 consequential quality claims and `software-verification` to define evidence
 methods and evaluate results. Keep ready changes with their executor; a feature
 does not require a new architecture artifact just because it spans several files
@@ -112,7 +112,7 @@ A fixed consequential proposal may receive
 research-synthesis for the bounded cross-source question
   + architecture-surface-mapping when applicability depends on how a current software subject actually works
   -> product-opportunity-discovery for customer opportunity and product-value learning
-  -> domain-modeling, architecture-risk-evaluation, or another specialist for subject-matter judgment
+  -> domain-modeling, software-risk-assessment, or another specialist for subject-matter judgment
   -> decision-facilitation when accountable weighting and closure are still needed
 ```
 
@@ -165,7 +165,7 @@ downstream work. It finds contradictions, competing interpretations, hidden
 decisions, unsupported claims, missing boundaries or failure behavior, and
 wording loopholes without rewriting the candidate. A small clear reversible
 action can bypass the pass. Editorial documents remain with `technical-writing`,
-architecture fitness with `architecture-risk-evaluation`, and code candidates
+architecture fitness with `software-risk-assessment`, and code candidates
 with `code-review`.
 
 ### Security-sensitive software change
@@ -270,7 +270,7 @@ domain-modeling
   -> service-boundary-design, when deployment/data/ownership is in question
   -> software-contract-evolution, when a shared API, event, schema, protocol, or library contract changes
   -> deep-module-design
-  -> architecture-risk-evaluation, when consequences justify it
+  -> software-risk-assessment, when consequences justify it
   -> decision-facilitation
   -> software-change-specification, when the accepted change needs a bounded implementation-ready behavior contract
   -> technical-program-orchestration, when delivery has several concurrent or interdependent workstreams
@@ -355,10 +355,11 @@ branches that matter for that feature.
 
 ```text
 architecture-surface-mapping for the inventory and selected journeys
-  -> architecture-risk-evaluation for consequential change, failure, and recovery scenarios
+  -> software-risk-assessment for latent risk discovery and consequential architecture scenarios
   -> software-security-design when the mapped trust boundaries or controls raise
      a material security design decision
   -> software-verification for consequential claims that need evidence
+  -> service-ownership-design for handover questions, temporary cover, and transfer conditions
 ```
 
 For an annual export still scheduled for legacy tenants, check the last
@@ -458,7 +459,7 @@ supported self-service product.
 ### Contested technical choice
 
 ```text
-architecture-risk-evaluation, when assumptions need technical analysis
+software-risk-assessment, when assumptions need technical analysis
   -> decision-facilitation
   -> technical-program-orchestration, when coordination spans several concurrent or interdependent workstreams
   -> migration-planning, only when adopting the decision requires genuine
@@ -508,7 +509,7 @@ deep-module-design for a current design question, or retrospective-architecture-
 platform-capability-design
   -> service-capacity-engineering
   -> service-ownership-design
-  -> architecture-risk-evaluation
+  -> software-risk-assessment
   -> decision-facilitation
 ```
 
@@ -545,11 +546,11 @@ in-process knowledge, state, or interface question
 
 deployment, data authority, failure, or operating-ownership question
   -> service-boundary-design when deployment, data, failure, or ownership is involved
-  -> architecture-risk-evaluation for consequential quality claims
+  -> software-risk-assessment for consequential quality claims
   -> scoped-change-implementation or behavior-preserving-refactoring after the target is accepted
 
 cross-boundary quality scenario, multi-service system, or wider estate question
-  -> architecture-risk-evaluation
+  -> software-risk-assessment
   -> decision-facilitation for accountable closure when needed
   -> migration-planning, scoped implementation, change review,
      and independent verification execution before consequential cutover

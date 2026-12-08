@@ -1,7 +1,7 @@
 interface:
   display_name: "Service Ownership Design"
-  short_description: "Design sustainable full-cycle service ownership"
-  default_prompt: "Use $service-ownership-design to assess and design sustainable ownership for this service and team."
+  short_description: "Assess handover readiness and service ownership"
+  default_prompt: "Use $service-ownership-design to assess service ownership or handover readiness, including authority gaps and transition conditions."
 
 policy:
   allow_implicit_invocation: false

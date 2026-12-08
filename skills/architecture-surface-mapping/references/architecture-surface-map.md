@@ -108,7 +108,7 @@ Route to:
 - `service-boundary-design` for split, merge, data, deployment, or failure boundaries;
 - `deep-module-design` for a selected code seam or interface;
 - `architecture-assessment` for discovering and ranking structural investment opportunities;
-- `architecture-risk-evaluation` for consequential scenario and quality-risk judgment;
+- `software-risk-assessment` for consequential scenario and quality-risk judgment;
 - `controlled-release-design` for flags, cohorts, and exposure control;
 - design mode of `observability-design` for missing prospective telemetry;
 - audit mode of `observability-design` for whether the live operating loop works;

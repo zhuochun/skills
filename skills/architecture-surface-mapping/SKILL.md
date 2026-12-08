@@ -1,6 +1,6 @@
 ---
 name: architecture-surface-mapping
-description: Orient across multiple architecture surfaces of unfamiliar software or trace one bounded end-to-end journey across experience, operations, domain state, systems, data, interfaces, and owners. Use when a decision depends on cross-surface relationships or expected and observed paths disagree. Keep simple lookups direct; route architecture judgment, product discovery, and redesign elsewhere.
+description: Map unfamiliar software across architecture surfaces, recover a feature catalog from business promises and technical entry points, or trace one bounded end-to-end journey across experience, operations, state, systems, and owners. Use when a decision depends on cross-surface relationships or expected and observed paths disagree. Keep simple lookups direct; route architecture judgment, product discovery, and redesign elsewhere.
 ---
 
 # Architecture Surface Mapping
@@ -12,10 +12,18 @@ Build the smallest trustworthy map needed for the next decision. The subject may
 - When one discoverable owner, file, symbol, command, call path, or test answers the request, perform only that lookup; do not produce a map or load the reference.
 - Continue to the mapping workflow only when the decision depends on relationships across multiple applicable surfaces or when the relevant path or authority remains unclear.
 
+For a feature inventory or capability map, read
+[feature catalog](references/feature-catalog.md). Apply the mapping workflow
+at catalog depth. Trace representative or consequential journeys as needed.
+
 ## Use a cross-view journey when the path is the subject
 
-When the request centers on one actor-visible outcome rather than broad
-orientation, use the same evidence model with a stable journey spine:
+For one actor-visible outcome, use the same evidence model across the journey.
+For an existing feature review, start directly with the flow. Compare its
+promise and invariants with recovered behavior through completion or recovery.
+Report discrepancies, disputed expectations, and untested branches. Route
+scenario judgment to `software-risk-assessment` and verification of fixed
+claims to `software-verification`.
 
 - Name the mode as **supplied**, **recovered**, **expected**, or **comparison**.
   Expected paths remain proposed unless an accountable source accepted them.
@@ -34,7 +42,7 @@ orientation, use the same evidence model with a stable journey spine:
 - Route customer need or value to `product-opportunity-discovery`, disputed
   meaning to `domain-modeling`, end-to-end technical design to `software-system-design`,
   boundary or contract decisions to their design
-  owner, architecture fitness to `architecture-risk-evaluation`, and runnable
+  owner, architecture fitness to `software-risk-assessment`, and runnable
   experiments to `prototype-to-learn`.
 - Route migration states, authority transfer, and cutover behavior to
   `migration-planning`; leave operating and recovery policy with its
@@ -75,7 +83,7 @@ Read [references/architecture-surface-map.md](references/architecture-surface-ma
 - A concrete decision and stop condition anchor explicit subject and scope.
 - A workflow crosses applicable semantic, code, interface, data, runtime, and ownership boundaries.
 - Declared, executable, reported, and observed evidence are reconciled.
-- Each critical path reaches its consumer-visible outcome and next usable state. Runtime or resource semantics and cross-layer controls stay visible when they change completion, containment, or recovery.
+- Trace each critical path to its consumer-visible outcome and next usable state, or name the missing link and next probe. Runtime or resource semantics and cross-layer controls stay visible when they change completion, containment, or recovery.
 - Material cross-surface relationships require the smallest self-contained text map or flow; rendering may supplement, never replace it.
 - Important claims retain evidence type, recency, confidence, and either an owner or next probe.
 - Contradictions and uninspected decision-relevant surfaces stay explicit. A health or absence claim names the exercised path, observer, and coverage evidence. Handoff names focused follow-up without adding irrelevant inventory.
