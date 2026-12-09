@@ -1,209 +1,84 @@
-# Installation
+# Install Bicrement skills
 
-Install individual skills, a topic bundle, a workflow profile, or the complete
-collection. The repository installers create live links from an agent's skills
-directory to this checkout, so a later `git pull`
-updates installed skills in place. Keep the checkout at a stable absolute path;
-moving it breaks existing links.
+Choose one installation route per target to avoid duplicate entries.
 
-Use [`install.sh`](../install/install.sh) on macOS and Unix, or
-[`install.ps1`](../install/install.ps1) on Windows. They provide the same
-packages, targets, dry runs, diagnostics, and removal of links owned by this checkout.
+| You want | Use |
+| --- | --- |
+| One or a few skills in a supported agent | `npx skills add zhuochun/skills --skill software-system-mapping`. Add `--global` for a user-scoped install; use `--list` to browse. |
+| The full collection in Codex | Run `codex plugin marketplace add zhuochun/skills`, restart Codex, then install **bicrement** in the Plugins Directory. To test a local checkout, use `codex plugin marketplace add .` instead. |
+| A package, project-specific install, or live links | Clone `https://github.com/zhuochun/skills.git` and use the repository installer below. |
 
-## Quick installation
-
-Install one or more individual skills with
-[`skills.sh`](https://www.skills.sh/):
-
-```sh
-npx skills add zhuochun/skills --list
-npx skills add zhuochun/skills --skill software-system-mapping
-```
-
-Add `--global` for a user-scoped installation.
-
-### Codex plugin
-
-The Marketplace plugin installs the complete collection:
-
-```sh
-codex plugin marketplace add zhuochun/skills
-```
-
-Restart Codex, open the Plugins Directory or `/plugins`, and install
-`bicrement`. For local plugin development, add this checkout with
-`codex plugin marketplace add .`. To refresh a published installation, run
-`codex plugin marketplace upgrade bicrement` and reinstall the plugin.
-
-Use the repository installer below when you want a package, project or custom
-target, dry-run, doctor, uninstall, or live links to this checkout.
+Use explicit invocation for your first task. Standalone installs use the skill
+name, such as `$software-system-mapping`; the Codex plugin uses
+`$bicrement:software-system-mapping`.
 
 ## Repository installer
 
-Run without arguments for interactive installation:
+Clone and enter the checkout first:
 
 ```sh
-sh install/install.sh
+git clone https://github.com/zhuochun/skills.git
+cd skills
 ```
 
-```powershell
-.\install\install.ps1
-```
-
-Choose one skill with `--skill` or `-Skill`, or one package with `--package` or
-`-Package`. Installation is the default action. The other actions are:
-
-| Action | macOS and Unix | Windows |
-| --- | --- | --- |
-| Diagnose | `doctor` after the script path | `-Action Doctor` |
-| Remove links | `uninstall` after the script path | `-Action Uninstall` |
-
-List available skills and packages without writing:
+With no arguments, either installer is interactive.
 
 ```sh
 sh install/install.sh --list
-```
-
-```powershell
-.\install\install.ps1 -List
-```
-
-## Targets
-
-| Target | Destination | Required option |
-| --- | --- | --- |
-| `user-agents` | `$HOME/.agents/skills` | — |
-| `user-codex` | `$HOME/.codex/skills` | — |
-| `user-claude` | `$HOME/.claude/skills` | — |
-| `project-agents` | `<project>/.agents/skills` | `--project-root` / `-ProjectRoot` |
-| `project-codex` | `<project>/.codex/skills` | `--project-root` / `-ProjectRoot` |
-| `project-claude` | `<project>/.claude/skills` | `--project-root` / `-ProjectRoot` |
-| `custom` | Exact supplied directory | `--target-dir` / `-TargetDirectory` |
-
-Project targets require an existing repository root. A custom target is already
-the final skills directory; the installer does not append another segment.
-
-## Packages
-
-A topic bundle ends in `-bundles` and groups skills around a user-facing theme.
-Bundles may overlap and need not individually cover every downstream specialist.
-Every current skill must appear in at least one manifest across all bundles and
-profiles. Both installers check this coverage before listing or acting and name
-uncovered skills. The computed `all` selection does not count as a manifest.
-
-A workflow profile ends in `-profile` and includes the skills needed for its
-declared normal paths (it is composition-closed). Exceptional routes may need
-skills outside the profile. See the [catalog](catalog.md) for individual skill
-ownership and relationships.
-
-| Package | Kind | Contents |
-| --- | --- | --- |
-| [`product-bundles`](../install/packages/product-bundles.txt) | Topic bundle | Product opportunity and domain framing |
-| [`operational-bundles`](../install/packages/operational-bundles.txt) | Topic bundle | Service operation, ownership, feedback, and incident work |
-| [`leadership-bundles`](../install/packages/leadership-bundles.txt) | Topic bundle | Technical leadership, coordination, ownership, decisions, and growth |
-| [`security-bundles`](../install/packages/security-bundles.txt) | Topic bundle | Threat-grounded security design, secure implementation, review, and verification |
-| [`dev-base-profile`](../install/packages/dev-base-profile.txt) | Workflow profile | Repository setup, bounded local change, contract evolution, diagnosis, refactoring, review, and verification |
-| [`dev-profile`](../install/packages/dev-profile.txt) | Workflow profile | Broader design, delivery, release, operational feedback, and verification |
-| `all` | Computed | Every current skill under `skills/` |
-
-`all` is computed so new skills are not silently omitted. Other manifests are
-validated for current, unique, alphabetically sorted entries; they may overlap
-or omit unrelated catalog skills.
-
-## Common commands
-
-Install the base development profile for user-scoped agent discovery:
-
-```sh
 sh install/install.sh --package dev-base-profile --target user-agents
 ```
 
 ```powershell
+.\install\install.ps1 -List
 .\install\install.ps1 -Package dev-base-profile -Target user-agents
 ```
 
-For a project target, add its existing root:
+Use `--skill` / `-Skill` for one skill, or `--package` / `-Package` for
+a package. Use `--dry-run` / `-DryRun` to preview installation or removal.
 
-```sh
-sh install/install.sh \
-  --skill software-system-mapping \
-  --target project-agents \
-  --project-root /path/to/project
-```
+| Target | Destination |
+| --- | --- |
+| `user-agents`, `user-codex`, `user-claude` | `$HOME/.agents/skills`, `$HOME/.codex/skills`, `$HOME/.claude/skills` |
+| `project-agents`, `project-codex`, `project-claude` | Same subdirectories under an existing project root; pass `--project-root` / `-ProjectRoot`. |
+| `custom` | Pass the final skills directory with `--target-dir` / `-TargetDirectory`. |
 
-```powershell
-.\install\install.ps1 `
-  -Skill software-system-mapping `
-  -Target project-agents `
-  -ProjectRoot 'D:\path\to\project'
-```
+On Windows, use `-LinkType Junction` if symbolic-link privileges are not available.
 
-Add `--dry-run` or `-DryRun` to print planned install or uninstall effects
-without writing.
+## Which package?
 
-Windows symbolic links may require Developer Mode or an elevated shell. Use a
-directory junction when symbolic-link privileges are unavailable:
+| Package | Choose it for |
+| --- | --- |
+| [`dev-base-profile`](../install/packages/dev-base-profile.txt) | Repository setup and routine software change, from diagnosis to verification. |
+| [`dev-profile`](../install/packages/dev-profile.txt) | Broader design, delivery, release, and operational feedback. |
+| [`product-bundles`](../install/packages/product-bundles.txt) | Product opportunities and domain framing. |
+| [`operational-bundles`](../install/packages/operational-bundles.txt) | Service ownership, operations, and incident work. |
+| [`leadership-bundles`](../install/packages/leadership-bundles.txt) | Technical leadership, decisions, coordination, and growth. |
+| [`security-bundles`](../install/packages/security-bundles.txt) | Secure design, delivery, review, and verification. |
+| `all` | Every current skill. |
 
-```powershell
-.\install\install.ps1 `
-  -Package product-bundles `
-  -Target user-agents `
-  -LinkType Junction
-```
+Profiles cover their normal workflows. Add a specialist only when an unusual
+task needs one. See the [catalog](catalog.md) for the individual skills.
 
-## Doctor
+## Update, diagnose, or remove
 
-Doctor is read-only. Without a selection it scans links owned by this checkout
-in the chosen target. With a skill or package it also checks completeness. It
-reports missing, broken, wrongly named, wrong-source, and conflicting entries,
-prints correction actions for each issue, and exits unsuccessfully when it
-finds an issue. PowerShell Doctor reports this without throwing an exception.
+For a published Codex plugin install, refresh the marketplace with
+`codex plugin marketplace upgrade bicrement` and reinstall the plugin.
+For live links, keep the checkout at a stable location and update it with
+`git pull`. Run Doctor on each installed target if a skill name or installation
+changes. Doctor is read-only: it reports broken or missing links and shows
+how to correct them. Reinstalling a package alone does not remove obsolete links.
 
 ```sh
 sh install/install.sh doctor --target user-agents
+sh install/install.sh uninstall --skill software-system-mapping --target user-agents --dry-run
 ```
 
 ```powershell
 .\install\install.ps1 -Action Doctor -Target user-agents
+.\install\install.ps1 -Action Uninstall -Skill software-system-mapping -Target user-agents -DryRun
 ```
 
-Doctor never scans unrelated targets or repairs links automatically.
-
-## Uninstall
-
-Uninstall checks the complete selection before removing links. It removes only
-links whose target exactly matches the selected source in this checkout.
-Missing links need no action; a regular file, directory, or foreign link stops
-the operation before anything is removed.
-
-```sh
-sh install/install.sh uninstall \
-  --package leadership-bundles \
-  --target user-agents \
-  --dry-run
-```
-
-```powershell
-.\install\install.ps1 `
-  -Action Uninstall `
-  -Package leadership-bundles `
-  -Target user-agents `
-  -DryRun
-```
-
-The installers do not keep receipts. Package uninstall therefore uses the
-current manifest rather than reconstructing an older installation. An explicit
-dangling link can still be removed when its stored target matches this checkout.
-
-After an update renames or retires skills, run Doctor for each installed target.
-Package reinstall does not prune old names; follow the reported explicit-skill
-uninstall corrections.
-
-## Safety
-
-- Sources are resolved from the checkout containing the installer.
-- Every selection is fully validated and preflighted before links are changed.
-- Existing files, directories, and foreign links are never replaced or removed.
-- Reinstalling the same source is idempotent and reported as already linked.
-- Doctor stays read-only and uninstall never removes the target skills directory.
-- The installers do not modify agent configuration files.
+Review the preview before removing `--dry-run` / `-DryRun`. The installer
+removes only selected links pointing to this checkout; it leaves ordinary files,
+directories, and links from other sources untouched. Package uninstall uses the
+current manifest; use Doctor's explicit-skill commands for obsolete links.

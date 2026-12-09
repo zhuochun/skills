@@ -50,9 +50,9 @@ Before completion:
 - run the installed `skill-creator` validator for affected skills;
 - validate the catalog after naming, trigger, contract, or composition changes;
 - check metadata, links, and scaffold residue;
-- run `python -X utf8 scripts/check_skill_references.py` to check backticked
-  skill references in `SKILL.md` and its Markdown references; keep non-skill
-  literals in the checker exceptions only for the file that owns them;
+- run `python -X utf8 scripts/check_skill_references.py` to check skill prose
+  and current documentation, including example invocations and local links;
+  keep non-skill exceptions scoped to the file that owns them;
 - run both installers in list mode to validate sorted, unique, current package
   manifests and coverage of every skill by their union; keep workflow profiles
   composition-closed for their declared normal paths;

@@ -1,18 +1,11 @@
 # Skill catalog
 
-Choose the skill that owns the decision, artifact, or action you need. To compare
-similar skills, see [skill boundaries and relationships](skill-boundaries.md).
-Workflows identify evidence, uncertainty, and decision authority. Insufficient
-inputs can lead to a conditional or `not ready` result.
-
-Name the subject of interest, decision lens, and work or coordination unit
-separately; each describes a different aspect of the request. See the
-[scope vocabulary](skill-boundaries.md#scope-vocabulary).
+Choose by the decision or artifact you need. If two skills look similar, compare
+their [boundaries](skill-boundaries.md). For a first run, see the [example prompts](example-prompts.md).
 
 ## Invocation policy
 
-Allow implicit invocation for these entry points, each of which handles a
-distinct common request:
+These common entry points can be selected automatically:
 
 - `research-synthesis`
 - `software-system-mapping`
@@ -27,21 +20,10 @@ distinct common request:
 - `specification-review`
 - `code-review`
 
-Set `policy.allow_implicit_invocation: false` in `agents/openai.yaml` for every
-other catalog skill. These specialist, evaluator, planning, and control
-workflows remain available through explicit `$skill-name` invocation and an
-active entry-point workflow's routing guidance, without competing in the
-default agent context.
-
-This policy controls automatic selection; it does not rank skills or require a
-sequence. Add another implicit entry point only when it owns a common request
-that existing entry points cannot route reliably without knowing the
-specialist's name.
+Invoke other skills by name, or let an active workflow route to them as
+needed. This policy affects automatic selection, not which skill you can use.
 
 ## Choose by the artifact you need
-
-Use the ownership column to narrow the choice and the output column to check
-whether the skill produces what you need.
 
 ### Understand and design
 

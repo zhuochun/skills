@@ -1,115 +1,48 @@
-# Evidence-based product and software engineering skills
+# Bicrement: skills for product and software work
 
-Agent skills for product decisions, software design, implementation, review,
-and operations. The workflows help you:
+Start with the decision, artifact, or action you need. Each skill gives your
+agent a workflow and tells it what evidence to check, what it owns, and when
+to stop or ask you.
 
-- ground claims in repository, runtime, customer, and organizational evidence;
-- distinguish observations, inferences, assumptions, and unresolved questions;
-- give each decision or artifact one clear owner;
-- scale process and independent review with consequence and
-  irreversibility; and
-- preserve accountable human authority for risk, investment, release, and
-  operational decisions.
+## Install and try one skill
 
-## Get started
-
-To install selected skills across supported agents, use `skills.sh`:
+**One skill across supported agents:**
 
 ```sh
-npx skills add zhuochun/skills --list
 npx skills add zhuochun/skills --skill software-system-mapping
 ```
 
-Codex users can add the marketplace below, then install the `bicrement` plugin
-from the Plugins Directory:
+**The full collection in Codex:**
 
 ```sh
 codex plugin marketplace add zhuochun/skills
 ```
 
-For package selection, project-scoped installation, live links, dry runs,
-diagnosis, or safe uninstall, clone the repository and use its installer:
+Restart Codex, then install **bicrement** from the Plugins Directory. For
+packages, project-scoped installation, or live links to a checkout, use the
+[installation guide](docs/installation.md).
 
-```powershell
-git clone https://github.com/zhuochun/skills.git zhuochun-skills
-Set-Location -LiteralPath '.\zhuochun-skills'
-.\install\install.ps1
-```
-
-```sh
-git clone https://github.com/zhuochun/skills.git zhuochun-skills
-cd zhuochun-skills
-sh install/install.sh
-```
-
-See the [installation guide](docs/installation.md) for targets, packages,
-non-interactive commands, local plugin development, and update instructions.
-
-Invoke a directly installed skill by name. Plugin runtimes may add a namespace;
-the Codex plugin uses `$bicrement:skill-name`.
+Try this on a repo you want to understand before touching:
 
 ```text
-Use $software-system-mapping to orient me to this unfamiliar system before I change it.
-Map the critical runtime, data, dependency, observability, and recovery
-surfaces, distinguish confirmed evidence from unknowns, and recommend the next
-probes. Do not modify the repository.
+Use $software-system-mapping to trace one checkout request from entry point
+to its final state change. Show the key files and dependencies, distinguish
+confirmed steps from gaps, and do not modify the repository.
 ```
 
-## Choose a starting point
+For the Codex plugin, invoke the same skill as `$bicrement:software-system-mapping`.
+For directly installed skills, use the unprefixed name after the dollar sign.
 
-Start with one of these skills for common requests. You can also invoke any
-specialist explicitly.
+## Best practices
 
-| When you need to... | Start with |
-| --- | --- |
-| Determine what several high-trust sources collectively support about a bounded question | [`research-synthesis`](skills/research-synthesis/) |
-| Orient to unfamiliar software before changing or operating it | [`software-system-mapping`](skills/software-system-mapping/) |
-| Specify an accepted but behaviorally ambiguous software change | [`software-change-specification`](skills/software-change-specification/) |
-| Implement an authorized bounded behavior change | [`scoped-change-implementation`](skills/scoped-change-implementation/) |
-| Improve structure without intentionally changing supported behavior | [`behavior-preserving-refactoring`](skills/behavior-preserving-refactoring/) |
-| Diagnose a bug, regression, intermittent failure, or performance problem | [`software-failure-diagnosis`](skills/software-failure-diagnosis/) |
-| Independently review a fixed specification, RFC, requirements set, behavioral contract, or decision-bearing proposal | [`specification-review`](skills/specification-review/) |
-| Independently review a bounded software change | [`code-review`](skills/code-review/) |
+- **Pick one starting skill.** Check the [catalog](docs/catalog.md) for the
+  skill that owns the next decision or output. A small task rarely needs a chain.
+- **Give it a boundary and a result.** Say what to inspect, what evidence is
+  available, what a useful result looks like, and whether changes are authorized.
+- **Verify what matters.** Ask for a check that can fail if the claim is wrong.
+  For consequential changes, keep independent review and release decisions separate.
 
-If none of these describes the missing decision or artifact, use the
-[full skill catalog](docs/catalog.md).
-
-## Explore the collection
-
-- [Installation guide](docs/installation.md) — install, diagnose, or uninstall
-  a skill, topic bundle, or workflow profile in a user, project, or custom
-  skills directory.
-- [Skill catalog](docs/catalog.md) — choose the owner of the decision, artifact,
-  or action you need.
-- [Skill boundaries and relationships](docs/skill-boundaries.md) — compare
-  neighboring skills and understand the directed relationship graph.
-- [Composition guide](docs/composition-guide.md) — combine skills when a request
-  spans several decisions or artifacts.
-- [Example prompts](docs/example-prompts.md) — adapt complete invocations for
-  common product, engineering, architecture, delivery, and operational work.
-
-Choose only the workflows the task needs. A local reversible feature may need
-only implementation and repository checks. A risky transition across several
-workstreams may warrant independent design, planning, review, and verification.
-
-## Repository development
-
-Source skill directories live under [`skills/`](skills/):
-
-```text
-skills/
-└── skill-name/
-    ├── SKILL.md
-    ├── agents/
-    │   └── openai.yaml
-    └── references/
-        └── ...
-```
-
-See [WRITE_SKILL.md](WRITE_SKILL.md) for the skill-authoring contract. See
-[CONTRIBUTING.md](CONTRIBUTING.md) for the contribution, verification, and
-distribution workflow.
-
-Evaluation harnesses, cases, and raw results are kept as local development
-assets. [Evaluation learnings](evals/learnings.md) captures the durable public
-lessons from that work.
+Use [copyable prompts](docs/example-prompts.md) for your first tasks, the
+[composition guide](docs/composition-guide.md) when a second skill is needed,
+and [skill boundaries](docs/skill-boundaries.md) when two skills look similar.
+To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md).
