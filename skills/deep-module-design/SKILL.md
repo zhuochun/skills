@@ -23,7 +23,7 @@ Keep module, bounded context, vertical slice, deployable service, data owner, fa
 
 Work read-only. Consume supplied pressure, commitments, specification, assurance, and question. Label material claims **confirmed**, **inferred**, **assumed**, **proposed**, or **unresolved**. Return a retain-or-redesign decision, ownership/interface, material alternative, preserved commitments, rejection gates, implementation implication, invalidated assumptions, and revisit signals. With no demonstrated pressure, explain the adequate current boundary and stop. Reopen only for contradiction or materially different safety, compatibility, data, lifecycle, operations, or migration.
 
-Route disputed meaning to `domain-modeling`; deployment, data authority, failure isolation, or operating ownership to `service-boundary-design`; independent contract coexistence and retirement to `software-contract-evolution`; and a disposable runnable question to `prototype-to-learn`. After acceptance, route structure-only execution to `behavior-preserving-refactoring`, ambiguous behavior to `software-change-specification`, and ready behavior change to `scoped-change-implementation`. Do not duplicate their plans.
+Route disputed meaning to `domain-modeling`; deployment, data authority, failure isolation, or operating ownership to `service-boundary-design`; independent contract coexistence and retirement to `software-contract-evolution`; and a disposable runnable question to `disposable-prototyping`. After acceptance, route structure-only execution to `behavior-preserving-refactoring`, ambiguous behavior to `software-change-specification`, and ready behavior change to `scoped-change-implementation`. Do not duplicate their plans.
 
 ## Design workflow
 

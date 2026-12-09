@@ -26,7 +26,7 @@ Learning, design, verification, and operational feedback can recur within one sl
 | Diagnose an unexplained failure or regression | `software-failure-diagnosis` | A supported cause defines an authorized repair: `scoped-change-implementation` |
 | Resolve an accepted change's intended behavior | `software-change-specification` | Meaning or invariants are disputed: `domain-modeling`; consequential user interaction is unsettled: `experience-design-specification` |
 | Choose a technical arrangement | `software-system-design` for interacting responsibilities, state, and execution; `deep-module-design` for one interface or knowledge boundary | A separate deployment, data-authority, or failure-enforcement choice needs `service-boundary-design` |
-| Answer one question by running a disposable artifact | `prototype-to-learn` | Observations expose a missing product, semantic, experience, or technical decision |
+| Answer one question by running a disposable artifact | `disposable-prototyping` | Observations expose a missing product, semantic, experience, or technical decision |
 | Deliver a ready behavior change | `scoped-change-implementation` | A missing specialist decision blocks the affected slice; routine code choices stay with the executor |
 | Take an authorized change through completion | `autonomous-delivery` | Check actual specialist triggers before dependent work; apply or reuse sufficient judgments and integrate their results through verification |
 | Improve structure while preserving supported behavior | `behavior-preserving-refactoring` | An unresolved interface decision needs `deep-module-design`; changed meaning or support needs a separate behavior-change decision |
@@ -98,7 +98,7 @@ return a labeled proposal without requiring a prior discovery invocation.
 Frame relevant target environments before selecting flows, preserve shared
 concepts, and explain consequential platform differences in the same design.
 Route unresolved value or usability hypotheses to `product-opportunity-discovery`,
-and authorized runnable probes to `prototype-to-learn`. Feed observations back
+and authorized runnable probes to `disposable-prototyping`. Feed observations back
 into the proposal. When a change involves UX, `software-change-specification`
 first checks whether accepted experience decisions cover the affected behavior.
 It reuses sufficient decisions directly and reads and applies
@@ -241,7 +241,7 @@ customer-only touchpoints, pain, emotion, adoption, need, or value
   -> product-opportunity-discovery directly
   -> domain-modeling when terms, rules, events, states, or invariants are disputed
   -> broaden software-system-mapping orientation when the current-system path is still missing
-  -> prototype-to-learn only when a runnable artifact is needed
+  -> disposable-prototyping only when a runnable artifact is needed
 ```
 
 Keep product, operational, domain, and system views as aligned lanes of one journey rather than independent pictures. Normal and exception paths are branches inside that journey. Alternative-futures scenario planning asks a different question and should not be composed as another journey branch.
@@ -252,7 +252,7 @@ Keep product, operational, domain, and system views as aligned lanes of one jour
 product-opportunity-discovery
   <-> product-opportunity-prioritization when opportunities or bets compete
   <-> software-system-mapping when one outcome must be aligned across experience, operations, domain state, systems, and interfaces
-  <-> prototype-to-learn when a local runnable artifact can retire one behavior, state, UI, or interaction uncertainty
+  <-> disposable-prototyping when a local runnable artifact can retire one behavior, state, UI, or interaction uncertainty
   -> domain-modeling when business meaning, rules, or invariants need design
   -> service-boundary-design and deep-module-design when structure is in question
   -> software-change-specification when an accepted change remains too ambiguous for safe delegation

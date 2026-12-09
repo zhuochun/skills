@@ -96,7 +96,7 @@ criteria; do not append a global instruction merely because one execution failed
 ```
 
 ```text
-Use $prototype-to-learn to test whether this concept-review state model feels
+Use $disposable-prototyping to test whether this concept-review state model feels
 right before we implement it. Build a disposable interactive prototype against
 the real read-only notes, show the full relevant state after each action,
 include reset and revealing edge cases, add one repository-native run command,

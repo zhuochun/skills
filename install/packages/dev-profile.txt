@@ -7,12 +7,12 @@ code-review
 controlled-release-design
 decision-facilitation
 deep-module-design
+disposable-prototyping
 domain-modeling
 experience-design-specification
 migration-planning
 observability-design
 platform-capability-design
-prototype-to-learn
 research-synthesis
 retrospective-architecture-review
 scoped-change-implementation

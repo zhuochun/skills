@@ -107,7 +107,7 @@ design proposal whose choices, evidence, and unresolved dependencies are visible
   neither owner maintains a second copy of the other's authoritative contract.
 - `software-system-mapping` connects the experience to operations, systems,
   data, and owners. This skill proposes the user experience, not that topology.
-- `prototype-to-learn` builds an authorized disposable artifact for a named
+- `disposable-prototyping` builds an authorized disposable artifact for a named
   design uncertainty. Supply the question, candidate behavior, and fidelity
   limits; use returned observations to revise the proposal.
 - `specification-review` independently checks a fixed proposal's integrity;

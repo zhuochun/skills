@@ -97,7 +97,7 @@ needs a deeper trace. Crossing several components alone does not require the ref
 - `software-risk-assessment` independently challenges consequential quality scenarios.
   Use distinct evaluation when uncertainty or consequence warrants it; self-challenge
   is not independent approval. `software-verification` owns evidence methods and verdicts;
-  `prototype-to-learn` owns authorized disposable runnable probes.
+  `disposable-prototyping` owns authorized disposable runnable probes.
 - After design acceptance, keep implementation with `scoped-change-implementation` or
   `behavior-preserving-refactoring`. Route portfolio ranking to `architecture-improvement-assessment` and
   reconsideration of a completed design from later learning to `retrospective-architecture-review`.

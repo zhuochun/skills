@@ -1,9 +1,9 @@
 ---
-name: prototype-to-learn
+name: disposable-prototyping
 description: Build a disposable, runnable software prototype that answers one explicit behavior, state, UI, or interaction design question before maintained implementation. Use when users want to compare runnable candidates, exercise an interaction direction before choosing maintained behavior, or drive candidate rules or state models through cases. Route customer-value experiments to product-opportunity-discovery and production changes to scoped-change-implementation.
 ---
 
-# Prototype to Learn
+# Disposable Prototyping
 
 Build the smallest software artifact that can change one design decision. Keep
 it available for hands-on learning without treating its code as maintained.

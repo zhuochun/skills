@@ -110,7 +110,7 @@ flowchart LR
 
     PD["Product opportunity discovery"] <--> PP["Product opportunity prioritization"]
     PD -.-> SM
-    PD <--> PTL["Prototype to learn"]
+    PD <--> PTL["Disposable prototyping"]
     PD --> DM["Domain modeling"]
     SM <--> DM
     DM <--> PTL
@@ -335,7 +335,7 @@ elsewhere; writing a document does not itself require a continuation record.
   judgment.
 - Customer journey mapping stays with `product-opportunity-discovery` when the missing artifact concerns only customer context, touchpoints, needs, pains, emotions, adoption, or value. A customer journey can become the experience lane of a cross-view trace.
 - Alternative-futures scenario planning varies external worlds, driving uncertainties, and strategic responses. Rejection, cancellation, timeout, and recovery are branches within one journey, not scenario planning.
-- `prototype-to-learn` owns runnable software for hands-on learning. A story, matrix, flowchart, sequence diagram, or state trace is not a prototype merely because it is interactive to discuss.
+- `disposable-prototyping` owns runnable software for hands-on learning. A story, matrix, flowchart, sequence diagram, or state trace is not a prototype merely because it is interactive to discuss.
 
 ### Product discovery, prioritization, and delivery
 
@@ -360,14 +360,14 @@ opportunity discovery nor a general change contract owns. Small clear edits
 still bypass a full design workflow.
 
 - `product-opportunity-discovery` reduces uncertainty about a desired outcome, customer opportunity, assumptions, and alternative solution directions. It may recommend learning, narrowing, pivoting, stopping, prioritization, or investment readiness; it does not allocate the roadmap or promise delivery.
-- `prototype-to-learn` constructs a local disposable software artifact for one named behavior, state, UI, or interaction design question. It consumes a discovery or design question when supplied and returns an observation surface and captured learning; it does not decide customer value, architecture acceptance, or production readiness.
+- `disposable-prototyping` constructs a local disposable software artifact for one named behavior, state, UI, or interaction design question. It consumes a discovery or design question when supplied and returns an observation surface and captured learning; it does not decide customer value, architecture acceptance, or production readiness.
 - `domain-modeling` retains disputed business meaning, rules, and invariant
-  authority. `prototype-to-learn` may exercise supplied candidate models, but
+  authority. `disposable-prototyping` may exercise supplied candidate models, but
   internally coherent prototype behavior does not settle a semantic dispute.
 - `product-opportunity-prioritization` allocates bounded product attention and capacity among sufficiently framed opportunities and bets. It keeps mandatory and enabling work visible, preserves different learning horizons, and makes selection, deferral, and review rationale inspectable; it does not discover every opportunity or sequence execution.
 - `technical-program-orchestration` coordinates several concurrent or interdependent workstream loops, dependencies, integration, and evidence after an outcome and investment direction have been accepted. Team count alone does not define a program. `scoped-change-implementation` owns a bounded authorized implementation.
 
-Discovery, prototyping, and prioritization can form a feedback loop. Prioritization may fund another discovery slice rather than a full solution; discovery evidence may split, merge, weaken, strengthen, or remove an opportunity and reopen priority. Discovery owns the hypothesis and evidence contract while `prototype-to-learn` owns authorized local software construction. `domain-modeling` owns complex software meaning, behavior, and invariants once those become the problem, while `controlled-release-design` and `observability-design` own governed production exposure and deployed measurement contracts.
+Discovery, prototyping, and prioritization can form a feedback loop. Prioritization may fund another discovery slice rather than a full solution; discovery evidence may split, merge, weaken, strengthen, or remove an opportunity and reopen priority. Discovery owns the hypothesis and evidence contract while `disposable-prototyping` owns authorized local software construction. `domain-modeling` owns complex software meaning, behavior, and invariants once those become the problem, while `controlled-release-design` and `observability-design` own governed production exposure and deployed measurement contracts.
 
 ### Bounded changes, specification, and program orchestration
 
@@ -458,7 +458,7 @@ Route by the decision, not by shared evidence. “Where should we invest in arch
 ### Design, prototyping, specification, implementation, and refactoring
 
 - `deep-module-design` explains a sufficient current boundary or decides where knowledge, state, resources, and interface semantics should live. It does not modify the target. Accepted structure-only execution routes to `behavior-preserving-refactoring`; intentional behavior change routes through `software-change-specification` or `scoped-change-implementation`.
-- `prototype-to-learn` modifies local files only to create a disposable observation surface for one design question. Its code creates no supported behavior or production-readiness claim; preserve the learning and route any maintained implementation separately.
+- `disposable-prototyping` modifies local files only to create a disposable observation surface for one design question. Its code creates no supported behavior or production-readiness claim; preserve the learning and route any maintained implementation separately.
 - `software-change-specification` turns one accepted but ambiguous change into a reviewable behavioral contract: current and desired behavior, invariants, scope, affected surfaces, representative examples, acceptance claims, unknowns, and readiness. It specifies the change rather than the patch and does not authorize implementation.
 - `software-security-design` owns change-level threat paths and explicit
   exclusions, relative risk priority, security requirements, secure defaults,

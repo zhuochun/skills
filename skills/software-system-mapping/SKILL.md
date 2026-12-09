@@ -42,7 +42,7 @@ changes to downstream consumers and outcomes. Mark any unverified link.
 - Route customer need or value to `product-opportunity-discovery`, disputed
   meaning to `domain-modeling`, end-to-end technical design to `software-system-design`,
   boundary or contract decisions to their design owner, and runnable experiments
-  to `prototype-to-learn`.
+  to `disposable-prototyping`.
 - Route migration states, authority transfer, and cutover behavior to
   `migration-planning`; leave operating and recovery policy with its
   accountable owner. Do not use one bounded journey to decide

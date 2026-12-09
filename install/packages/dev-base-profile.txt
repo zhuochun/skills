@@ -5,9 +5,9 @@ behavior-preserving-refactoring
 code-review
 decision-facilitation
 deep-module-design
+disposable-prototyping
 domain-modeling
 experience-design-specification
-prototype-to-learn
 research-synthesis
 retrospective-architecture-review
 scoped-change-implementation
