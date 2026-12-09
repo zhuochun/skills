@@ -2,6 +2,31 @@
 
 Use only for Bootstrap; shared authority and controls remain in `SKILL.md`.
 
+## Bootstrap decision and walking-skeleton checklist
+
+Inspect the repository, product evidence, constraints, and existing answers before asking
+questions. Ask only about choices that change maintained scaffolding: target work classes,
+the first representative slice, fixed runtime and delivery constraints, the evidence
+contract, autonomy, information owners, and renewal policy.
+
+Classify each scaffold-changing choice as:
+
+- **accepted**;
+- **recommended reversible default**, with rationale and reversal path;
+- **consequentially unresolved**, blocking only dependent slices; or
+- **deferred**, because the walking skeleton does not need it.
+
+Recommend one minimum profile instead of an unranked menu. Without an accountable response,
+return a conditional recommendation and do not materialize a consequential unresolved
+choice.
+
+Design logical information architecture before a file tree. Materialize only owners with
+real content or an accepted need. Establish one walking skeleton for a selected work class,
+from real intake through context, execution or rehearsal, feedback, and a reviewable handoff.
+Include clean setup and useful failure output. Establish renewal intake when repeated agent work,
+recurring intervention, or an accepted automation goal justifies it. Otherwise defer the
+interface with an activation signal; do not create hypothetical governance artifacts.
+
 ## Bootstrap a young repository
 
 Bootstrap forms a minimum repository-local agent environment before it

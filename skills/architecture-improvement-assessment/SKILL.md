@@ -9,7 +9,7 @@ Rank what deserves focused architecture investment across a declared existing-so
 
 ## Preserve scope and authority
 
-- Own portfolio discovery before target selection. Route the risk of a proposed target or latent risks in an existing path to `$software-risk-assessment`. Route a selected completed design with material later learning to `$retrospective-architecture-review`.
+- Own portfolio discovery before target selection. Route the risk of a proposed target or latent risks in an existing path to `software-risk-assessment`. Route a selected completed design with material later learning to `retrospective-architecture-review`.
 - Work read-only until the user selects and authorizes a candidate. Return reports inline or outside the repository unless a tracked artifact is requested.
 - Read applicable repository instructions, decisions, domain and service records, ownership sources, and standards. Preserve unrelated work and sensitive information.
 - Bound the subject by portfolio, value stream, dependency region, or history window; samples do not prove whole-estate coverage.

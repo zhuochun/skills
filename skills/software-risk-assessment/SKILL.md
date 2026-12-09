@@ -8,7 +8,7 @@ description: Assess software risks by evaluating architecture against quality sc
 Identify which conditions threaten a promised outcome and what evidence would
 change the decision. Work read-only. Use either entry point or combine them.
 
-- **Architecture risk evaluation.** Start with stakeholder drivers, a proposal,
+- **Architecture risk assessment.** Start with stakeholder drivers, a proposal,
   an ADR, or a vague quality claim. Apply the scenario workflow below. Compare
   credible alternatives under the same conditions when a choice is open.
 - **Latent risk discovery.** When failure scenarios are unclear, read
@@ -27,10 +27,10 @@ further investigation cannot change the ranking, decision, or next check.
 ## Clarify and challenge with scenarios
 
 - Inspect architecture, decisions, operating evidence, and constraints first. Expose material ambiguity, assumptions, failure paths, sensitivities, and evidence gaps even without stakeholder access.
-- Clarify interactively when requested or when owner-controlled drivers or risk tolerance block evaluation. Ask only decision-changing questions; batch independent ones and serialize dependent, sensitive, or gated ones.
+- Clarify interactively when requested or when owner-controlled drivers or risk tolerance block assessment. Ask only decision-changing questions; batch independent ones and serialize dependent, sensitive, or gated ones.
 - Establish drivers and constraints before testing consequential scenarios, counter-assumptions, failure and recovery, and credible alternatives. Route accountable closure to `decision-facilitation`.
 
-## Evaluation workflow
+## Assessment workflow
 
 1. **Frame the decision.** State the system boundary, lifecycle stage, decision owner, business drivers, constraints, alternatives, and reversibility.
 2. **Connect stakeholders and qualities.** Tie availability, modifiability, performance, security, interoperability, cost, and operability to stakeholder outcomes.
@@ -73,8 +73,8 @@ investment ranking to `architecture-improvement-assessment`, capacity modeling t
   hypotheses conditional. Report a partial result when access or authority limits it.
 - Record actual acceptance with its owner and revisit signal. Mark pending decisions.
 
-## Reject weak reviews
+## Reject weak assessments
 
 - Quality adjectives are not scenarios; diagrams need semantics.
-- Reject universal rankings, heavyweight review for ordinary choices, and voting that hides missing participants or constraints.
-- Qualitative review is not permanent proof; require later evidence.
+- Reject universal rankings, heavyweight assessment for ordinary choices, and voting that hides missing participants or constraints.
+- Qualitative assessment is not permanent proof; require later evidence.

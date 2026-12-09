@@ -42,12 +42,12 @@ Use [references/decision-record.md](references/decision-record.md) for a working
 
 ## Route specialist judgments
 
-- `$research-synthesis`: a bounded cross-source evidence answer needed before weighting or closure.
-- `$software-risk-assessment`: architecture quality and systemic scenarios.
-- `$product-opportunity-discovery`: opportunity or solution investment; `$product-opportunity-prioritization`: allocation among framed bets.
-- `$domain-modeling`: disputed meaning, rules, invariants, and semantic boundaries.
-- `$software-change-specification`: one accepted but behaviorally ambiguous change.
-- `$technical-program-orchestration`: interdependent delivery workstreams.
+- `research-synthesis`: a bounded cross-source evidence answer needed before weighting or closure.
+- `software-risk-assessment`: architecture quality and systemic scenarios.
+- `product-opportunity-discovery`: opportunity or solution investment; `product-opportunity-prioritization`: allocation among framed bets.
+- `domain-modeling`: disputed meaning, rules, invariants, and semantic boundaries.
+- `software-change-specification`: one accepted but behaviorally ambiguous change.
+- `technical-program-orchestration`: interdependent delivery workstreams.
 - Accountable domain owners: legal, security, privacy, compliance, financial, or other uncataloged judgments.
 
 For every route, state the controlling unresolved question, receiving skill or owner, needed evidence or artifact, and whether other decision work can proceed.

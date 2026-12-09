@@ -1,5 +1,5 @@
 # Composition-closed profile for repository setup and bounded local software change workflows
-agentic-repo-environment
+agentic-environment-engineering
 architecture-improvement-assessment
 behavior-preserving-refactoring
 code-review

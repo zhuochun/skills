@@ -406,7 +406,7 @@ them as proof of untested qualities.
 ### New or existing repository setup
 
 ```text
-agentic-repo-environment
+agentic-environment-engineering
   -> choose evidence-first Bootstrap, task-centered Retrofit, or correction-driven Renew
   -> trace grounded representative scenarios from effective AGENTS instructions through minimum sufficient authority, including plausible competing authorities until resolved, commands, focused feedback, and broader evidence
   -> improve document function and retrieval through technical-writing when accepted meaning is fixed

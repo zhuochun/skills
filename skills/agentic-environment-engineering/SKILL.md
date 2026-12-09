@@ -1,9 +1,9 @@
 ---
-name: agentic-repo-environment
+name: agentic-environment-engineering
 description: Diagnose, bootstrap, retrofit, or renew the repository-local environment for coding-agent work across the software lifecycle. Use read-only diagnosis for task-path gaps, Bootstrap for minimum working paths, Retrofit for observed friction, and Renew for accepted corrections. Improve discovery, execution, verification, handoff, and learning while routing product meaning, architecture decisions, command compatibility, and release authority to their owners.
 ---
 
-# Agentic Repo Environment
+# Agentic Environment Engineering
 
 Make representative software work discoverable, executable, verifiable, and resumable by a
 coding agent. Cover relevant repository paths from intake and design through review,
@@ -62,28 +62,9 @@ deployment, or data architecture. Route missing semantic or structural decisions
 
 ## Bootstrap through evidence and recommendations
 
-Inspect the repository, product evidence, constraints, and existing answers before asking
-questions. Ask only about choices that change maintained scaffolding: target work classes,
-the first representative slice, fixed runtime and delivery constraints, the evidence
-contract, autonomy, information owners, and renewal policy.
-
-Classify each scaffold-changing choice as:
-
-- **accepted**;
-- **recommended reversible default**, with rationale and reversal path;
-- **consequentially unresolved**, blocking only dependent slices; or
-- **deferred**, because the walking skeleton does not need it.
-
-Recommend one minimum profile instead of an unranked menu. Without an accountable response,
-return a conditional recommendation and do not materialize a consequential unresolved
-choice.
-
-Design logical information architecture before a file tree. Materialize only owners with
-real content or an accepted need. Establish one walking skeleton for a selected work class,
-from real intake through context, execution or rehearsal, feedback, and a reviewable handoff.
-Include clean setup and useful failure output. Establish renewal intake when repeated agent work,
-recurring intervention, or an accepted automation goal justifies it. Otherwise defer the
-interface with an activation signal; do not create hypothetical governance artifacts.
+Inspect existing evidence before interviewing. Classify scaffold-changing choices and
+recommend one minimum profile. Do not materialize a consequential unresolved choice.
+Design logical information architecture before a file tree.
 
 Read [references/bootstrap.md](references/bootstrap.md) only for Bootstrap decisions and
 its walking skeleton; use existing owners and systems when renewal intake is justified.
@@ -102,11 +83,8 @@ an evidence-backed no-op; an `AGENTS.md` edit alone is not completion.
 
 ## Renew from accepted corrections
 
-Bind the accepted correction to the smallest sufficient episode evidence. A raw failure,
-model reflection, or unaccepted preference is not a learning label. Classify its mechanism,
-choose the lowest durable owner, and trial a reusable candidate against source, contrast, and
-guardrail cases. A changed control cannot be its own sole proof. Keep raw logs in a private or
-ignored evidence surface; maintained owners carry accepted guidance and rationale.
+Bind an accepted correction to episode evidence. Classify the mechanism and trial the
+smallest reusable change. A changed control cannot be its own sole proof.
 
 Read [references/renewal.md](references/renewal.md) for qualification, trials, promotion,
 dispositions, and reopening. An evidence-backed non-promotion outcome completes evaluation.

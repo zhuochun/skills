@@ -50,14 +50,14 @@ delivery, and mark every inferred or disputed step.
 ```
 
 ```text
-Use $agentic-repo-environment for a read-only assessment of our recurring
+Use $agentic-environment-engineering for a read-only assessment of our recurring
 bug-fix workflow. Trace discovery, execution, and verification; report supported
 gaps, affected tasks, repair owners, smallest next actions, and verification
 criteria. Keep missing evidence and an evidence-backed no-change result explicit.
 ```
 
 ```text
-Use $agentic-repo-environment to retrofit this existing repository for reliable
+Use $agentic-environment-engineering to retrofit this existing repository for reliable
 coding-agent work. Trace grounded recent or repeated task scenarios from the
 effective `AGENTS.md` route through minimum sufficient authoritative context,
 commands, focused feedback, and broader evidence. Improve document function,
@@ -69,7 +69,7 @@ evidence-backed no-op. An `AGENTS.md` edit alone is not completion.
 ```
 
 ```text
-Use $agentic-repo-environment to bootstrap this young repository. Inspect available
+Use $agentic-environment-engineering to bootstrap this young repository. Inspect available
 product evidence and existing constraints before asking questions. Interview me
 only about choices that change maintained scaffolding, recommend one minimum
 profile, and classify each choice as accepted, a recommended reversible default,
@@ -82,7 +82,7 @@ application architecture.
 ```
 
 ```text
-Use $agentic-repo-environment to renew this repository from the accepted correction
+Use $agentic-environment-engineering to renew this repository from the accepted correction
 to the attached failed agent run. Bind the task, revision, effective context,
 trajectory, diff, checks, review finding, correction, and intervention cost.
 Establish the supported failure mechanism and whether the lesson generalizes,

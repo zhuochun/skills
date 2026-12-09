@@ -2,6 +2,14 @@
 
 Use only for Renew; shared authority and controls remain in `SKILL.md`.
 
+## Renewal intake and trial checklist
+
+Bind the accepted correction to the smallest sufficient episode evidence. A raw failure,
+model reflection, or unaccepted preference is not a learning label. Classify its mechanism,
+choose the lowest durable owner, and trial a reusable candidate against source, contrast, and
+guardrail cases. A changed control cannot be its own sole proof. Keep raw logs in a private or
+ignored evidence surface; maintained owners carry accepted guidance and rationale.
+
 ## Renew through repo-level backpropagation
 
 Execute repairs one task instance. Renew changes the repository environment

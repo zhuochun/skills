@@ -533,7 +533,7 @@ inconclusive results, and cleanup; neither mode silently approves release.
 
 For architecture testing, design owners supply accepted boundaries and quality
 commitments; `software-verification` owns methods, check-effectiveness controls,
-coverage limits, and evidence verdicts. `agentic-repo-environment` can implement
+coverage limits, and evidence verdicts. `agentic-environment-engineering` can implement
 fixed repository checks and their local/CI wiring within authorized scope.
 `architecture-improvement-assessment` uses those results alongside history and real change
 cost to distinguish harmful drift, justified evolution, and unknowns when
@@ -614,12 +614,12 @@ Observability can supply evidence to verification, but telemetry is not a substi
 
 ### Repository environment, program coordination, and platform capability
 
-`agentic-repo-environment` assesses readiness read-only through representative
+`agentic-environment-engineering` assesses readiness read-only through representative
 task paths. Its findings identify evidence, gaps, repair owners, next actions,
 and verification criteria; no change or unresolved evidence can be a valid result.
 Authorized lifecycle work reuses sufficient diagnosis without a separate assessment.
 
-- `agentic-repo-environment` directly bootstraps, retrofits, or renews the reusable
+- `agentic-environment-engineering` directly bootstraps, retrofits, or renews the reusable
   repository foundation when repo writes are authorized and the product,
   delivery, runtime, and foundational architecture constraints needed by
   scaffolding are accepted; observed files do not establish bootstrap acceptance.

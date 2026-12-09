@@ -1,7 +1,0 @@
-interface:
-  display_name: "Agentic Repo Environment"
-  short_description: "Improve repo paths across the software lifecycle"
-  default_prompt: "Use $agentic-repo-environment to diagnose, bootstrap, retrofit, or renew this repository's coding-agent environment. Trace representative work to a reviewable handoff, bound readiness by tested work class and partition, and preserve specialist outcome ownership."
-
-policy:
-  allow_implicit_invocation: false

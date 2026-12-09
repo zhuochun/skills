@@ -12,7 +12,7 @@
 - Included runtime and data dependencies:
 - Constraints and ADRs:
 - Exclusions and known blind spots:
-- Preselected completed design: none; if present with a material knowledge delta, route to `$retrospective-architecture-review`
+- Preselected completed design: none; if present with a material knowledge delta, route to `retrospective-architecture-review`
 
 ## Evidence surfaces
 

@@ -125,10 +125,10 @@ sufficient merely because its positive output cases pass.
    regions, decisive failures, and validity limits. Green majorities do not
    cancel a failed critical invariant.
 8. **Route the owning defect.** Send implementation defects to
-   `$scoped-change-implementation`, unexplained causes to
-   `$software-failure-diagnosis`, weak contracts back to strategy mode, missing
-   runtime signals to `$observability-design`, and missing or unsafe security
-   assumptions to `$software-security-design` or their narrower design owner.
+   `scoped-change-implementation`, unexplained causes to
+   `software-failure-diagnosis`, weak contracts back to strategy mode, missing
+   runtime signals to `observability-design`, and missing or unsafe security
+   assumptions to `software-security-design` or their narrower design owner.
 
 Read [references/evidence-execution.md](references/evidence-execution.md) when
 execution needs a durable ledger, attempt or counterexample record, non-obvious

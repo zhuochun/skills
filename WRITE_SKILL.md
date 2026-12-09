@@ -78,6 +78,10 @@ accountable human. Keep `agents/openai.yaml` synchronized. Name the skill as
 its own output. Require greater evaluator independence as consequence,
 irreversibility, or uncertainty increases.
 
+Cite neighboring skills with bare backticks (`skill-name`) in `SKILL.md` and
+reference prose. Use `$skill-name` only for explicit invocation, such as agent
+default prompts and example prompts.
+
 ## Keep structural comparisons self-contained
 
 When a skill compares current, candidate, expected, observed, transition, or

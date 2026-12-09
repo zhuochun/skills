@@ -1,5 +1,5 @@
 # Composition-closed profile for larger-scale software delivery workflows
-agentic-repo-environment
+agentic-environment-engineering
 architecture-improvement-assessment
 autonomous-delivery
 behavior-preserving-refactoring
