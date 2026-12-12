@@ -1,6 +1,6 @@
 ---
 name: platform-capability-design
-description: Design or review internal platform capabilities that turn repeated engineering work into honest, self-service, supportable paths with useful defaults, guardrails, and escape hatches. Use for developer platforms, paved roads, service templates, platform APIs, ticket-heavy services, or duplicated tooling. Do not use merely to centralize ownership, select a vendor, or prescribe team topology.
+description: Design or review an internal platform capability for repeated engineering work, duplicated tooling or ticket queues. Define self-service paths, APIs, templates, defaults, guardrails and escape hatches. Exclude vendor selection, team topology and centralization without demonstrated user need.
 ---
 
 # Platform Capability Design
@@ -32,25 +32,15 @@ when an unresolved exception, operating, or adoption commitment needs its probes
 or a durable proposal or review record is needed. Reuse sufficient accepted contracts;
 adding a technology alone does not require the full worksheet.
 
-## Quality gates
+## Walk the self-service path
 
-- Evidence shows repeated work or risk across contexts.
-- The interface reduces cognitive load without concealing operations.
-- The ordinary path is self-service without tickets.
-- Changed multi-step paths include the smallest self-contained text comparison of current work and proposed self-service. Keep hidden operations, controls, escapes, and unresolved ownership visible.
-- Defaults, guidance, guardrails, escapes, and escalations have distinct roles.
-- Ownership covers build through retirement.
-- Adoption measures user outcomes and platform burden.
-- Intentional exclusions are explicit.
+Show repeated work or risk across contexts. For changed multi-step paths compare
+current and proposed work in one self-contained text view. Follow a user through
+the ordinary path without a ticket, then a limit through remediation or escalation.
+Expose hidden operations, controls, escapes, exclusions and unresolved ownership.
 
-## Reject weak platform designs
-
-- A renamed service, portal, template repository, or operations queue is not a platform.
-- Provider primitives need organization intent and safe composition.
-- Golden paths need visible limits and remediation.
-- Abstractions must expose consequential quotas, failure, latency, cost, consistency, and ownership.
-- Prove usefulness before mandatory migration; accumulation needs retirement, support, and compatibility.
-
-## Completion
-
-Return user-work evidence, capability boundary, interface and lifecycle, controls, escapes, operating contract, thin adoption slice, outcome and burden measures, risks, and unknowns. Keep team structure contextual unless evidence requires an ownership change.
+Return the capability boundary, interface, safe composition of provider primitives,
+operating contract through retirement and thin adoption slice. Show consequential
+quotas, failures, latency, consistency, cost, compatibility and support risks.
+Demonstrate user benefit against platform burden before requiring migration.
+Propose team changes only where evidence warrants them.

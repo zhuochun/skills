@@ -1,6 +1,6 @@
 ---
 name: controlled-release-design
-description: Design controlled exposure for changing behavior through flags, dark launches, canaries, cohorts, kill switches, and release evidence. Use when deployment must be separated from exposure or promotion, abort, mixed states, ownership, and cleanup need explicit control. Use migration-planning as the enclosing plan when an established technical state must move, lose authority, and become retireable.
+description: Design controlled exposure through flags, canaries, dark launches, cohorts and kill switches. Define assignment, promotion, abort and cleanup when deployment and exposure differ. Use migration-planning for the enclosing transition when obligations move and the old state must become retireable.
 ---
 
 # Controlled Release Design
@@ -33,22 +33,11 @@ Read [references/controlled-release-design.md](references/controlled-release-des
 
 Use alone for ordinary deployment-exposure separation. Within `migration-planning`, inherit movement, transitions, invariants, compatibility, effects, data authority, and recovery; own assignment, exposure states, cohorts, promotion, hold, abort, kill controls, and flag retirement.
 
-## Quality gates
+## Test the release decision
 
-- Deployment, exposure, assignment, and permanent enablement remain distinct.
-- Exposure has one explicit unit and authoritative assignment model.
-- Old, mixed, and new behavior is defined across affected services and durable effects.
-- Multi-actor or state exposure includes the smallest self-contained text view of assignment, enforcement, old/mixed/new behavior, promotion, and retreat. Rendering is optional.
-- Irreversible effects and compensation are explicit.
-- Phases define entry, success, hold, abort, observation, and owner.
-- Outcomes, correctness, service, infrastructure, and control health trace by labeled claim to canonical owners.
-- Abort controls are reachable, authorized, audited, and sufficiently independent.
-- Flags and temporary code have expiry, removal, owner, and verification.
-
-## Reject flag theater
-
-- Flags need a decision and decision-changing evidence; consistent targeting needs authoritative assignment.
-- Disablement is not rollback after durable or external effects.
-- Percentage ramps may miss tenant, region, workflow, or dependency concentration.
-- Elapsed windows without traffic or evidence do not justify promotion.
-- Controls must survive the impaired path; permanent flags, duplicate behavior, and cohort telemetry need retirement.
+For multiple actors or states, show one self-contained text view linking the
+authoritative assignment unit to enforcement, old/mixed/new behavior, promotion
+and retreat. Challenge percentage ramps with concentrated tenants, regions,
+workflows and dependencies. Hold without representative traffic and decision-changing
+evidence. Require an authorized, audited abort path independent of the impairment.
+Name who verifies removal of temporary code, flags and cohort telemetry.

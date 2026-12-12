@@ -1,6 +1,6 @@
 ---
 name: software-change-specification
-description: Specify an accepted but ambiguous software change before implementation by recovering current and desired behavior, scope, invariants, affected surfaces, acceptance claims, and unresolved decisions. Use when implementers would otherwise invent consequential behavior. Do not use to review a fixed candidate; use specification-review. Keep small clear changes in scoped-change-implementation; route unresolved specialist decisions to their owners.
+description: Specify accepted software changes when implementers would otherwise invent consequential behavior. Recover current and desired behavior, invariants, scope, acceptance claims and unresolved decisions. Route fixed drafts to specification-review, clear small changes to scoped-change-implementation and specialist judgments to their owners.
 ---
 
 # Software Change Specification
@@ -30,11 +30,14 @@ Turn an intended change into a reviewable behavioral contract an implementer can
 
 1. **Frame the decision.** State outcome, urgency, request and decision authority, users/callers, environment, obligation, and consequence. Separate accepted direction from implementation permission.
 2. **Recover current behavior.** Trace the relevant user or caller path through inputs, decisions, state, effects, outputs, contracts, and operating controls. Distinguish documented intent, observed behavior, supported behavior, accidental behavior, and unknown behavior. Do not let the requested solution become the only description of the problem.
-3. **Separate requirement from solution.** Classify each material statement as desired outcome or behavior, hard constraint, accepted design decision, proposed implementation, or open question. Preserve mandated implementation constraints with their source and rationale; reopen unverified prescriptions as options. Do not promote a proposed baseline, familiar pattern, or agent recommendation into the change contract unless the accountable owner has accepted it. Do not demote behavior that the accountable owner explicitly accepted because repository evidence exposes an implementation consequence. Keep the accepted behavior confirmed and route only a genuinely uncovered decision.
-   Preserve why the requested mechanism is expected to achieve the outcome and
-   the evidence or assumption behind that connection. When a workaround,
-   limitation, or unexpected cost weakens it, expose the affected decision
-   rather than treating a reasonable request as either infallible or invalid.
+3. **Separate requirements from solutions.** Classify outcomes, constraints,
+   accepted designs, proposals and open questions. Preserve mandates with source
+   and rationale. Treat unverified prescriptions as options until owner acceptance.
+   Keep accepted behavior confirmed even when implementation proves difficult.
+   Record why the mechanism should work and the supporting evidence or assumption.
+   When costs, limitations or workarounds undermine fit, reopen only the affected
+   decision.
+
 4. **Map affected surfaces.** Name relevant journey, entry points, domain decisions, state authority, data lifecycle, consumers, contracts, permissions, dependencies, trust or tenant boundaries, attacker-controlled inputs, protected effects, failure/recovery, telemetry, release controls, and owners. Record confidence; omit irrelevant fields.
    When the change involves UX, apply the experience-design composition below
    before finalizing dependent behavior or readiness. UX includes changes to
@@ -71,22 +74,17 @@ choosing a compact result alone does not require the reference.
   end-to-end technical synthesis to `software-system-design`; focused boundaries to
   `service-boundary-design` or `deep-module-design`; and unexplained failure to
   `software-failure-diagnosis`.
-- For UX changes, first check whether accepted experience decisions cover the
-  affected concepts, flows, states, feedback, access, and target environments.
-  Reuse sufficient decisions without loading another design workflow. When a
-  consequential UX choice is missing or contradicted, resolve and read
+- For UX changes check accepted decisions against the affected experience and
+  environments. Skip backend-only work without UX effects. Reuse sufficient
+  decisions directly. For missing or contradicted consequential choices, read
   [experience-design-specification](../experience-design-specification/SKILL.md)
-  and apply its workflow to the affected experience. Supply the outcome,
-  current-behavior evidence, target environments, constraints, accepted decisions,
-  and open UX questions. Address only those gaps or contradictions;
-  a settled small edit needs no full design artifact.
-  Resume this specification with the experience result. Reference accepted
-  decisions in the behavior delta and `CHG-*` claims without copying their
-  authoritative record or promoting proposals to accepted behavior. Keep
-  unresolved consequential UX choices conditional and dependent work `not ready`.
-  If the skill or required decision is unavailable, name the blocked slice and
-  continue independent specification work; do not reconstruct its workflow from
-  its name. Backend-only changes with no UX effect skip this composition.
+  and apply it only to those gaps. Supply outcome, current evidence, environments,
+  constraints, accepted decisions and open questions.
+  Resume with accepted references in the behavior delta and `CHG-*` claims.
+  Keep proposals conditional. If the skill or a required decision is unavailable,
+  name the blocked slice, mark dependent work `not ready` and continue independent
+  work. Do not infer the workflow from its name.
+
 - Leave security threat and control decisions to `software-security-design`;
   compatibility and deprecation to `software-contract-evolution`;
   transition states to `migration-planning`; release controls to
@@ -106,38 +104,16 @@ runtime checks those obligations need. Keep new desired-behavior claims unverifi
 and route their methods to `software-verification`. Preserve known failures and
 evidence limits; document checks do not verify behavior.
 
-## Quality gates
+## Hand off only what is ready
 
-- Recover the outcome and authority independently of the requested
-  implementation shape.
-- Distinguish current, desired, preserved, accidental, and unknown behavior.
-  Use disagreement-rich examples and separate probes from durable claims.
-- Multi-decision, state, effect, or owner change requires the smallest
-  self-contained text flow, table, or diff. Label current, desired, preserved,
-  and unresolved behavior without prescribing implementation.
-- Make scope, non-goals, affected consumers and state, constraints,
-  compatibility, failures, ownership, and consequential assumptions explicit
-  in proportion to risk.
-- Express acceptance claims as observable behavior or properties. Keep
-  unaccepted architecture, authority, protocol, security, data, and recovery
-  choices proposed or unresolved.
-- Define the smallest useful coherent slice. Calibrate readiness to evidence
-  without implying implementation authority, verification, or release
-  approval.
+Use the contract itself as the handoff. For multiple decisions, states, effects
+or owners include one self-contained text flow, table or diff. Mark current,
+desired, preserved, accidental and unknown behavior. Connect evidence-ranked
+examples and affected consumers to observable `CHG-*` claims and the coherent
+slice. State what implementers may rely on, must not infer and still need confirmed.
+Ownerless blocking decisions prevent readiness. Missing paperwork alone need
+not delay reversible work.
 
-## Reject specification theater
-
-- Do not reformat a ticket or accept a requested screen, schema, endpoint, or
-  technology as the behavioral contract.
-- Do not treat precise-looking scenarios, code-shaped acceptance criteria, or
-  complete-looking templates as sufficient evidence.
-- Do not produce a near-diff plan, exhaustive inventory, test strategy,
-  rollout plan, or migration sequence.
-- Do not fill blocking decisions with defaults, copy neighboring artifacts, or
-  mark ownerless consequential questions ready.
-- Do not block a cheap reversible change for document completeness or let a
-  thin specification legitimize a consequential change.
-
-## Completion
-
-Return a compact frame, evidence-ranked current/desired behavior, examples, affected surface, contract, scope/non-goals, labeled `CHG-*` claims, unresolved decisions/routes, coherent slice, and readiness. State what implementers may rely on, must not infer, and still need confirmed.
+Keep implementation steps, test strategy, rollout and migration sequencing
+with their owners. Readiness grants no implementation or release authority
+and establishes no verification result.

@@ -1,41 +1,33 @@
 ---
 name: agentic-environment-engineering
-description: Diagnose, bootstrap, retrofit, or renew the repository-local environment for coding-agent work across the software lifecycle. Use read-only diagnosis for task-path gaps, Bootstrap for minimum working paths, Retrofit for observed friction, and Renew for accepted corrections. Improve discovery, execution, verification, handoff, and learning while routing product meaning, architecture decisions, command compatibility, and release authority to their owners.
+description: Diagnose repository task paths for coding agents, bootstrap a working path, retrofit observed friction, or renew guidance from accepted corrections. Cover discovery through verification and handoff. Leave product meaning, architecture, command compatibility, and release decisions to their owners.
 ---
 
 # Agentic Environment Engineering
 
-Make representative software work discoverable, executable, verifiable, and resumable by a
-coding agent. Cover relevant repository paths from intake and design through review,
-maintenance, and learning. Treat `AGENTS.md` as routing, not proof of readiness.
+Make representative work discoverable, executable, verifiable and resumable.
+Treat `AGENTS.md` as routing. Test the actual path from intake to handoff.
 
 ## Select mode and authority
 
-- **Bootstrap** a new or young repository. Inspect available evidence, conduct a bounded
-  owner interview for scaffold-changing choices, recommend one minimum profile, and
-  materialize accepted or safely reversible environment paths.
-- **Retrofit** an existing repository. Trace grounded task scenarios, improve the
-  environment, and preserve supported behavior, compatibility, baseline failures, and
-  unrelated work.
-- **Renew** after an accepted execution correction, escaped defect, repeated intervention,
-  stale route, or measured burden. Qualify the learning, trial the smallest reusable change,
-  and record its disposition.
-- Treat assessment or recommendation requests as read-only diagnosis,
-  even when they ask whether the repository is agent-ready.
+- **Diagnosis** — keep assessments and recommendations read-only, including
+  readiness questions. Follow the common workflow through diagnosis. Report
+  path evidence, defects versus evidence gaps, repair owners, next actions
+  and verification criteria. Allow no change or unresolved results. Reuse
+  sufficient diagnosis within lifecycle work.
+- **Bootstrap** — establish minimum working paths in a new or young repository.
+- **Retrofit** — fix observed friction while preserving supported behavior,
+  compatibility, baseline failures and unrelated work.
+- **Renew** — evaluate an accepted correction, escaped defect, repeated
+  intervention, stale route or measured burden. Trial the smallest reusable fix.
 
-An explicit Bootstrap, Retrofit, Renew, or agent-ready request authorizes
-behavior-preserving repository knowledge changes and fixed verification wiring. It does not
-authorize new product behavior, domain meaning, application or service architecture,
-production-code redesign, supported-command semantics, external settings, secrets,
-production actions, deletion of a pre-existing path, commits, pushes, deployment, or release
-acceptance. Promotion criteria do not grant execution permission; use existing explicit task
-authorization or adopted policy without asking again for authority already granted.
-
-For read-only assessment, use the common spine through diagnosis, then report
-task-path evidence, material gaps, repair owners, next actions, and verification
-criteria without changes. Distinguish demonstrated defects from missing evidence;
-no change or an unresolved result can be justified. Reuse sufficient diagnosis
-within lifecycle work rather than requiring a separate assessment.
+Explicit Bootstrap, Retrofit, Renew or make-agent-ready requests authorize
+behavior-preserving repository knowledge changes and fixed verification wiring.
+Reuse granted authority or adopted policy. Promotion criteria grant no permission.
+Separate authority is needed for product behavior, domain meaning, application
+or service architecture, production redesign, command semantics, external settings,
+secrets, production actions, deletion of existing paths, commits, pushes,
+deployment or release acceptance.
 
 ## Own the repository environment
 
@@ -62,9 +54,10 @@ deployment, or data architecture. Route missing semantic or structural decisions
 
 ## Bootstrap through evidence and recommendations
 
-Inspect existing evidence before interviewing. Classify scaffold-changing choices and
-recommend one minimum profile. Do not materialize a consequential unresolved choice.
-Design logical information architecture before a file tree.
+Inspect evidence before a bounded owner interview about scaffold choices.
+Classify them and recommend one minimum profile. Design information architecture
+before the file tree. Materialize only accepted or safely reversible paths.
+Leave consequential unresolved choices open.
 
 Read [references/bootstrap.md](references/bootstrap.md) only for Bootstrap decisions and
 its walking skeleton; use existing owners and systems when renewal intake is justified.
@@ -169,27 +162,18 @@ freeze pre-change claims, exercised and omitted scope, skips, and exit semantics
 pre/post scope delta. Use a fixed negative control or independent evidence; the changed
 control cannot certify itself.
 
-## Quality gates
+## Close against the selected mode
 
-- Bootstrap produces an accepted or safely reversible walking skeleton; renewal intake is
-  usable when justified, otherwise explicitly deferred with an activation signal.
-- Retrofit demonstrates a material task-path improvement or an evidence-backed no-op while
-  preserving behavior and baseline failure identity.
-- Renew evaluation ends with an evidence-backed disposition, including no environment change.
-  Promotion requires an accepted correction and passing replay, contrast, and guardrail evidence.
-  Failed or unavailable evidence prevents promotion, not an honest rejection or deferral.
-- Each sampled path reaches minimum sufficient authority and risk-matched evidence.
-  For Bootstrap and Retrofit, sampled work paths reach reviewable results or name the exact
-  unresolved gaps and owners. Claims about design or review quality need their owning verdict;
-  an environment rehearsal alone does not certify them. Untested work classes, partitions, and
-  unavailable independent evidence remain visible.
-- Added files, checks, dependencies, and automation displace demonstrated burden. Superseded
-  instructions and controls do not accumulate silently.
+Report mode, authority, decision frontier or episode, sampled work classes and paths,
+changed owners, stable commands, consolidation, preserved behavior and before/after
+evidence. Name untested partitions, missing independent evidence, blocked slices,
+owners and reopening signals. Require the owning verdict for design or review quality.
+Add machinery only where it removes demonstrated burden.
 
-## Completion
-
-Report the mode, authority, decision frontier or episode, work-class coverage, representative
-paths, changed owners, stable commands, exact evidence and before-and-after limits, preserved
-behavior, and dispositions.
-Name path consolidation, blocked slices, and the next renewal or reopening signal. Bootstrap
-remains incomplete while its accepted runtime or a required official path is unavailable or failing.
+- **Bootstrap** requires an accepted or safely reversible walking skeleton.
+  Keep it incomplete if the accepted runtime or any required official path fails
+  or is unavailable. Provide renewal intake when justified or name its trigger.
+- **Retrofit** must demonstrate material improvement or justify a no-op.
+  Preserve baseline failure identity.
+- **Renew** requires a supported disposition, including rejection or deferral.
+  Promote only an accepted correction with passing replay, contrast and guardrails.

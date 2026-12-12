@@ -1,6 +1,6 @@
 ---
 name: technical-program-orchestration
-description: Orchestrate one accepted technical outcome across concurrent or interdependent workstreams, vertical increments, integration, evidence, replanning, and closure. Use only when distinct drivers need shared steering across dependencies, integration points, decisions, or constraints. Do not use for generic goal pursuit, serial specialist routing, one bounded delivery loop, or multiple teams without coordination topology.
+description: Coordinate one accepted technical outcome across concurrent or interdependent workstreams with distinct drivers, shared constraints, integration or decision dependencies. Manage replanning and closure. Exclude generic goal pursuit, serial routing, single-change delivery and multiple teams without actual coordination needs.
 ---
 
 # Technical Program Orchestration
@@ -47,26 +47,17 @@ Read [references/program-orchestration.md](references/program-orchestration.md) 
 9. **Run the evidence control loop.** At each review, compare integrated evidence with the outcome and assumptions. Refresh workstream and program frontiers; re-evaluate dominant or coupled constraints; and stop, split, resequence, escalate, or narrow work. Preserve why forecasts, commitments, topology, or the constraint model changed.
 10. **Close deliberately.** Verify the integrated outcome, consumer adoption, operational ownership, remaining risk, cleanup, and support transition. Close or hand off every workstream, retire temporary coordination, and route accumulated architectural learning to `retrospective-architecture-review` only when foundational design should be reconsidered.
 
-## Quality gates
+## Test convergence
 
-- One owned outcome, integrated evidence, and end-to-end topology are explicit.
-- The constraint model is evidence-labeled as dominant, coupled, or not yet supported. Every active workstream has a driver, recoverable contract, frontier, and closure or re-entry condition.
-- Canonical local detail is linked, not duplicated.
-- Hard dependencies name provider, consumer, need, integration contract, evidence, and escalation.
-- Local work can advance independently; integration and verification precede final convergence.
-- Decision, risk, coordination, and execution authority remain distinct; forecast changes retain assumptions.
-- Closure covers adoption, operations, handoff, coordination cleanup, and unresolved risk.
+Trace the outcome through the canonical program surface to integrated evidence.
+Link local contracts instead of copying status or requiring files per stream.
+Check each driver, consumer, frontier and closure or re-entry condition.
+For hard dependencies show provider, consumer, need, contract, evidence and
+escalation. Preserve local execution and separate decision, risk and coordination rights.
 
-## Reject program theater
-
-- Reject task dumps without a value path, contracts, or topology; one file per workstream; copied status; and percent complete without integrated evidence.
-- Workstreams lacking a driver, frontier, consumer, or completion evidence.
-- Keeping teams busy while the constraint or integration path waits.
-- Late giant-bang integration or program machinery justified only by team count.
-- Forcing one bottleneck when evidence shows coupled constraints or has not identified a dominant limiter.
-- Central control of local execution or decisions.
-- Estimates without scope, capacity, uncertainty, and update triggers; activity presented as outcome progress.
-
-## Completion
-
-Return or update the outcome contract, canonical program surface, delivery topology, workstream contracts and links, local and program frontiers, evidence-labeled constraint model, integration and decision state, evidence trend, forecast assumptions, next interventions, cleanup, unresolved risk, and accountable closure or re-entry conditions.
+Report local and program frontiers, integration and decision state, evidence
+trend and next intervention. Label constraints dominant, coupled or unsupported
+using evidence. Forecast with scope, capacity, uncertainty and update triggers.
+Track progress by integrated value. Verify before closure and account for
+adoption, operations, handoff, coordination cleanup, residual risk and accountable
+re-entry.

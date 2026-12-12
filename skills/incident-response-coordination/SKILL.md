@@ -1,6 +1,6 @@
 ---
 name: incident-response-coordination
-description: Coordinate live software incident response through accountable command, customer-impact stabilization, delegated workstreams, communications, evidence preservation, and deliberate recovery handoff. Use during outages, severe degradation, multi-service incidents, escalation, or response confusion. Support a human incident commander; do not claim command authority or execute risky mitigation without explicit delegation or a tested, pre-authorized bounded runbook.
+description: Support a human commander during outages, severe degradation, escalation or confused live response. Coordinate stabilization, workstreams, communications, evidence and recovery handoff. Risky mitigation requires explicit delegation or a tested, pre-authorized bounded runbook. Leave postmortems to incident-learning.
 ---
 
 # Incident Response Coordination
@@ -40,22 +40,14 @@ Use the existing incident surface. Keep impact, severity, trend, commander and d
 
 Do not create a second incident record. For advice-only requests, return the live view and next decisions without external mutation.
 
-## Quality gates
+## Update the handoff as conditions change
 
-- Commander, delegation, impact, trend, and stabilization objective are current;
-  coordination, diagnosis, mitigation, communications, and recovery have clear owners.
-- Consequential action has proportional authority, scope, observation, abort, and fallback.
-- Facts, hypotheses, decisions, and results remain timestamped and distinct; workstreams do not conflict silently.
-- Communications protect attention and state uncertainty.
-- Pacing, handoff, restoration, residual risk, closure authority, and preserved evidence are explicit.
+During response keep one timestamped picture of command, delegation, impact
+trend, stabilization goal, workstream owners, conflicts, decisions, risks,
+communications and next checkpoint. Separate observations, hypotheses and
+results. Protect commander attention, rotate fatigued responders and keep
+cause debates or redesign off the stabilization path.
 
-## Reject response failure modes
-
-- The agent becomes commander, the commander becomes primary fixer, or root-cause debate delays mitigation.
-- Status reports omit impact, decisions, or uncertainty; green dashboards substitute for recovery evidence.
-- Risky mitigation lacks authority, observation, or retreat; speculation becomes fact.
-- Fatigue and handoffs remain invisible; postmortem, blame, or redesign displaces response.
-
-## Completion
-
-During an active incident, return or update the current operational picture, impact trend, stabilization objective, roles, workstreams, decisions, risks, communications, and next command checkpoint. At recovery transition, return the stability evidence, residual hazards, temporary controls, ownership, follow-up obligations, and preserved questions for incident learning. Do not declare the incident resolved or a risk accepted on behalf of the accountable commander.
+At recovery show customer stability beyond dashboard health. Transfer residual
+hazards, temporary controls, owners, follow-up, evidence and learning questions.
+Leave closure to the commander and risk acceptance to its authorized owner.

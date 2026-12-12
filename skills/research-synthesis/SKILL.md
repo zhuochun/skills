@@ -1,6 +1,6 @@
 ---
 name: research-synthesis
-description: Produce a bounded cross-source synthesis of what high-trust evidence supports, contradicts, or leaves unresolved, with claim provenance, applicability, confidence, and gaps. Use for literature reviews and comparisons across papers, standards, reports, guidance, or datasets. Exclude one-source summaries, current-system orientation, local domain modeling, regulated applicability, verification design or execution, and downstream recommendations or decisions.
+description: Synthesize what multiple sources support, contradict or leave unresolved. Use for literature reviews or comparisons of studies, standards, guidance, reports and datasets with claim-level provenance and applicability. Exclude single-source summaries, system mapping, domain modeling, regulated applicability, verification and downstream decisions.
 ---
 
 # Research Synthesis
@@ -56,24 +56,16 @@ Use [references/evidence-synthesis-record.md](references/evidence-synthesis-reco
 - `technical-writing` owns a durable reader artifact and its reading path. When cross-source evidence is needed, `research-synthesis` supplies the evidence foundation; it does not own the tutorial, article, or documentation structure.
 - For one artifact, use repository capture or summarization when available; otherwise summarize or extract it directly.
 
-## Quality gates
+## Bound the answer
 
-- Question, relevance, scope, freshness, and stop condition are explicit; authorized local coverage was checked when applicable.
-- Execution depth is proportionate; compact answers omit research-record machinery, and full records exist only for consequence, reuse, reconstruction, or handoff.
-- Source classes fit claims and disclose incentives or independence limits.
-- Consequential conclusions trace to exact evidence and remain distinct from inference.
-- Counterevidence, negative results, newer versions, and different contexts were sought.
-- Empirical findings retain method, population, outcome, and transfer boundary; normative documents are not outcome evidence.
-- Contradictions and access gaps remain visible; confidence avoids invented precision.
-- The answer precedes source inventory and process.
+Lead with what the evidence supports for the stated question and use.
+Cite material claims at passage, figure, table, data or version level.
+Separate inference, contradictions, access gaps, applicability and confidence.
+State sufficiency and where to stop or route. For full records add reusable
+claim keys, source limitations, stop rationale and any next probe.
 
-## Reject weak synthesis
-
-- Do not return bibliographies or summary piles as conclusions, count sources as votes, treat repeated citations as independent, or equate vendor guidance, cases, benchmarks, preprints, standards, and independent studies.
-- Consequential claims need passage-, figure-, table-, data-, or version-level support.
-- A bounded search cannot alone establish absence, consensus, causality, safety, or generality.
-- Breadth, polish, or durable artifacts cannot hide weak or inconclusive evidence.
-
-## Completion
-
-For the compact path, return the inquiry and scope, bounded answer, exact citations for material claims, contradictions and gaps, applicability limits, confidence, and stop or route. For the full workflow, add keyed reusable claims, source limitations, stop rationale, and any next probe. State whether the evidence is sufficient for its declared use. Do not label a downstream decision approved, rejected, compliant, noncompliant, safe, or unsafe.
+Check whether apparent agreement traces to one source. Seek newer versions,
+negative findings and different contexts. Preserve method, population and
+outcome when transferring findings. Standards specify obligations without
+proving outcomes. A bounded search alone cannot establish absence, consensus,
+causality, safety or generality. Leave approval and compliance to their owners.

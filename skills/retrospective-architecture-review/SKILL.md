@@ -1,6 +1,6 @@
 ---
 name: retrospective-architecture-review
-description: Reconsider one completed software design after implementation, repeated change, operation, incidents, support, or ownership creates a material knowledge delta. Recover commitments, compare alternatives, and recommend retain, quarantine, prune, reshape, or rebuild without modification. Exclude portfolio discovery, routine implementation review, weak first design passes, and already-decided refactors; use architecture-improvement-assessment for broad investment ranking.
+description: Reassess one completed software design after implementation, change, operations or incidents reveal material new evidence. Recommend retain, quarantine, prune, reshape or rebuild without editing. Exclude first drafts, routine diff review and decided refactors. Route portfolio ranking to architecture-improvement-assessment.
 ---
 
 # Retrospective Architecture Review
@@ -47,22 +47,17 @@ Propose the scale and consequence classification. Let the accountable human conf
 
 Read [references/retrospective-architecture-review.md](references/retrospective-architecture-review.md) only when building a commitment ledger, comparing candidates or routes, or producing a durable report.
 
-## Quality gates
+## Challenge the recommendation
 
-- A material knowledge delta justifies review of one completed design.
-- Conceptual work and accidental friction are distinguished; code, understanding, intent, and operations are proportionately considered.
-- Declared, tested, observed, and inferred commitments are reconciled with explicit dispositions.
-- The current design is a real alternative; the recommendation explains economics, reversibility, proof, uncertainty, and learned structure.
-- Materially structural routes require the smallest self-contained text comparison of current baseline and credible candidates. Mark preserved, changed, and unresolved elements; rendering is optional.
-- Optional complexity with unproven benefit receives a credible lower-complexity alternative and an evidence burden, without presuming removal.
-- Rebuild waits until important commitments have another source of truth.
-- Accountable decisions and follow-up are named; the target remains unchanged.
+Compare retention against credible alternatives on cost, reversibility, proof
+and uncertainty. For structural choices show one self-contained text comparison
+of current and candidate designs. Mark preserved, changed and unresolved elements.
+Test optional complexity against a simpler alternative and name the evidence
+needed to keep it. Age, framework or line count alone cannot settle the choice.
 
-## Reject weak retrospective reviews
-
-- Do not use retrospective framing for a weak first pass, ordinary review, or portfolio assessment.
-- Do not recommend change from age, language, framework, aesthetics, line count, or doctrine.
-- Do not mistake cleaner representation for resolved meaning, or merge distinctions without comparing purpose, invariants, consumers, and pressure.
-- Do not hide behavior or support-policy changes, nor preserve history without an accountable decision.
-- Documentation alone is not consolidation when knowledge can become structure, tests, defaults, or boundaries.
-- Do not rebuild without commitments, oracles, or migration evidence, or let archaeology replace the next decision.
+Before merging distinctions compare purpose, invariants, consumers and change
+pressure. Trace declared, tested, observed and inferred commitments to explicit
+dispositions. Require accountable support changes. Prefer encoding learning
+in structure, tests, defaults or boundaries where feasible. Defer rebuild until
+commitments have another source of truth, oracles and migration evidence.
+Name next owners and leave the target unchanged.

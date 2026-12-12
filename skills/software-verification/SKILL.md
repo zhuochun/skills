@@ -1,6 +1,6 @@
 ---
 name: software-verification
-description: Design or execute risk-proportionate software verification by binding engineering claims to fixed methods, oracles, environments, and inspectable evidence. Use for architecture testing, undefined coverage, stale or missing evidence, named claims that must run, or an independent final check. Keep inner-loop feedback, fresh-context verification, design decisions, and release authority distinct.
+description: Design or execute software verification for architecture tests, coverage gaps, stale evidence, fixed claims or independent final checks. Bind claims to methods, oracles, environments and inspectable results. Distinguish inner-loop feedback from fresh-context verification. Leave design and release decisions to their owners.
 ---
 
 # Software Verification
@@ -134,22 +134,14 @@ Read [references/evidence-execution.md](references/evidence-execution.md) when
 execution needs a durable ledger, attempt or counterexample record, non-obvious
 method-boundary prompts, reviewable expectations, or independence calibration.
 
-## Quality gates
+## Bound the verdict
 
-- Every material claim traces by key and label to a frozen oracle or explicit
-  gap; results retain matching snapshot and environment identity.
-- Methods exercise the uncertainty they own and state what they cannot prove.
-- Failures, inconclusive results, omitted evidence, flaky attempts, and
-  counterexamples remain visible.
-- Risky execution respects authorization, isolation, stops, and cleanup.
-- Independent claims identify the distinct context, criteria, evidence, owner,
-  or rejection right that makes the verdict independent.
-- Evidence remains distinct from release, cutover, risk, and support decisions.
+Trace each material key and label to a frozen oracle or explicit gap, snapshot
+and environment. Report method limits, failures, counterexamples, flaky attempts,
+omissions and inconclusive results. Limit dynamic claims to workloads, populations,
+schedules, failures and instrumentation exercised. Test counts and reviews alone
+cannot establish coverage.
 
-## Reject verification theater
-
-- Do not count tests, coverage, dashboards, model reviews, or formal artifacts
-  as universal confidence.
-- Do not infer dynamic behavior that the workload, population, schedule,
-  failure, or instrumentation did not exercise.
-- Do not let the same agent's narrative certify that required work occurred.
+Identify what makes judgment independent, including context, criteria, evidence,
+owner and rejection authority as applicable. The producer's account cannot certify
+execution. Separate results from release, cutover, risk and support decisions.

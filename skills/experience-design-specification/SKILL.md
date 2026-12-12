@@ -1,6 +1,6 @@
 ---
 name: experience-design-specification
-description: Design a reviewable user experience for an intended outcome through user-facing concepts, task flows, information hierarchy, interaction states, feedback, and recovery. Use before implementation when people would otherwise invent consequential UX choices. Route opportunity validation to product discovery, fixed-candidate review to specification-review, and small clear edits directly to implementation.
+description: Specify a user experience when implementers would otherwise invent consequential UX decisions. Design task flows, information hierarchy, interaction states, feedback and recovery. Route opportunity validation to product-opportunity-discovery, a fixed candidate to specification-review and clear small edits directly to implementation.
 ---
 
 # Experience Design Specification
@@ -118,23 +118,14 @@ design proposal whose choices, evidence, and unresolved dependencies are visible
   `software-security-design`. An unresolved specialist decision blocks only
   the dependent design slice. State missing owners rather than inventing policy.
 
-## Reject weak results
+## Walk the proposed experience
 
-- Reject a screen inventory without a task path or a happy path that conceals
-  consequential state, permissions, external effects, or recovery obligations.
-- Do not use visual polish, fewer clicks, familiar widgets, or passing mechanical
-  checks as proof of comprehension, task success, or accessibility.
-- Do not infer operational behavior from a static mockup or claim user testing
-  from a designer walkthrough. Keep illustrative content labeled.
-- Keep product language about the user's task. Expose implementation detail only
-  when it helps the user make a meaningful decision.
-- Do not turn this workflow into a universal UX audit, brand system, research
-  program, implementation plan, or mandatory document template.
+Return the task, inspectable path, rationale and disposition. Show how permissions,
+state, external effects, recovery, accessibility and continuity vary by environment.
+Use task language. Include technical details, alternatives or open choices only
+where they change a decision.
 
-## Completion
-
-Return the task frame, evidence limits, inspectable proposed experience,
-decision rationale, material interaction and access behavior, and disposition.
-Include consequential environment differences and continuity expectations.
-Include alternatives and open decisions only where they change the design.
-Distinguish owner acceptance, design confidence, and observed validation.
+Label illustrative content. Separate acceptance, design confidence and observed
+validation. Mockups cannot establish runtime behavior. Walkthroughs, polish,
+click counts and mechanical checks cannot prove user success or accessibility.
+Keep the review scoped to the task.

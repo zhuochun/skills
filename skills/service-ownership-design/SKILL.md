@@ -1,6 +1,6 @@
 ---
 name: service-ownership-design
-description: Design or assess whether a team and its enabling environment can sustainably own a production service across delivery, operation, support, improvement, and retirement. Use for handover due diligence, ownership transfer, expanded full-cycle responsibility, reduced handoffs, on-call change, or review of nominal ownership. Exclude headcount justification, work dumping, and unsafe consolidation of regulated or high-risk duties.
+description: Assess whether a team can sustainably own a production service through delivery, operation, support and retirement. Use for handover, on-call changes, fewer handoffs or expanded responsibility. Exclude headcount justification, work dumping and unsafe consolidation of regulated or high-risk duties.
 ---
 
 # Service Ownership Design
@@ -49,23 +49,16 @@ full model comparison only when the operating model is open.
 
 Read [references/service-ownership-readiness.md](references/service-ownership-readiness.md) when assessing pager sustainability or handoff, or when a durable readiness assessment or transition record is needed.
 
-## Quality gates
+## Test readiness before transfer
 
-- One service promise and lifecycle anchors traced build and operation work.
-- Responsibility, authority, capability, and feedback remain distinct.
-- Materially different models include the smallest self-contained text comparison of responsibility, authority, capability, feedback, and handoffs. Keep transfer stages and unresolved owners explicit; rendering is optional.
-- Cognitive and interrupt load use evidence.
-- Platform and specialist prerequisites precede expanded ownership.
-- The model explains retained handoffs and controls.
-- Transition includes coexistence, support, verification, and retreat.
+Trace one service promise through build and operation. For competing models
+compare responsibility, authority, capability, feedback and handoffs in one
+self-contained text view. Mark transfer stages, retained controls and unresolved
+owners. Shared ownership needs decision rights, escalation and a primary responder.
 
-## Reject weak ownership changes
-
-- Reject org-chart ownership without control, on-call as first learning, or removal of specialist capacity while retaining its work.
-- Do not impose full-cycle responsibility beyond capacity.
-- Shared ownership needs decision rights, escalation, and a primary responder.
-- Team-boundary changes do not repair architectural coupling.
-
-## Completion
-
-For a full ownership assessment, return the service frame, ownership trace, handoff and authority findings, load and readiness assessment, model comparison, recommendation, prerequisites, transition stages, sustainability signals, retreat conditions, and decision owners.
+For full assessments ground load and readiness in cognitive demand and interrupts.
+Name decision owners. Secure platform and specialist support before expanding
+duties. Retain specialist capacity while its work remains.
+Require learning before on-call. Keep duties within capacity. Identify coupling
+that reassignment leaves intact. Recommend stages with coexistence, support,
+verification, sustainability signals and retreat conditions.

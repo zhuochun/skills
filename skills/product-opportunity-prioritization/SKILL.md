@@ -1,6 +1,6 @@
 ---
 name: product-opportunity-prioritization
-description: Prioritize product opportunities and bets against explicit outcomes, strategy, customer evidence, obligations, capacity, dependencies, risk, and learning horizon. Use for outcome roadmaps, reframing feature backlogs, choosing among customer problems, balancing near-term and uncertain bets, or reviewing allocation. Exclude company-wide capital governance, discovery from scratch, and delivery sequencing after priorities are accepted.
+description: Prioritize framed product opportunities against outcomes, strategy, capacity, obligations and risk. Use for outcome roadmaps, feature backlogs, competing customer problems or balancing near-term and uncertain bets. Exclude company capital governance, discovery from scratch and delivery sequencing after acceptance.
 ---
 
 # Product Opportunity Prioritization
@@ -33,23 +33,15 @@ Allocate scarce product attention and capacity through inspectable judgment. Pri
 
 Discovery tests opportunities and solutions; prioritization allocates attention among sufficiently framed bets. Fund discovery for material uncertainty and reopen priority when evidence reframes the opportunity. Preserve supplied hypothesis keys and labels. Cite evidence links and limits in the existing surface; require no handoff artifact.
 
-## Quality gates
+## Stress-test the allocation
 
-- Scope, outcome, strategy, horizon, capacity, and decision owner are explicit. Opportunities differ from solutions; optional bets differ from obligations, enablement, carryover, and risk reduction.
-- Evidence quality, prevalence, freshness, assumptions, and unknowns are visible.
-- Comparisons use defensible groups or explain cross-group judgment without false precision.
-- The portfolio covers value, strategy, feasibility, dependencies, risk, learning, displaced work, and capacity.
-- Every disposition has rationale; material bets have evidence windows, owners, revision triggers, and a next decision.
-- Claims remain within the bounded product scope and evidence.
+Show what the next included bet displaces. Verify obligations and consequences.
+Include dependencies, iteration, enablement and operations in capacity.
+Challenge rankings driven by votes, sponsors, parity, sales, ease of measurement
+or a formula. Give uncertain bets time to learn and a credible stop condition.
 
-## Reject prioritization theater
-
-- Do not rank requests before recovering opportunities, or let votes, sponsorship, parity, sales, or a formula become authority. Do not optimize for easy certainty until important uncertain bets disappear.
-- Mandatory work needs a real obligation and proportional consequence.
-- Do not rationalize a predetermined list or freeze annual direction into detailed solutions.
-- Give long-horizon bets enough time to learn, but retain stop decisions.
-- Review on credible learning cycles and never claim feasibility without capacity, dependencies, iteration, enablement, and operations.
-
-## Completion
-
-Return the priority frame and authority, normalized candidate set, evidence and uncertainty, comparable groups, decision criteria, feasible portfolio options, selected and non-selected dispositions with rationale, displaced work, evidence-matched review triggers, and routed next work. Distinguish a recommendation from an authorized roadmap decision and state what evidence could change it.
+Return the bounded frame and authority, normalized candidates, comparable groups,
+criteria, evidence quality and uncertainty. Explain cross-group judgments,
+feasible options, selected and declined bets, owners, routed work and evidence
+that would reverse each material decision. Distinguish a recommendation from
+an authorized roadmap. Keep long-range direction open to solution changes.

@@ -1,6 +1,6 @@
 ---
 name: architecture-improvement-assessment
-description: Discover and rank architecture improvement opportunities across an existing software scope before one redesign target is selected. Use for portfolio health checks, accumulated architecture drift, fresh-eye reassessment, modernization priorities, fragile hotspots, testing difficulty, or ownership friction. Route scenario and latent risk judgments to software-risk-assessment, completed-design learning to retrospective-architecture-review, and architecture testing to software-verification.
+description: Rank architecture improvements across an existing portfolio before choosing a redesign. Use for fresh-eye reassessment, drift, hotspots, modernization priorities, test difficulty, or ownership friction. Route scenario and latent risk to software-risk-assessment, learning from a completed design to retrospective-architecture-review, and architecture tests to software-verification.
 ---
 
 # Architecture Improvement Assessment
@@ -42,18 +42,12 @@ Choose a posture only while the decision remains which opportunity deserves inve
 
 Read [references/architecture-improvement-assessment.md](references/architecture-improvement-assessment.md) only when a formal candidate card, ranking rubric, or durable assessment report is needed.
 
-## Quality gates
+## Challenge the ranking
 
-- The portfolio spans the declared scope; each candidate ties evidence and domain intent to a recurring cost mechanism and a boundary that improves change, tests, operations, or comprehension.
-- Counterview preserves supported behavior and proven constraints; comparative work reconciles disagreement into one evidence-explained ranking.
-- Candidates remain unselected and stop short of several redesigns; migration, compatibility, reversibility, decisions, and uncertainty stay explicit.
-- No implementation begins before selection and authorization.
-- Report no supported investment when evidence warrants it; route check design
-  or execution to `software-verification` and a bounded diff to `code-review`.
-
-## Reject common failure modes
-
-- Do not optimize counts or preferred styles, condemn all duplication, hide complexity in a god module, or propose interfaces before behavior and ownership are coherent.
-- Do not call repeated work independent or fresh when assumptions, evidence, and authority to reject are unchanged.
-- Use history to recover constraints and rationale, not to grant old solutions permanent authority.
-- Do not duplicate one-proposal risk evaluation, one-design retrospective review, or implementation.
+Drop any candidate whose only support is a count, duplication or style preference.
+Show which recurring domain cost disappears, where complexity moves and what
+compatibility costs remain. Reject centralization that merely hides the cost.
+History explains constraints. A fresh assessment needs distinct evidence or
+assumptions and authority to reject. Leave implementation pending selection
+and authorization. Route check design or execution to `software-verification`
+and bounded diffs to `code-review`.

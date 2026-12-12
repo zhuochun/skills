@@ -1,6 +1,6 @@
 ---
 name: scoped-change-implementation
-description: Implement a ready, authorized, bounded feature, enhancement, integration, configuration change, or causally supported fix in coherent vertical slices while preserving conventions, unrelated work, behavior, and controls. Fix authority does not establish cause; route unexplained failures to software-failure-diagnosis, pure structure to behavior-preserving-refactoring, and disposable learning to disposable-prototyping.
+description: Implement an authorized bounded feature, integration, configuration change or causally supported fix in vertical slices. Preserve unrelated work, behavior and controls. Route unexplained symptoms to software-failure-diagnosis, structural changes alone to behavior-preserving-refactoring and disposable experiments to disposable-prototyping.
 ---
 
 # Scoped Change Implementation
@@ -13,17 +13,16 @@ Turn an understood change into maintained software through small steps that exer
 - Treat authorization, bounded scope, and causal readiness as separate gates. Route even a small fix with an unexplained symptom to `software-failure-diagnosis` first.
 - Route a disposable behavior, state, UI, or interaction artifact to `disposable-prototyping`; do not harden exploratory code accidentally.
 - Be the sole primary executor for a behavior-changing slice. Route pure structure to `behavior-preserving-refactoring`; for mixed work, follow the nominated executor and borrow only necessary neighboring checks.
-- Consume accepted scope, claims, design, assurance, and valid evidence. Reopen only the affected decision when new evidence undermines the approach's fit to the outcome or operating constraints, or blocks authorized behavior. Preserve accepted behavior until an authorized revision.
+- Reuse accepted design, assurance and valid evidence. Reopen only decisions undermined by new evidence. Preserve accepted behavior pending authorized revision.
 - Read repository instructions, local conventions, relevant decisions, tests, and the current worktree before editing. Preserve unrelated and partially completed user work.
 - State the outcome, supported behavior, non-goals, hard constraints, and consequential assumptions. Do not enlarge a local change into an architecture migration.
-- Consume supplied `CHG-*` claims, labels, evidence, non-goals, and unresolved decisions; reconcile contradictions rather than rewriting them. A local reversible change may use a compact inline contract.
-- A supplied design or plan is intent and decision context, not permission to ignore contradictory code, runtime, data, or consumer evidence.
+- Preserve all supplied claim keys and labels, including `CHG-*`, non-goals, evidence and open decisions. Reconcile plans with code, runtime, data and consumer evidence. A reversible local change may use an inline contract.
 - Do not perform production experiments, releases, external writes, destructive operations, or irreversible migrations without explicit authority and safeguards.
 
 ## Implementation workflow
 
 1. **Trace the current behavior.** Follow the user or caller path through entry point, decisions, state, effects, dependencies, and observable outcome. Identify the smallest public or operational seam that can prove the requested difference.
-2. **Consume or define the contract.** Use supplied claims or owner decisions; apply the reopening rule above when new evidence or an uncovered case requires reconsideration. Otherwise name changed behavior, preserved invariants, consumers, compatibility, controls, evidence, and non-goals. Reconcile code, tests, docs, data, and expectations. Preserve supplied `SEC-*` requirements and threat boundaries. Stop when conflict requires an unauthorized behavior, compatibility, state, security, data, or recovery decision; name competing outcomes and route to `software-change-specification`, `software-security-design`, or the narrower owner. Preserve existing claim keys and labels.
+2. **Resolve the contract.** Reconcile owner decisions, tests, documentation and expectations. Identify changed behavior, invariants, consumers, compatibility, controls and evidence. Preserve `SEC-*` requirements and threat boundaries. If conflict requires unauthorized behavior, compatibility, state, security, data or recovery choices, stop. Name competing outcomes and route to `software-change-specification`, `software-security-design` or the narrower owner.
    - Prove each requested behavioral distinction is executable from information at its decision seam. Name the observable input, state, event, or capability separating outcomes that must differ.
    - If required states are indistinguishable there, stop and identify the missing signal, contract rule, or owner decision. Do not invent a heuristic, broaden acceptance, or weaken an invariant.
    - Keep moving on routine implementation choices whose outcomes remain inside the accepted contract; lack of a prescribed code shape is not behavioral ambiguity.
@@ -49,28 +48,16 @@ Turn an understood change into maintained software through small steps that exer
 
 Read [references/change-execution.md](references/change-execution.md) only when no accepted specification exists and a compact contract is needed, or when a slice record, deviation record, or completion ledger materially improves execution, handoff, or re-entry.
 
-## Quality gates
+## Close against the delivered behavior
 
-- Change stays within outcome and non-goals; every edit advances end-to-end behavior, preservation, evidence, cleanup, or named risk retirement.
-- The diff follows ownership and conventions or explains deviation.
-- A reviewer can recover the behavioral reason for each material edit without unrelated archaeology.
-- Checks observe supported behavior or contracts and trace to an executed environment.
-- If completion includes a running system, verify its actual revision, configuration,
-  and relevant contract versions through the requested consumer path. Use only
-  authorized operational actions; otherwise report the unverified runtime outcome.
-- Assess consequence, irreversibility, uncertainty, and novelty before closure.
-  Use independent `code-review` when these leave material risk beyond builder
-  checks, or the user or repository requires it. Small reversible work with
-  adequate evidence can close directly when no review requirement applies.
-- When independent review is required, resolve applicable actionable findings and
-  obtain focused independent confirmation after material fixes before closure.
-- Failure-path checks reject unexpected success and distinguish the promised system failure from test-generated failure.
-- Every required behavior branch has an available discriminating signal, or the change stops with the missing information or decision named.
-- Changed trust boundaries preserve accepted `SEC-*` requirements, secure defaults, authorization, sensitive-data handling, dependency controls, and explicit exceptions where applicable.
-- Temporary paths and controls have owners and exits; one authoritative behavior path remains.
-
-## Reject weak implementation
-
-- Short diffs can still create costly exceptions; avoid unrelated rewrites, broad renames, upgrades, and frameworks. Deliver one end-to-end behavior before horizontal layers.
-- Reject pass-through abstractions and hypothetical configurability.
-- Do not hide behavior changes or claim success from compilation, one convenient test, or confidence alone.
+- Tie each material edit to behavior, preservation, evidence, cleanup or risk.
+  Explain deviations from conventions. Remove unrelated changes of your own,
+  pass-through abstractions and speculative options. Give temporary controls
+  owners and exits. Preserve explicit security exceptions and one authoritative path.
+- Record executed environments. For running outcomes verify the actual revision,
+  configuration and contract versions through the requested consumer path.
+  Without operational authority report the unverified outcome.
+- Require independent `code-review` when requested, mandated or when consequence,
+  irreversibility, uncertainty or novelty leaves material risk beyond builder checks.
+  Resolve actionable findings and obtain independent confirmation of material fixes.
+  Small reversible work with adequate evidence and no review requirement can close directly.

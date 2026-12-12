@@ -1,6 +1,6 @@
 ---
 name: software-security-design
-description: Design or revise a change-level secure-by-design contract across delivery. Use for threat modeling or when attacker-controlled inputs, protected data or effects, identity, secrets, dependencies, tenant boundaries, privilege, AI agents, or unsafe defaults create material security decisions. Produce prioritized threat paths, security requirements, secure defaults, control ownership, assurance obligations, and residual-risk routes; exclude organization-wide security-program assessment.
+description: Design change-level security requirements, secure defaults and assurance for threat modeling, protected effects, untrusted inputs, identity, secrets, dependencies, tenancy, privilege or AI agents. Prioritize threats, identify control owners and route residual risk. Exclude organization-wide security program assessments.
 ---
 
 # Software Security Design
@@ -134,42 +134,19 @@ controls and assurance. Read only the relevant assurance sections.
   Security design defines the required outcome and threat boundary, not a
   passing result or release decision.
 
-## Quality gates
+## Gate the dependent action
 
-- Protected outcomes, attacker capabilities, trust boundaries, and exposure
-  are explicit enough to bound credible threat paths.
-- Plausibly applicable surfaces are included or have an evidence-backed
-  exclusion and reopening condition; retained threats have a relative priority.
-- Each material threat has a disposition, owner, evidence status, and linked
-  requirement or accepted residual risk.
-- Each `SEC-*` requirement names its enforcement authority, failure behavior,
-  secure default, lifecycle, and falsifiable outcome where applicable.
-- Controls reduce, prevent, contain, detect, or recover from a named path;
-  defense in depth addresses distinct failures rather than duplicated theater.
-- Alternate and degraded paths cannot silently bypass stronger primary-path
-  controls.
-- Consequential work has an executable, safely handled independent-challenge
-  handoff or remains not ready for the dependent action.
-- Readiness preserves unresolved product, architecture, privacy, compliance,
-  operational, and risk-acceptance authority.
+Return the bounded security frame, prioritized paths and evidence-backed
+exclusions with reopening conditions. For each material path link evidence,
+owner and disposition to accepted residual risk or a `SEC-*` requirement.
+Show enforcement authority, secure default, failure behavior, lifecycle and
+falsifiable outcome. Name exception owners. Check alternate and degraded paths.
+Require distinct failure coverage from layered controls. Internal location,
+client visibility, scanner results and checklists alone establish no protection.
 
-## Reject security theater
-
-- Do not substitute a vulnerability taxonomy, scanner result, compliance
-  mapping, authentication feature, encryption label, or long checklist for a
-  subject-specific threat and control trace.
-- Do not demand every control for every change, equate internal with trusted,
-  or assume a hidden client control protects a server effect.
-- Do not prescribe custom cryptography, collect secrets for analysis, put
-  sensitive findings in an unapproved channel, expose more exploit detail than
-  the authorized reviewer needs, or perform active testing without explicit
-  authority and safeguards.
-- Do not mark the design secure, compliant, verified, or accepted. State the
-  exercised scope, evidence limits, residual risk, and accountable next use.
-
-## Completion
-
-Return a compact security design with the security frame, included surfaces,
-prioritized threat paths, evidence-backed exclusions, `SEC-*` requirements, secure defaults, control and exception
-ownership, safely handled findings, verification and independent-challenge
-obligations, unresolved routes, residual risks, and a defined disposition.
+Do not prescribe custom cryptography or collect secrets. Limit sensitive details
+to the authorized review need and channel. Active testing requires explicit
+authority and safeguards. For consequential work require a safely executable
+independent challenge handoff or report not ready. State verification needs,
+scope limits, unresolved routes, residual risks and disposition. Leave security,
+compliance, verification and acceptance verdicts to accountable owners.

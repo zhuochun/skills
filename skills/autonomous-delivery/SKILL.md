@@ -1,6 +1,6 @@
 ---
 name: autonomous-delivery
-description: Complete an authorized software change while detecting, applying, and integrating the specialist judgments it needs. Use for requests such as go fix it or take this through completion. Own continuity and verification; keep routine choices moving, and pause dependent work for unresolved consequential judgment, missing authority, or unsafe execution.
+description: Carry one authorized software change through delivery and verification. Use for “go fix it” or “take this through completion” when specialist judgments need integration. Keep reversible choices moving. Pause only dependent work for consequential uncertainty, missing authority, or unsafe execution.
 ---
 
 # Autonomous Delivery
@@ -11,82 +11,61 @@ debrief while specialist skills retain their decisions and evidence contracts.
 
 ## Establish the execution boundary
 
-- Treat an implementation request as authority for necessary local discovery,
-  design, edits, and checks within its scope. Discussion, diagnosis, planning,
-  or review alone authorizes only the requested result.
-- Recover the outcome, non-goals, constraints, existing decisions, and action
-  permissions from the request and repository before asking the user.
-- Reuse explicit authorization and adopted policy. Do not ask again for an
-  already authorized action unless its scope, conditions, or consequences change.
-- Choose routine means independently when the outcome remains within that
-  boundary. Record a reversible assumption and continue when an alternative
-  would change only implementation detail.
-- Preserve unrelated work and existing authoritative records. Use the current
-  issue, specification, or change surface when durable state is needed.
-- Keep one primary executor responsible for the outcome. Apply specialist
-  workflows in the current session or delegate permitted, bounded work;
-  routing alone does not complete the specialist result.
-- A skill supplies advisory instructions. Existing hooks, permissions, checks,
-  and branch controls remain enforceable boundaries; do not bypass them.
+- Recover outcome, non-goals, constraints, decisions and permissions from the
+  request and repository. Implementation covers necessary in-scope local discovery,
+  design, edits and checks. Discussion, diagnosis, planning or review alone
+  authorizes only that result.
+- Reuse explicit authority and adopted policy unless scope, conditions or
+  consequences change. Choose routine means. Record reversible assumptions
+  and proceed when alternatives affect only implementation detail.
+- Preserve unrelated work. Use existing authoritative records for durable state.
+  Keep one primary executor, applying specialist workflows locally or delegating
+  permitted bounded work. Respect hooks, permissions, checks and branch controls.
 
 ## Pause only for a controlling decision or action
 
-Assess the next decision by impact, uncertainty, blast radius, and recovery
-cost. Code being revertible does not establish that data, external effects,
-or adopted business meaning can be reversed.
+Assess impact, uncertainty, blast radius and recovery. Reverting code may leave
+data, external effects or adopted meaning unchanged. Obtain the accountable
+human's decision before crossing any of these uncovered boundaries.
 
-Before crossing an uncovered boundary, obtain the accountable human's decision:
+- Changed product meaning, invariants, classifications or promises.
+- Consequential schema or data choices affecting identity, invariants, compatibility,
+  authority, recovery or deletion. Prepare a proposal and isolated rehearsal.
+  Obtain acceptance before adopting the decision in maintained implementation.
+- Public contracts, trust, security policy, architecture or resource commitments
+  with consequential gaps in intent or risk ownership.
+- Production, publication, merge, external communication, destructive operations
+  or sensitive transfers beyond current authority.
+- Inputs cannot distinguish required outcomes, evidence contradicts accepted
+  intent, or missing access blocks required verification.
 
-- A new or reinterpreted domain concept, invariant, classification, or user
-  promise changes what the product means. A private helper name alone does not.
-- A consequential database schema or stored-data decision changes identity,
-  invariants, compatibility, authority, or recovery; or data may be deleted.
-  Prepare the proposal and isolated rehearsal first; obtain upfront acceptance
-  before adopting that decision in maintained implementation.
-- A consequential public contract, trust boundary, security policy, architecture
-  commitment, or resource obligation lacks accepted intent or risk ownership.
-- Production, publication, merge, external communication, destructive operations,
-  or sensitive-data transfer exceeds the request's explicit or adopted authority.
-- Available inputs cannot distinguish required outcomes, evidence contradicts
-  accepted intent, or missing access prevents a required verification claim.
+Implement accepted schemas locally. Shared migrations need environment authority.
+Routine indexes preserving semantics and compatibility may proceed with bounded
+cost and recovery evidence. Repair established security controls within authority.
 
-These are conditional gates, not topic-based bans. An accepted schema design
-can be implemented and tested locally. Routine local mechanics, such as a
-non-unique index preserving meaning and compatibility, may proceed with evidence
-of bounded cost and recovery. Applying migrations to shared state still needs
-applicable environment authority. Ordinary repairs to an existing security control need
-no new policy decision when its meaning and execution boundary are established.
-
-Prepare the concrete choice, evidence, recommended option, alternatives,
-consequences, recovery limits, and exact action needing authorization. Complete
-safe independent work first. Ask only the smallest decision-changing question;
-preserve a resume point and stop the dependent slice. Do not use post-review to
-retroactively authorize an irreversible effect or consequential meaning change.
+Finish safe independent work. Pause the dependent slice with a resume point.
+Present evidence, options, recommendation, consequences, recovery limits and
+the exact action. Ask only what changes the decision. Never defer permission
+for irreversible effects or consequential meaning to post-review.
 
 ## Check specialist coverage before dependent work
 
-- Inspect the actual changed behavior, concepts, state, interfaces, trust and
-  recovery boundaries, consumers, and workload against the triggers below.
-  Task labels such as small fix, CRUD, or UI polish do not establish coverage.
-- For each material trigger, identify the owned question and any accepted
-  result. Reuse it only when its scope, assumptions, evidence, and authority
-  still fit; absence of investigation is not evidence that a lens is irrelevant.
-- For a triggered question without a sufficient current result, read and apply
-  the owning skill before dependent implementation. Use its workflow and gates;
-  a skill name, route, or generic checklist alone does not supply its judgment.
-- Carry the result into behavior, design, implementation, or verification.
-  Preserve proposed, accepted, and unresolved status; resolve conflicts through
-  their owners. Specialist advice does not grant human acceptance or action authority.
-- Keep a compact session note linking each material question to its owner,
-  applied or reused result, and implementation consequence or remaining block.
-  Do not require a separate document, all-catalog ledger, or every specialist.
-- If a needed skill is unavailable, disclose that gap. Perform ordinary work
-  within competence and authority, but do not claim the specialist was applied.
-  Pause only work that needs the missing judgment or evidence.
-- Repeat the affected coverage check when discovery, implementation, feedback,
-  or verification reveals new meaning, exceptions, cost, or failure paths.
-  Before closure, account for every material trigger and resolve required gaps;
-  otherwise report the dependent outcome as incomplete.
+Check the affected path against the table below before implementation.
+Inspect meaning, behavior, state, interfaces, consumers, workload, trust and
+recovery even for a “small fix”. For each material question:
+
+- **Covered** — reuse an accepted result if scope, assumptions, evidence and
+  authority still fit.
+- **Open** — read and apply the owning workflow and gates before dependent
+  work. Integrate the result. Preserve proposed, accepted or unresolved status.
+  Resolve conflicts through owners. Advice confers no authority.
+- **Unavailable** — disclose the gap without claiming specialist coverage.
+  Pause only dependent work. Continue within competence and authority.
+
+Keep one short session note per material question linking owner, result and
+consequence or block. Recheck affected questions after new meaning, exceptions,
+costs or failure paths emerge. At closure mark incomplete any outcome still
+missing required judgment or evidence.
 
 ## Drive the change
 
@@ -130,8 +109,7 @@ instead of claiming verification or asking the human to do discoverable work.
 
 ## Recognize specialist triggers
 
-These triggers identify questions to examine, not mandatory lifecycle stages.
-A sufficient accepted result may satisfy a trigger without rerunning its skill.
+Use only rows supported by the affected path.
 
 | Evidence or decision in the affected path | Owning workflow |
 | --- | --- |
@@ -163,12 +141,10 @@ Do not invent scale targets, require every specialist, or create a document
 for each stage. Persist decisions and re-entry state when their later use needs
 it; keep a small uninterrupted fix in the session and final debrief.
 
-## Reject superficial completion
+## Check closure
 
-- A plan, routed question, generated test, or successful build is not the
-  delivered outcome. Distinguish implemented, verified, and released results.
-- Do not change acceptance criteria, weaken checks, or suppress failures to
-  close the task. Resolve disputed criteria through their owner.
-- Post-review is suitable for authorized reversible choices with adequate
-  evidence. It does not replace required independent review or human gates.
-- A review-only request remains read-only even when this skill is invoked.
+Keep review-only requests read-only. Distinguish implemented, verified and
+released outcomes. A passing build alone cannot establish delivery. Route disputed
+criteria to their owner. Never weaken checks or suppress failures. Reserve
+post-review for authorized reversible choices with adequate evidence and
+preserve required independent review and human gates.

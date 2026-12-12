@@ -1,6 +1,6 @@
 ---
 name: disposable-prototyping
-description: Build a disposable, runnable software prototype that answers one explicit behavior, state, UI, or interaction design question before maintained implementation. Use when users want to compare runnable candidates, exercise an interaction direction before choosing maintained behavior, or drive candidate rules or state models through cases. Route customer-value experiments to product-opportunity-discovery and production changes to scoped-change-implementation.
+description: Build a disposable runnable prototype to answer one UI, interaction, behavior or state question. Compare candidates or exercise rules before committing to maintained behavior. Route customer-value experiments to product-opportunity-discovery and production changes to scoped-change-implementation.
 ---
 
 # Disposable Prototyping
@@ -82,31 +82,13 @@ Leave the prototype available until the user has evaluated it. Do not delete,
 archive, commit, or move it to another Git branch unless the user authorizes
 that lifecycle action.
 
-## Quality gates
+## Hand off the experiment
 
-- One explicit question controls scope; the artifact preserves the mechanism
-  that makes the observation meaningful.
-- One command or URL starts the prototype through repository-native tooling.
-- Representative context is real or its substitution and limits are explicit.
-- State, variants, actions, and important omissions are visible to the user.
-- External effects remain stubbed, read-only, or isolated locally.
-- The result distinguishes observation, interpretation, and uncertainty.
-- The handoff names the prototype lifecycle and the owner of any next step.
+Lead with the artifact and one repository-native command or URL. Show the
+question, mechanism, actions, state transitions and tested paths. A cosmetic
+variant cannot test an interaction direction. Prefer representative read-only
+data when safe and material. Label substitutions and omissions.
 
-## Reject weak prototypes
-
-- A polished demo without a falsifiable question is incomplete; unrelated
-  uncertainties do not belong in one prototype.
-- Visual variants that differ only in color or copy do not test a UI direction.
-- Hidden state or invisible transition rules make behavior prototypes
-  uninterpretable.
-- Fabricated fixtures are weak when representative read-only data is safely
-  available and material to the question.
-- Prototype labels do not excuse production effects, durable compatibility
-  obligations, or unverified promotion.
-
-## Completion
-
-Lead with the artifact and how to run it. Report the learning question, tested
-mechanism, material paths, observations, fidelity limits, unresolved
-uncertainty, lifecycle state, and the next owner if the decision is promoted.
+Separate observations from interpretation and remaining uncertainty. State
+lifecycle and next owner. Keep effects stubbed, read-only or locally isolated.
+Do not create compatibility obligations or promote unverified work.

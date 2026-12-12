@@ -1,6 +1,6 @@
 ---
 name: incident-learning
-description: Facilitate or analyze incidents, outages, near misses, and operational surprises as system-learning reviews. Use for postmortems, debriefs, recurring failures, weak-signal analysis, or follow-up quality reviews. Reconstruct timelines and local reasoning, expose model and control gaps, preserve successful adaptations, and create durable improvements without blame or premature root-cause closure.
+description: Facilitate postmortems and debriefs after incidents, near misses or recurring operational surprises. Reconstruct local reasoning, successful adaptations and interacting control gaps. Assess follow-up actions for durable risk reduction. Leave live stabilization to incident-response-coordination.
 ---
 
 # Incident Learning
@@ -28,18 +28,14 @@ Reconstruct system and organizational behavior from what was knowable at the tim
 
 Read [references/incident-learning-record.md](references/incident-learning-record.md) only when facilitating a multi-participant review, reconstructing a detailed timeline, selecting follow-up by learned gap, or recording durable follow-through.
 
-## Quality gates
+## Challenge the explanation
 
-- Separate facts, recollections, and analysis; include relevant cross-boundary perspectives or explain their absence.
-- Explain local rationality, constraints, surprises, and successful adaptations.
-- Multi-component divergence includes the smallest self-contained text comparison of expected and observed paths, controls, and ownership. Preserve evidence status and successful adaptations; rendering is optional.
-- Identify interacting conditions, not one trigger or person.
-- Actions are proportional, routed by gap, tied to risk reduction and verification, and explain why narrower work is insufficient.
-- Owners and dates do not make action count a quality measure.
+Separate facts, recollections and analysis. Name missing perspectives.
+For multi-component divergence compare expected and observed paths, controls
+and owners in one self-contained text view. Preserve evidence status, surprises
+and successful adaptations. Test alternatives using information and authority
+available then. Trace conditions beyond the triggering action.
 
-## Reject common failure modes
-
-- Human error is not a stopping point; interacting conditions need not collapse to one cause.
-- Counterfactuals must reflect available information and authority.
-- Blamelessness retains forward ownership.
-- New alarms, checklists, and gates must justify attention and coordination cost.
+For each proposed control identify who verifies risk reduction and why a narrower
+response falls short. Justify attention and coordination costs even for alarms
+and checklists. Judge follow-up by effect, regardless of action count.

@@ -1,6 +1,6 @@
 ---
 name: service-capacity-engineering
-description: Model, design, or review end-to-end service capacity and behavior near or beyond saturation across online, asynchronous, batch, storage, or shared workloads. Use for peak readiness, nonlinear latency, queue growth, retries, fan-out, noisy neighbors, failover headroom, load tests, admission control, backpressure, or shedding. Exclude complete cloud-cost optimization and financial forecasting.
+description: Model service capacity and overload for online, queued, batch, storage or shared workloads. Use for peak readiness, tail latency, retries, fan-out, noisy neighbors, failover headroom, load tests, admission control, backpressure or shedding. Exclude financial forecasting and full cost optimization.
 ---
 
 # Service Capacity Engineering
@@ -27,23 +27,15 @@ Treat capacity as an end-to-end service property. Component benchmarks or averag
 
 Read [references/capacity-overload-review.md](references/capacity-overload-review.md) only when a durable capacity model, operating envelope, overload findings report, or review worksheet is needed.
 
-## Quality gates
+## Challenge the operating envelope
 
-- Demand and capacity share units and boundary.
-- The model includes relevant queues, dependencies, fan-out, coordination, and completion.
-- Planned or executed tests challenge assumptions; unexecuted evidence remains explicit. Headroom covers named failure and recovery needs.
-- Overload controls define accepted, delayed, degraded, rejected, or shed work.
-- Actionable backpressure crosses boundaries.
-- Signals distinguish demand, slowdown, blocked drain, and control activation.
+Trace demand to completion in matching units across queues, dependencies and
+coordination. Test skew, tails, correctness and recovery. Account for retry
+budgets, deadlines, jitter, scaling delays and control-plane saturation.
+CPU averages, benchmark peaks and unbounded buffering cannot establish safety.
 
-## Reject weak reviews
-
-- Reject CPU-only models, averages hiding tails, benchmark maxima as safe limits, and unbounded queues that merely defer rejection.
-- Retries need budgets, deadlines, jitter, and overload interaction.
-- Autoscaling is neither instant nor independent of control-plane saturation.
-- Load tests need realistic skew, dependencies, correctness, and recovery.
-
-## Completion
-
-Return the demand and completion contract, end-to-end model, candidate constraints, planned or executed prediction-versus-test evidence, operating envelope and reserve policy, overload behavior by workload class, recovery risks, signals, actions, owners, and uncertainty.
-Distinguish a proposed envelope from one supported by representative tests. Report resource cost only as an observed constraint or tradeoff; do not claim a complete cost-economic model.
+Return constraints, predictions versus results, uncertainty and reserve for named
+failures and recovery. Label unrun tests and proposed limits. For each workload
+class show accepted, delayed, degraded, rejected or shed work and who acts on
+backpressure across boundaries. Distinguish demand, slowdown, blocked drain
+and control activation. Bound cost claims to observed tradeoffs.

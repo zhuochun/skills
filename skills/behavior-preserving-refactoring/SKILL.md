@@ -1,6 +1,6 @@
 ---
 name: behavior-preserving-refactoring
-description: Improve software structure while preserving supported observable behavior, compatibility, and operational semantics. Use for an authorized module redesign, legacy seam, abstraction extraction or collapse, ownership move, coupling reduction, or learned-architecture consolidation without intended behavior change. Route intentional behavior changes to scoped-change-implementation and undecided retrospective redesign to retrospective-architecture-review.
+description: Restructure software while preserving supported behavior, compatibility and operational semantics. Use for authorized redesign, legacy seams, abstraction changes, ownership transfer or coupling reduction. Route intentional behavior changes to scoped-change-implementation and undecided redesign of a completed architecture to retrospective-architecture-review.
 ---
 
 # Behavior-Preserving Refactoring
@@ -34,31 +34,18 @@ Change structure without hiding support-policy decisions. Preserve valuable beha
 
 Read [references/refactoring-control.md](references/refactoring-control.md) only when a durable commitment set, green-step plan, evidence-migration record, or equivalence record is useful.
 
-## Quality gates
+## Check equivalence before closing
 
-- Structural pressure and preserved behavior are explicit; retirements remain accountable.
-- The requested effect is classified before editing; no semantic or support change is hidden inside structural wording.
-- A credible baseline detects regressions and each step is attributable.
-- One-owner knowledge, state, resource, or lifecycle boundaries improve.
-- Material change requires the smallest self-contained text before/after view of responsibility, interface, state, control, or dependencies. Show preserved commitments and ownership transfer/removal; rendering is optional.
-- Durable tests observe behavior, not moved implementation.
-- Tests on superseded seams are removed or retained for a named independent risk.
-- Old authority and coexistence are removed or have exits.
-- Equivalence claims name exercised functional and operational dimensions.
-- If completion includes a running system, verify its actual revision, configuration,
-  and relevant contract versions through the requested consumer path. Use only
-  authorized operational actions; otherwise report the unverified runtime outcome.
-- Assess consequence, irreversibility, uncertainty, and novelty before closure.
-  Use independent `code-review` when these leave material risk beyond builder
-  checks, or the user or repository requires it. Small reversible work with
-  adequate evidence can close directly when no review requirement applies.
-- When independent review is required, resolve applicable actionable findings and
-  obtain focused independent confirmation after material fixes before closure.
-
-## Reject unsafe refactoring
-
-- Behavior changes, schema migrations, dependency replacements, and support reductions are not refactors.
-- Surface accidental disputed behavior for decision; broad characterization must enable a seam or reduce risk.
-- Do not rewrite behavior tests for new internals or batch many moves into one failure.
-- New abstractions must remove old representation knowledge.
-- Unit tests alone cannot prove affected consumer, data, concurrency, performance, failure, or operational equivalence.
+- Separate schema migrations, dependency replacements and support reductions.
+  Reject abstractions that leave representation knowledge with callers.
+- For material moves show one self-contained text comparison of old and new
+  owners, interfaces, state or dependencies. Mark preserved commitments and exits.
+  Name exercised dimensions. Unit tests alone cannot establish consumer, data,
+  concurrency, performance, failure or operational equivalence.
+- For a running outcome verify actual revision, configuration and contract
+  versions through the requested consumer path. Without operational authority
+  report the unverified runtime outcome.
+- Require independent `code-review` when requested, mandated or when consequence,
+  irreversibility, uncertainty or novelty leaves material risk beyond builder checks.
+  Resolve actionable findings and obtain independent confirmation of material fixes.
+  Small reversible work with sufficient evidence and no review requirement can close directly.

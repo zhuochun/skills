@@ -1,6 +1,6 @@
 ---
 name: migration-planning
-description: Plan a survivable technical migration from an established state to an accepted replacement while supported obligations continue. Use when state, traffic, consumers, execution, infrastructure, or authority must move and the old state must become retireable. Own transition states, authority transfer, cutover, retreat or compensation, retireability, and retirement; route target, contract, ownership, and program decisions.
+description: Plan migration to an accepted replacement when data, traffic, consumers, infrastructure, execution or authority must move while support continues. Define transition states, cutover, retreat, retireability and retirement. Route target design, contract, team ownership and program decisions to their owners.
 ---
 
 # Migration Planning
@@ -116,48 +116,23 @@ state patterns or writing the state and retirement gates.
   plans. Create a distinct migration plan only when its state and retirement
   knowledge needs an independent owner or lifecycle.
 
-## Quality gates
+## Decide readiness
 
-Require all of the following before calling the plan ready:
+Return the migration unit or name the upstream decision or other work required.
+A schedule alone is program work. A ramp without movement is exposure. Deletion
+without replacement needs separate destructive-change specification, authorization,
+execution and verification.
 
-- Define a genuine migration unit and current-to-transition-to-target movement.
-  Consume accepted target, contract, and support decisions.
-- Define participants, operations, representations, visibility, and authority
-  in every state. Make irreversible effects and compensations explicit.
-- Keep one smallest self-contained text view from current through transition,
-  target, and retirement. Label authority, unchanged obligations, gates, and
-  unresolved states; do not depend on rendering.
-- Give every transition measurable entry, success, hold or abort, retreat or
-  fail-forward, evidence, and ownership criteria.
-- Keep release, observability, and verification details canonical and
-  traceable. Decide cutover, retireability, and retirement separately.
-- Test retreat, repair, fail-forward, or compensation proportionately. Keep
-  controls independent enough for the targeted failure.
-- Name ownership, communications, and escalation. Give old authority and
-  temporary compatibility retirement criteria, and fence stale participants.
+Require one self-contained text model from current through transition, accepted
+target and retirement. Mark participants, versions, operations, representations,
+visibility, authority, preserved obligations and unknowns. For each move require
+measurable entry, success, hold or abort, owner, communications, escalation and
+traceable evidence from the canonical contracts.
 
-## Reject false migrations and safety
-
-- Large change, schedules, workstreams, milestones, and code removal are not
-  migration without technical movement, authority transfer, and retirement.
-- Data deletion without a replacement representation is destructive work, not
-  migration. Specify, authorize, execute, and verify it without inventing a
-  target state.
-- A flag, canary, or percentage ramp is controlled exposure unless it governs
-  a real state or authority transition.
-- A feature flag is not a rollback if data or external effects already escaped.
-- Dual writes require authority, ordering, repair, and divergence handling.
-- A dry run does not prove effect-path permissions or behavior; a canary covers
-  sampled conditions, not every failure mode.
-- “Backward compatible” requires explicit producer-consumer version
-  combinations.
-- A migration is not complete while the old path remains unknowingly active.
-
-## Completion
-
-Return one migration contract and state model: accepted target, current/target
-authority, transition states and gates, irreversible effects, evidence, cutover,
-retreat, retireability, retirement order, owners, unknowns, and routed work.
-State whether this is a migration, awaits an upstream decision, or belongs to
-change specification, implementation, release, contract evolution, or program
-orchestration.
+- Test a stale participant. Specify producer/consumer pairs, fencing and old-path
+  activity checks. For dual writes show ordering, authority, divergence and repair.
+- Test independent retreat controls proportionately. A dry run cannot prove
+  effect permissions. A canary covers its sample. For escaped effects test
+  repair, fail-forward or compensation.
+- Decide cutover, retireability and ordered removal separately. Include exits
+  for temporary compatibility. Keep unresolved gates visible.

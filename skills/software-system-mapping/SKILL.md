@@ -1,6 +1,6 @@
 ---
 name: software-system-mapping
-description: Map how existing software works across features, structure, runtime, and ownership. Use for service orientation, feature inventories, or a bounded end-to-end journey whose path needs tracing or comparison. Reconcile repository and runtime evidence. Keep simple lookups direct. Route risk judgment, product discovery, and design to their owners.
+description: Map existing software across features, code, runtime and ownership. Use for service orientation, feature inventories or tracing and comparing end-to-end journeys. Reconcile repository and runtime evidence. Answer simple lookups directly. Route risk, product discovery and design judgments to their owners.
 ---
 
 # Software System Mapping
@@ -80,25 +80,17 @@ facilitated walkthrough.
 
 Read [references/architecture-surface-map.md](references/architecture-surface-map.md) only when a scope-specific fast path, evidence-ranking rubric, scenario-walk form, or durable map is needed, or focused follow-up ownership is unclear.
 
-## Map quality gates
+## Check the map against the decision
 
-- A concrete decision and stop condition anchor explicit subject and scope.
-- A workflow crosses applicable semantic, code, interface, data, runtime, and ownership boundaries.
-- Declared, executable, reported, and observed evidence are reconciled.
-- Trace each critical path to its consumer-visible outcome and next usable state, or name the missing link and next probe. Runtime or resource semantics and cross-layer controls stay visible when they change completion, containment, or recovery.
-- Material cross-surface relationships require the smallest self-contained text map or flow; rendering may supplement, never replace it.
-- Important claims retain evidence type, recency, confidence, and either an owner or next probe.
-- Contradictions and uninspected decision-relevant surfaces stay explicit. A health or absence claim names the exercised path, observer, and coverage evidence. Handoff names focused follow-up without adding irrelevant inventory.
-- A cross-view journey keeps consistent steps across narrative, lanes, diagrams,
-  and branches; data and effect authority remain distinct from transport,
-  touchpoint, and screen ownership.
+For material cross-surface paths use one self-contained text map. Trace critical
+steps across meaning, code, interfaces, data, runtime and owners to the consumer
+outcome and next usable state. Show resource semantics and controls affecting
+completion, containment or recovery. Align steps across views and branches.
+Distinguish data and effect authority from transport, touchpoint and screen owners.
 
-## Reject orientation theater
-
-- Identify critical paths before broad reading; trees, catalogs, and diagrams are not current reality.
-- Repository layout does not prove runtime, write authority, or ownership.
-- Orientation does not justify readiness scoring, opportunity ranking, or redesign.
-- A polished happy path does not validate customer value, domain meaning,
-  system correctness, architecture quality, or operational readiness.
-- Quiet windows do not disprove rare or failure paths.
-- Polish must not conceal missing access, stale docs, or disputed ownership.
+Reconcile declared, executable, reported and observed evidence. Mark recency,
+confidence, contradictions, access gaps and relevant uninspected surfaces.
+Give each important claim an owner or next probe. For missing links name the probe.
+Health or absence requires an exercised path, observer and coverage. Repository
+layout and quiet windows cannot exclude rare paths. Stop at orientation without
+scoring readiness, validating value or correctness, ranking opportunities or redesigning.

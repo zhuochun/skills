@@ -1,6 +1,6 @@
 ---
 name: service-boundary-design
-description: Decide whether deployable service boundaries should be kept, split, merged, strengthened, or replaced by an in-process module boundary. Use for microservice proposals, modular-monolith reviews, service sprawl, unclear data ownership, cross-service pain, incidents, or ownership realignment. Ground recommendations in domain, change, data, runtime, failure, and operating evidence; route module details to deep-module-design.
+description: Decide whether to keep, split, merge or strengthen deployable services or replace them with modules. Use for microservice proposals, modular monoliths, unclear data ownership, service sprawl and cross-service failures. Route in-process interface design to deep-module-design.
 ---
 
 # Service Boundary Design
@@ -51,21 +51,15 @@ Read the relevant section of [references/boundary-review.md](references/boundary
 when unresolved coupling, competing forces, or a requested formal record needs it.
 Do not load the worksheet merely because a boundary decision is being made.
 
-## Quality gates
+## Challenge the boundary
 
-Complete the owned decision when:
+Trace a change and a failure across the workflow, invariants and non-API
+interfaces. For materially different options compare service or module shape,
+write authority, runtime and failure boundaries and operating owners in one
+self-contained text view. Test isolation against shared database recovery,
+central entities and control-plane dependencies.
 
-- the affected workflow, invariants, data authority, and decision-bearing non-API interfaces are visible;
-- integration and disintegration forces include a traced change and failure scenario;
-- materially different options include the smallest self-contained text comparison of service or module shape, data authority, runtime/failure boundaries, and operating ownership; rendering is optional;
-- affected runtime and organizational commitments are supported or explicitly unresolved;
-- semantic, code, deployment, data, and team boundaries remain distinct;
-- in-process recommendations state locality and service constraints, then route design to `deep-module-design`;
-- unknowns and next evidence are explicit.
-
-## Reject weak reasoning
-
-- Bounded context does not equal microservice; line count, repositories, or “single responsibility” do not set granularity.
-- Shared databases need write authority and recovery coupling.
-- Central entity or control-plane dependence weakens blast-radius claims.
-- Do not recommend unsupported distributed operations or treat a folder, class, package, or generic interface as proof of a deep adoptable boundary.
+Keep domain meaning, code, deployment, data and teams distinct. Neither a context
+nor repository size determines service granularity. Recommend distributed operations
+only with credible support. Mark unresolved constraints. For in-process options state locality
+and service constraints before routing to `deep-module-design`. Name next evidence.

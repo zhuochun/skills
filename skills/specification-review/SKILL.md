@@ -1,6 +1,6 @@
 ---
 name: specification-review
-description: Independently review a specification, RFC, requirements set, behavioral contract, or decision-bearing proposal for contradictions, ambiguity, hidden decisions, unsupported claims, missing boundaries or failure behavior, and wording loopholes before implementation or adoption. Work read-only and return prioritized findings and readiness limits; route architecture fitness, product evidence, domain meaning, editorial quality, and code changes to their owners.
+description: Independently review a specification, RFC, requirements set or proposal read-only before adoption. Find contradictions, ambiguous wording, hidden decisions, unsupported claims and missing failure behavior. Prioritize findings and readiness limits. Route architecture fitness, product evidence, domain meaning, editing and code changes to their owners.
 ---
 
 # Specification Review
@@ -115,27 +115,16 @@ next use. Find disagreements before they propagate; do not become the author.
 - Use `code-review` for a working tree, commit, branch, pull request, migration,
   configuration change, or other implemented candidate.
 
-## Quality gates
+## Challenge a clean verdict
 
-- The exact artifact, authoritative inputs, scope, and next use are reproducible.
-- Findings arise from demonstrated contradiction, competing interpretation,
-  counterexample, unsupported claim, missing authority, or consequential gap.
-- Each actionable finding names impact and a repair direction or receiving
-  owner without rewriting the artifact.
-- Subject-matter uncertainty remains visible and routed rather than converted
-  into reviewer preference.
-- A material security surface either traces to accepted `SEC-*` requirements
-  and an accountable owner or remains an explicit readiness limitation.
-- The outcome distinguishes artifact readiness from accountable acceptance,
-  implementation authority, and later verification.
+Try to satisfy the wording while defeating the intended outcome. For each
+finding show the contradiction, competing reading, counterexample, unsupported
+claim or missing authority, its impact and repair direction or owner.
+Omit style and template gaps without demonstrated harm. Do not add features
+or reopen accepted decisions without evidence.
 
-## Reject review theater
-
-- Length, polish, templates, diagrams, and examples do not prove preserved intent.
-  Missing sections or style preferences matter only when they cause a demonstrated failure.
-- Do not reward precision that encodes the wrong goal or acceptance wording
-  that can pass while the intended outcome fails.
-- Do not add unrequested features, reopen accepted decisions without evidence,
-  or widen a bounded review into product discovery or architecture assessment.
-- Repetition is not independence. A clean second pass with the same framing and
-  evidence does not certify the artifact.
+Bind readiness to the exact artifact, authoritative inputs, scope and next use.
+Limit it where material security surfaces lack accepted `SEC-*` coverage or
+ownership. Route subject uncertainty. Repeating the same framing and evidence
+adds no independence. Separate readiness from acceptance, permission to implement
+and later verification.

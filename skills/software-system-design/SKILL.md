@@ -1,6 +1,6 @@
 ---
 name: software-system-design
-description: Design a coherent technical solution for a bounded software capability or system when responsibilities, state ownership, interfaces, and execution must be resolved together across an end-to-end path. Use for new capabilities, application architecture, or integrations with unsettled structure. Keep settled implementation and isolated module decisions with their owners; do not implement or certify the design.
+description: Design an end-to-end software capability, application architecture or integration when responsibilities, state ownership, interfaces and execution need a joint decision. Leave isolated module choices and settled implementation to their owners. Recommend a design without implementing or certifying it.
 ---
 
 # Software System Design
@@ -102,19 +102,15 @@ needs a deeper trace. Crossing several components alone does not require the ref
   `behavior-preserving-refactoring`. Route portfolio ranking to `architecture-improvement-assessment` and
   reconsideration of a completed design from later learning to `retrospective-architecture-review`.
 
-## Quality and completion
+## Test the recommendation end to end
 
-- Return the smallest self-contained text flow, table, or comparison that explains
-  the candidate's responsibilities, state, interfaces, and execution. Distinguish
-  current, proposed, preserved, and unresolved elements; reuse an adequate existing view.
-- Every consequential cross-component assumption has a provider, a condition, and a
-  visible failure implication, or is explicitly unresolved. Show where complete success
-  is established rather than inferring it from successful intermediate steps.
-- Explain why the candidate fits the named constraints and what it gives up. A collection
-  of technology names, individually sound modules, or an implementation task list does
-  not demonstrate system coherence.
-- Return a supported recommendation, a sufficient-current-design finding, or a conditional
-  result with blocked decisions and next evidence. Do not claim implementation readiness
-  across missing behavioral, security, compatibility, data, or recovery decisions.
-- Keep accountable acceptance and residual risk with their owners. Design analysis and
-  passing local checks cannot certify production fitness or authorize release.
+Reuse or draw one self-contained text flow, table or comparison of responsibilities,
+state, interfaces and execution. Mark current, proposed, preserved and unresolved
+elements. For each consequential assumption show provider, condition and failure
+impact or mark it unresolved. Locate the evidence of complete success beyond
+intermediate acknowledgments.
+
+Explain fit and tradeoffs. Recommend the candidate, retain the current design
+or name blocking decisions and next evidence. Withhold readiness across missing
+behavior, security, compatibility, data or recovery decisions. Leave acceptance,
+residual risk, production fitness and release to their owners.

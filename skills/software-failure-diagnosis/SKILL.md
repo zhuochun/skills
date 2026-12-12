@@ -1,6 +1,6 @@
 ---
 name: software-failure-diagnosis
-description: Diagnose bugs, regressions, intermittent failures, incorrect results, crashes, and performance degradation by turning symptoms into discriminating evidence and a supported cause. Use first whenever a newly reported symptom remains unexplained, even when the user also authorizes a fix. After causal support, route the bounded repair to scoped-change-implementation.
+description: Diagnose unexplained bugs, regressions, intermittent failures, wrong results, crashes or slowdowns. Use first even when a fix is authorized. Test competing causes against discriminating observations. Once evidence supports a cause, route an authorized bounded repair to scoped-change-implementation.
 ---
 
 # Software Failure Diagnosis
@@ -30,22 +30,15 @@ Reduce uncertainty before changing behavior. Build the smallest safe evidence lo
 
 Read [references/diagnosis-record.md](references/diagnosis-record.md) only when the investigation needs a durable symptom, hypothesis, or causal record, or non-obvious evidence-loop selection.
 
-## Quality gates
+## Try to disprove the cause
 
-- Expected and observed behavior can disagree through named evidence; original context is preserved proportionately.
-- Multi-component or state divergence requires the smallest self-contained text comparison of causal paths and order. Mark observed, inferred, and unresolved elements; rendering is optional.
-- Hypotheses are falsifiable, compared with discriminating observations, and measured for the causal question.
-- The supported cause explains trigger, mechanism, enabling conditions, and propagation.
-- Counterevidence and uncertainty remain visible.
-- A durable reproduction or observation recipe can test repair.
-- Diagnosis-only work stops before implementation.
+Name the observation that separates rival explanations before collecting more
+telemetry. Vary one discriminating factor at a time. Preserve timing, distributed
+state, data and production conditions. A local non-reproduction cannot rule them out.
 
-## Reject weak diagnosis
-
-- Correlation, recent change, frames, logs, or hot functions are not root cause.
-- Explain local actions and adaptations in their context; do not assign hindsight blame.
-- Preserve temporal, distributed, data, or production mechanisms even when reproduction stays rich; local failure to reproduce is not disproof.
-- Ask what the next observation answers before collecting broad telemetry.
-- Change one discriminating variable at a time.
-- Retries, timeouts, catch-alls, cache flushes, or restarts are not explanations.
-- Remove temporary or sensitive diagnostic state on schedule.
+For multi-component or state divergence compare expected and observed causal
+paths and order in one self-contained text view. Mark inference and unknowns.
+Explain trigger, enabling conditions, mechanism, propagation and local actions
+in context. Include counterevidence and a repeatable repair check. Recent edits,
+hot frames, logs or recovery after a restart or retry alone cannot establish cause.
+Remove temporary or sensitive state on schedule. Stop before repair for diagnosis alone.

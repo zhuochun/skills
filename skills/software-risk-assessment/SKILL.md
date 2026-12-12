@@ -1,6 +1,6 @@
 ---
 name: software-risk-assessment
-description: Assess software risks by evaluating architecture against quality scenarios or discovering latent failures in existing behavior. Use for design reviews, modernization, technology choices, service handovers, or changing operating assumptions. Rank consequences, tradeoffs, and evidence needs. Route observed failure diagnosis, structural investment priorities, and verification to their owners.
+description: Evaluate software architecture against quality scenarios or discover latent failures in existing behavior. Use for modernization, design choices, handovers or changed operating assumptions. Rank consequences, tradeoffs and evidence needs. Route observed symptoms, structural portfolio ranking and verification to their owners.
 ---
 
 # Software Risk Assessment
@@ -60,21 +60,16 @@ investment ranking to `architecture-improvement-assessment`, capacity modeling t
 - **Tradeoff:** A parameter improves one quality while worsening another.
 - **Unknown:** Evidence cannot yet classify the response.
 
-## Quality gates
+## Bound each judgment
 
-- Prioritized qualities tie to stakeholder drivers and refutable observable scenarios.
-- Traces cross software and operating models.
-- Structural claims include the smallest self-contained text view needed: scope, elements, relationships, data or ownership meaning, and evidence status. Do not require a renderer.
-- Findings name sensitivities and tradeoffs, separating facts, assumptions, and questions.
-- High-consequence findings have evidence or mitigation owners.
-- Cite evidence and counterevidence for each material judgment. Record dates or
-  versions when available. Flag unknown freshness and limit conclusions accordingly.
-  State what remains assumed, disputed, or outside inspection. Keep unsupported
-  hypotheses conditional. Report a partial result when access or authority limits it.
-- Record actual acceptance with its owner and revisit signal. Mark pending decisions.
+Tie stakeholder priorities to refutable scenarios across software and operations.
+For structural claims show one self-contained text view of scope, elements,
+relationships, data or ownership meaning and evidence status. Name sensitivities,
+tradeoffs and missing perspectives that could reverse the ranking.
 
-## Reject weak assessments
-
-- Quality adjectives are not scenarios; diagrams need semantics.
-- Reject universal rankings, heavyweight assessment for ordinary choices, and voting that hides missing participants or constraints.
-- Qualitative assessment is not permanent proof; require later evidence.
+Cite supporting and contrary evidence with dates or versions where available.
+Limit claims for unknown freshness, disputed assumptions or uninspected paths.
+Return partial results for restricted access or authority. Keep hypotheses
+conditional. For serious risks name mitigation or evidence owners and later
+checks. Record pending decisions separately from actual acceptance, its owner
+and revisit signal. Keep ordinary choices lightweight.

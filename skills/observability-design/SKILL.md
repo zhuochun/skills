@@ -1,6 +1,6 @@
 ---
 name: observability-design
-description: Design or audit decision-oriented observability across outcomes, behavior, dependencies, infrastructure, ownership, and control paths. Use before rollout for signals, dashboards, alerts, SLOs, correlation, or release evidence, and after representative operation to test whether telemetry supports orientation, diagnosis, routing, recovery, and learning. Exclude live incident command and verification verdicts.
+description: Design signals, dashboards, alerts, SLOs and correlation for operating or releasing software. Audit representative runtime evidence to learn whether responders can detect, diagnose, route and recover. Distinguish customer outcomes from infrastructure health. Exclude live incident command and verification verdicts.
 ---
 
 # Observability Design
@@ -68,23 +68,18 @@ Read
 for system-specific health shapes, signal conformance, human-alarm checks,
 runtime reconstruction, or a formal audit report.
 
-## Quality gates
+## Test what a responder can decide
 
-- Signals support named decisions and trace by key and label to one contract.
-- Outcomes, service, dependencies, infrastructure, and controls stay distinct.
-- Semantics cover population, denominator, window, missing volume, and owner.
-- Cross-service paths reconstruct ordinary, degraded, failed, and mixed-release behavior.
-- Multi-component execution or navigation includes the smallest self-contained text view linking outcomes, signals, dependencies, controls, and owners. Mark proposals and unknown paths; rendering is optional.
-- Alerts name impact, owner, uncertainty, and first action without claiming cause.
-- Data safety, cost, sampling, retention, cardinality, verification, rollout, and retirement are owned.
-- Audit mode preserves contract absence and concrete runtime counterexamples,
-  and routes each accepted delta to its design, verification, or operating owner.
+For multi-component paths give one self-contained text view linking outcomes,
+services, dependencies, infrastructure, controls, signals and owners. Mark
+proposals and unknowns. Reconstruct ordinary, degraded, failed and mixed-release
+paths. Check control availability outside the failure domain.
 
-## Reject observability theater
+Trace decisions by key and label to population, denominator, window, missing
+volume and owner. Reject unbounded labels. Require cost, retention, sampling,
+safety, rollout, verification and retirement ownership. Alerts need impact,
+uncertainty, owner and first action without assuming cause.
 
-- More telemetry is not better decisions; infrastructure health is not feature success.
-- Reject unbounded metric labels and exact-cause requirements for symptom alerts.
-- Cover failure and distributed paths; recovery controls must survive the failed domain.
-- Prospective design cannot prove live effectiveness; audit representative
-  operation before claiming that responders can detect, diagnose, route, or
-  recover correctly.
+Claim live effectiveness only after representative audit. Preserve absent
+contracts and runtime counterexamples. Route accepted changes to design,
+verification or operations.

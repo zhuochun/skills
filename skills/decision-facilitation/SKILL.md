@@ -1,6 +1,6 @@
 ---
 name: decision-facilitation
-description: Facilitate a consequential or contested decision from unclear intent to explicit authority, alternatives, evidence, assumptions, tradeoffs, closure, and follow-through. Use for organizational, product, operational, or technical choices, recurring reopening, proposal preparation, or requests to grill, challenge, or stress-test a decision. Keep reversible choices lightweight and route specialist analysis to its owner.
+description: Facilitate a contested or consequential decision, prepare a proposal, or stress-test a choice against alternatives. Clarify who decides, what evidence matters and when to reopen. Keep reversible decisions lightweight and route unresolved specialist judgments to their owners.
 ---
 
 # Decision Facilitation
@@ -52,20 +52,13 @@ Use [references/decision-record.md](references/decision-record.md) for a working
 
 For every route, state the controlling unresolved question, receiving skill or owner, needed evidence or artifact, and whether other decision work can proceed.
 
-## Quality gates
+## Close or condition the decision
 
-- Boundary, owner, closure rule, user goals, constraints, and risk tolerance are explicit.
-- Options share criteria and scenarios; facts, estimates, assumptions, preferences, constraints, and unknowns remain distinct.
-- The strongest counterview and a credible alternative receive fair tests.
-- The disposition fits current evidence and authority; closure records accepted risk, execution ownership, verification, and reopening triggers.
+Return one bounded disposition against the owner's goals, values, constraints,
+risk tolerance and closure rule. Compare a credible alternative and the strongest
+counterview on common scenarios. Separate facts, estimates, preferences,
+assumptions and unknowns. Without owner criteria keep recommendations conditional.
 
-## Reject weak facilitation
-
-- Do not substitute consensus, seniority, fashion, vendor claims, or scores for judgment.
-- Do not ask inspectable or answered questions, or serialize independent low-sensitivity questions.
-- Firm recommendations require owner criteria; challenge must add decision value, not perform opposition. Route unevaluated specialist claims instead of producing generic checklists.
-- Expose post-hoc rationalization. Reopen only for changed evidence, assumptions, constraints, or authority.
-
-## Completion
-
-Return a compact decision frame and authority map; owner goals, values, constraints, and risk tolerance; alternatives and material evidence; the strongest assumptions, counterviews, and unknowns; one bounded disposition; and the next commitment or reopening condition. If the result depends on specialist judgment, route that question without taking it over.
+Expose post-hoc criteria. Scores, seniority, consensus and vendor claims cannot
+settle tradeoffs. Record accepted risk, who acts and verifies, and what change
+in evidence, assumptions, constraints or authority would reopen the decision.

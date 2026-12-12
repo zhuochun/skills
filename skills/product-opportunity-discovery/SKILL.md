@@ -1,6 +1,6 @@
 ---
 name: product-opportunity-discovery
-description: Discover and test which customer opportunity and solution direction merits investment before heavy implementation. Use for solution-shaped feature requests, conflicting customer evidence, opportunity models, assumption mapping, prototypes, experiments, or comparisons among solutions. Produce an evidence-based learn, narrow, pivot, stop, or proceed recommendation; exclude roadmap allocation and implementation of accepted work.
+description: Test which customer problem and solution direction merit investment. Use for feature requests with uncertain value, conflicting customer evidence, opportunity models, assumptions, prototypes or experiments. Recommend learn, narrow, pivot, stop or proceed. Exclude roadmap allocation and implementation of accepted work.
 ---
 
 # Product Opportunity Discovery
@@ -63,23 +63,17 @@ Read [references/experiment-inference.md](references/experiment-inference.md) wh
 
 Keep the discovery state in the team's existing product, research, or decision surface when authorized. Otherwise return a compact result that can be applied there; do not create a mandatory handoff document.
 
-## Quality gates
+## Decide what the evidence permits
 
-- Decision, outcome, boundary, audience, and owner are explicit; solutions remain separate from opportunity and genuine constraints.
-- Context, preference, behavior, prevalence, inference, assumptions, and counterevidence remain distinct.
-- Comparisons use real alternatives; the method tests the named uncertainty and preserves its mechanism.
-- When using metrics, define population, behavior, denominator, window, gaps, and decision use.
-- For a planned or executed probe, fix success, disconfirmation, inconclusive results, safety stops, and limits before execution.
-- Disposition follows evidence without inventing certainty or delivery authority.
+Before a probe fix success, disconfirmation, inconclusive outcomes, safety stops
+and limits. For solution comparisons test the value mechanism against a real alternative. Avoid
+building for an A/B test when a cheaper probe resolves the uncertainty.
 
-## Reject discovery theater
+Keep requests and preferences distinct from behavior. Do not infer prevalence
+from interviews without adequate sampling or measurement. Intent cannot establish adoption. Bound metrics by
+population, behavior, denominator, window, gaps and decision use.
 
-- Requests, escalations, competitors, and executive ideas are evidence, not an opportunity or solution. Interviews provide context, not prevalence without sampling or measurement.
-- Asking whether users like a favorite design is not falsification; fidelity cannot replace the value mechanism.
-- Intent is not adoption; one cohort is not every segment; A/B tests are not default when they require building first.
-- Activity, polished presentations, and stakeholder confidence do not complete discovery.
-
-## Completion
-
-Return the decision frame, evidence and limits, disposition, and any needed next probe or owner. For the full workflow, add the relevant opportunity model, hypotheses, alternatives, learning test or result, unresolved uncertainty, and routed follow-up.
-Make clear whether the work is opportunity discovery, solution comparison, experiment design, evidence interpretation, or an investment-readiness recommendation.
+Return the owner, audience, outcome, question, evidence limits, disposition
+and next probe or owner. For full discovery include relevant opportunities,
+constraints, hypotheses, alternatives, test design or result, counterevidence
+and routed work. Distinguish learning from investment or delivery authority.

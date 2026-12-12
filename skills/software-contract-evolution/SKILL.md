@@ -1,6 +1,6 @@
 ---
 name: software-contract-evolution
-description: Design how software contracts evolve while independently changing producers, consumers, and stored state coexist. Use for APIs, events, schemas, protocols, libraries, commands, or integrations involving compatibility, versioning, deprecation, translation, mixed versions, or retirement. Recover the actual support promise, compare evolution options, define adoption obligations, and require risk-specific evidence before removal.
+description: Design compatibility, versioning, translation, deprecation and retirement for APIs, events, schemas, protocols, libraries, commands or integrations. Use when producers, consumers or stored state evolve independently. Determine actual support promises and adoption evidence before removal. Leave transition execution to its owner.
 ---
 
 # Software Contract Evolution
@@ -40,30 +40,22 @@ Preserve independent change without reducing a contract to its signature. Design
 
 Keep composed work in the existing flow. Reference contract claims by key and plain-language label rather than creating a mandatory handoff document.
 
-## Quality gates
+## Decide whether compatibility can end
 
-Do not call the design ready until:
+Return authority, support promise, options and policy. For material relationships
+use one self-contained matrix or equivalent covering current, proposed, mixed
+and retired producer, consumer, state and executor combinations. Mark preserved
+and broken dimensions. Distinguish declared, observed, inferred, unknown and
+unobservable reliance.
 
-- semantic and operational behavior, not only shape, forms the actual contract;
-- declared, observed, inferred, unknown, and unobservable reliance are distinguished;
-- supported producer-consumer-state-executor combinations and preserved or broken dimensions are explicit;
-- material lifecycle relationships use one compatibility matrix or smallest self-contained alternative showing current, proposed, transition, and retired states; do not duplicate equivalent representations; rendering is optional;
-- semantic differences have owned translation or an explicit decision not to translate;
-- deprecation has a replacement, blocked new adoption, migration ownership, and consumer feedback;
-- adoption and retirement claims have representative risk-specific evidence obligations;
-- urgent constraints, residual risk, temporary machinery, and removal criteria have owners;
-- transition, verification, observability, program, and decision ownership remains canonical.
-
-## Reject false compatibility
-
-- Versions do not prove compatibility; additive fields, values, errors, or events may break strict, generated, or storage-coupled consumers.
-- Parseability can hide disagreements in meaning, defaults, order, authority, or effects.
-- Contract tests sample expectations; warnings, deadlines, or runtime silence do not prove adoption or absence.
-- Translation is not a boundary while foreign meanings govern the local model.
-- Dual support needs owners for divergence, cost, and retirement. Avoid flag days unless independent adoption is impossible and risk is accepted.
-
-## Completion output
-
-Return a compact decision covering contract and authority, support promise, actual dimensions and reliance, compatibility matrix, options and policy, translation, deprecation and adoption, evidence and retirement criteria, unknowns, owners, and routed follow-up.
-
-Separate confirmed evidence from inference. If the consumer population, semantic meaning, or retirement evidence is too weak, recommend retaining compatibility or running the next focused probe rather than inventing certainty.
+- Try an additive value against strict, generated and storage-coupled readers.
+  Check meaning, defaults, ordering, authority and effects even when parsing succeeds.
+  Preserve local meaning through owned translation or record the decision to decline it.
+- For deprecation require replacement, blocked new adoption, migration ownership and consumer
+  feedback. Assign urgency, divergence, support cost, residual risk, temporary
+  machinery and exits. Reserve coordinated flag days for accepted risk when
+  independent adoption is impossible.
+- Require representative risk-specific adoption and retirement evidence.
+  Tests sample expectations. Warnings, deadlines and silence cannot establish
+  absence. If population, meaning or evidence remains weak, retain compatibility
+  or name the next probe. Route outstanding work to canonical owners.

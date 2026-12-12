@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: Write or revise task-fit technical documentation and evidence-grounded articles from supplied sources, code, and observed behavior. Use for tutorials, how-to guides, durable explanations, reference, runbooks, procedures, technical blogs, AI-slop audits, or humanizing and voice-preserving edits. Route engineering mental-model clarification to technical-growth-coaching, cross-source evidence to research-synthesis, skill authoring to skill-creator, and unresolved domain decisions to their owners.
+description: Write or revise tutorials, how-to guides, explanations, reference, runbooks and technical blogs from sources, code or observed behavior. Audit AI slop and preserve voice. Route learner misconceptions to technical-growth-coaching, cross-source evidence to research-synthesis, skill authoring to skill-creator and unresolved decisions to their owners.
 ---
 
 # Technical Writing
@@ -112,37 +112,16 @@ an observable reader effect; watchlist matches prove neither failure nor authors
    primary reader job, source and verification boundaries, material unresolved
    gaps, and any decision or maintenance owner still required.
 
-## Quality gates
+## Check the reader's next action
 
-- One primary reader job controls structure and content; consequential claims
-  remain traceable or visibly qualified.
-- Commands, examples, interfaces, and expected results match checked evidence.
-- The artifact links to canonical facts instead of competing with them.
-- A reader can distinguish what to do, why it works, what is guaranteed, and
-  what remains uncertain.
-- The writing preserves local language and author voice without sacrificing
-  reader context.
-- Style findings cite observable passages and reader harm instead of treating
-  isolated words, punctuation, or detector output as proof.
-- Editing leaves strong prose alone and changes only what improves truth,
-  clarity, reader transfer, or the requested voice.
-- Formulaic language or structure does not form a repeated cluster that
-  materially harms the reader.
-- Verification matches the artifact's consequence; the producer does not
-  silently certify its own high-consequence guidance.
+Follow the primary reader task. Verify commands, examples, interfaces and expected
+results against evidence. Link canonical facts and distinguish instructions,
+rationale, guarantees and uncertainty. Route unsafe procedures, disputed contracts
+and missing decisions. Require independent judgment for high-consequence guidance.
 
-## Reject weak writing
-
-- Polished prose without a reader task, supported proposition, or usable result
-  is not complete.
-- A generic template does not justify unneeded sections. Tutorials, how-tos,
-  explanations, references, procedures, and blog posts are not interchangeable.
-- Documentation does not repair a missing product decision, unsafe procedure,
-  ambiguous contract, or unverified technical claim.
-- Concision that removes conditions, authority, evidence, recovery, or
-  uncertainty makes the artifact weaker.
-- A style edit must not change requirements, permissions, support commitments,
-  or factual meaning without explicit authority.
-- When the pattern catalogue is loaded, treat it as a diagnostic aid rather
-  than a ban list. A watchlist match, punctuation quota, forced sentence
-  variation, or invented personality is not an editorial result.
+Preserve strong passages, local language and author voice. For style findings
+cite the passage or repeated pattern and its reader cost. Use catalogs and
+watchlists as prompts only. Detector scores, punctuation quotas and manufactured
+variation cannot justify edits. Cut only where truth, clarity, transfer or requested
+voice improves. Preserve conditions, evidence, recovery and uncertainty. Changes
+to meaning, requirements, permissions or support commitments need explicit authority.

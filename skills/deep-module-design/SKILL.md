@@ -1,6 +1,6 @@
 ---
 name: deep-module-design
-description: Decide whether to retain or redesign a software module or interface before implementation. Use when a request asks where a seam belongs, whether duplication should gain one owner, how to deepen a shallow abstraction, make dependencies testable, or add a new variant without leaking policy. Do not use for an accepted implementation or behavior-preserving refactor.
+description: Decide whether to retain or redesign a module or interface. Use for shallow abstractions, duplicated policy, dependency seams, testability or adding variants without leaking decisions to callers. Hand accepted designs to implementation or behavior-preserving refactoring.
 ---
 
 # Deep Module Design
@@ -43,26 +43,20 @@ when an unresolved interface, lifecycle, or adoption question needs its probes, 
 a durable design record is needed. Consequence alone does not require the whole
 reference; preserve the entrypoint's comparison and evidence obligations.
 
-## Quality gates
+## Try to break the candidate
 
-- The current boundary is retained unless demonstrated pressure and the design horizon justify added structure.
-- Material redesign requires the smallest self-contained text comparison of current and candidate responsibility, interface, state, control, or dependencies. Mark unchanged commitments, unresolved elements, and proposed status.
-- Material claims have evidence status; assumptions and revisit signals are explicit.
-- One module owns each claimed decision, mutable representation, or resource.
-- Seams follow real dependency ownership or production variation, not test-double convenience.
-- Internal interaction exceeds cross-boundary interaction, or remaining coupling is explicit.
-- The growth strategy avoids leaked knowledge and option accumulation.
-- Interface burden is smaller than hidden behavior and reasoning.
-- Request, stream, and process lifecycles are represented honestly; remoteness exposes its additional failure semantics.
-- Repeated consequential correctness obligations are structural rather than reminders to callers.
-- Callers receive correctness semantics without coordinating internals; production-contract tests and adoption retire obsolete ownership.
-- Public behavior can be proven through the interface; internal evidence does not freeze private structure.
-
-## Reject weak abstractions
-
-- Pass-through wrappers and generic managers are not modules without owned behavior or hidden decisions.
-- Matching text does not imply shared knowledge or change reason; tiny functions and interfaces may increase meaning search.
-- Simple interfaces are shallow when they hide required latency, failure, lifecycle, policy, or performance.
-- Streaming, message-based, or process-shaped interfaces are not honest when they erase schema, order, intermediate state, transition ownership, backpressure, security, or errors.
-- Do not expose a policy dimension or escape hatch without recurring variation that justifies its support burden.
-- Do not impose purity or interaction style as doctrine, leave old authority behind a new layer, or retain temporary machinery without exit.
+- For material redesign show one self-contained text comparison of current and
+  proposed responsibilities, interfaces, state, control or dependencies. Mark
+  unchanged commitments, evidence status, assumptions, unknowns and revisit signals.
+- Trace the next real variant. Retain the current seam unless pressure within
+  the design horizon justifies change. Require one owner per decision, mutable
+  representation or resource. Shared text, mocks and pass-through wrappers alone
+  justify neither consolidation nor extension points.
+- Require the interface to save more reasoning than it adds. Prefer stronger
+  internal interaction than cross-boundary traffic. Expose remaining coupling. Enforce repeated critical
+  obligations inside the boundary. Reject options without recurring variation.
+- Trace one failure through the actual request, stream or process lifecycle.
+  Keep required latency, performance, remote failure, security, policy, schema,
+  ordering, backpressure, intermediate state and transition ownership visible.
+- Prove public behavior through production contracts without freezing internals.
+  Show how adoption retires old authority and temporary machinery.

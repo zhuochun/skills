@@ -1,6 +1,6 @@
 ---
 name: technical-growth-coaching
-description: Help an engineer, technical lead, or team improve judgment by diagnosing the learning gap, adapting explanation or practice, and using feedback to test transfer. Use for technical misconceptions, mentorship, onboarding, stretch assignments, or stalled expertise. Keep bounded explanations compact; exclude general tutoring, document production, performance ratings, promotion, compensation, and formal employee-support processes.
+description: Coach engineers, leads or teams through misconceptions, onboarding, mentorship, stretch assignments or stalled learning. Adapt explanations and practice to observed reasoning and test transfer. Keep direct explanations brief. Exclude general tutoring, document production, ratings, promotion, compensation and formal employee support.
 ---
 
 # Technical Growth Coaching
@@ -63,16 +63,13 @@ planning representative work, delegation, repeated feedback, or a durable coachi
 Load only the detail needed by the current gap; neither reference is required for a
 compact explanation.
 
-## Evidence and completion
+## Match claims to learner evidence
 
-- Explanations connect mechanisms, conditions, and limits. Analogies expose their
-  mapping and break; they do not establish evidence.
-- Practice targets one observable capability at a useful difficulty. Make criteria,
-  feedback, retained decisions, checkpoints, and help signals explicit when assigning work.
-  Respect concentration and recovery; repetition without useful feedback is not progress.
-- Ground learning claims in observed reconstruction, transfer, or changed performance.
-  Fluency, agreement, output quality, or one correct answer cannot establish mastery,
-  professional competence, safety, or readiness. Keep missing learner evidence explicit.
-- Return the useful explanation or next practice action, its evidence and limits,
-  and any necessary support or follow-up. Preserve the learner's model and observed
-  correction when relevant; do not require a report or long-term plan for a short exchange.
+Explain where analogies fit and break. They supply no evidence. For assignments target one
+observable capability and set difficulty, retained decisions, feedback criteria,
+checkpoints and help signals. Protect concentration and recovery.
+
+Return the explanation or next action with relevant support and limits.
+Base progress on observed reconstruction, transfer or changed performance.
+Keep missing evidence explicit. Fluency, agreement, output quality or a single success cannot
+establish mastery, professional competence, safety or readiness.
