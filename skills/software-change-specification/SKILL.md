@@ -43,7 +43,14 @@ Make intended behavior reviewable without prescribing the patch.
    before finalizing dependent behavior or readiness. UX includes changes to
    user-facing concepts, flows, information hierarchy, interaction states,
    feedback, access, or platform continuity, even without a new screen.
-5. **Probe with examples.** Pair success and rejection. Vary relevant order, identity, timing, retries, failure, permissions, entry paths and unsafe defaults. When two histories require different outcomes, identify what distinguishes them at decision time. If nothing does, keep the rule open for its owner. Collect conflicting views independently. Retain representative cases only after resolution. Route undecided threats or controls to `software-security-design`.
+5. **Probe with examples.** Pair success and rejection. Vary relevant order, identity,
+   timing, retries, failure, permissions, entry paths and unsafe defaults.
+   When histories require different outcomes, identify the distinguishing signal
+   at decision time. If missing, preserve confirmed behavior, route the gap to
+   the design owner and mark dependent work `not ready`. Leave only undecided
+   behavior open for its owner. Collect conflicting views independently.
+   Retain representative cases only after resolution. Route undecided threats
+   or controls to `software-security-design`.
    Where the mechanism's fit is uncertain, include a case where it behaves as
    requested but the intended outcome remains unmet. Recover relevant data
    bounds, demand, and user-visible quality targets with their evidence;

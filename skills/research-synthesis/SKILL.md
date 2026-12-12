@@ -15,6 +15,7 @@ Answer the question with recheckable evidence and explicit limits.
 - Classify the missing artifact first. When a neighboring owner fits, route there rather than wrapping its work in `RES-*` claims or a matrix.
 - Distinguish source evidence, source-reported interpretation, synthesizer inference, proposed conclusion, and unresolved question. Do not let fluent prose erase those ownership layers.
 - Preserve permissions, confidentiality, personal data, embargoes, and licensing. Tool access does not authorize disclosure.
+- At either depth, check relevant local evidence within the authorized source boundary. Disclose material incentives, shared funding or other limits on source independence.
 - Use summaries and concepts to locate sources. Check whether each passage supports the exact population, outcome and conditions asked about. When only adjacent facts are available, answer supported parts and leave the rest unresolved.
 - Keep output inline unless the user requests durability or the repository has a research-note convention.
 

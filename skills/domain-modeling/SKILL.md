@@ -43,11 +43,11 @@ Read [references/modeling-artifacts.md](references/modeling-artifacts.md) only w
 - For materially different candidates show one self-contained text comparison
   of concepts, actions, state, invariants, authority and translation. Mark
   proposals, evidence, unchanged behavior, exclusions and unresolved decisions.
-- Test identity against a duplicate and a relevant edit, reorder, split or return.
-  Ask the affected roles which occurrence, content, subject or version persists.
-  Show where keys collide or change and who decides disputed continuity.
+- When identity matters, show where duplicates or transformations break a key.
+  Name who decides disputed continuity. Only if evidence leaves a material
+  question open, ask affected roles which occurrence, content, subject or version persists.
 - Reconcile local language with expert work, code, data and operations.
-  Test a foreign translation by its outcome. Keep disputed classifications,
+  Where translation occurs, test its outcome. Keep disputed classifications,
   affected perspectives and revision authority visible. Leave legal, privacy,
   fairness and safety judgments to their owners.
 - Reject glossaries without behavior and universal models that erase local meaning.

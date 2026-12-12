@@ -39,8 +39,8 @@ Preserve supported obligations through each state until the old path can retire.
   Consume shared-contract compatibility, promises, and translation from
   `software-contract-evolution`; do not redefine them.
 - Route assignment, cohorts, percentage ramps, promotion, hold, abort, and flag
-  cleanup to `controlled-release-design`. Route several concurrent or
-  interdependent workstreams to `technical-program-orchestration`. Route the
+  cleanup to `controlled-release-design`. Route to `technical-program-orchestration`
+  only when distinct workstream drivers need shared steering. Route the
   sustainable service ownership model and ownership handover to
   `service-ownership-design`; consume its accepted operating responsibilities.
 - Identify target-decision, transition, execution, observation, approval,
@@ -117,7 +117,8 @@ state patterns or writing the state and retirement gates.
 ## Decide readiness
 
 Return the migration unit or name the upstream decision or other work required.
-A schedule alone is program work. A ramp without movement is exposure. Deletion
+A schedule alone establishes neither migration nor program scope.
+A ramp without movement is exposure. Deletion
 without replacement needs separate destructive-change specification, authorization,
 execution and verification.
 

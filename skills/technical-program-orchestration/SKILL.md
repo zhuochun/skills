@@ -1,6 +1,6 @@
 ---
 name: technical-program-orchestration
-description: Coordinate one accepted technical outcome across concurrent or interdependent workstreams with distinct drivers, shared constraints, integration or decision dependencies. Manage replanning and closure. Exclude generic goal pursuit, serial routing, single-change delivery and multiple teams without actual coordination needs.
+description: Coordinate one accepted technical outcome when distinct workstream drivers need shared steering across dependencies, integration points, decisions or constraints. Manage replanning and closure. Exclude generic goal pursuit, serial routing, one bounded delivery loop and multiple teams without actual coordination needs.
 ---
 
 # Technical Program Orchestration

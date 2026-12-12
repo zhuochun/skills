@@ -75,7 +75,8 @@ proposals and unknowns. Reconstruct ordinary, degraded, failed and mixed-release
 paths. Check control availability outside the failure domain.
 
 Trace decisions by key and label to population, denominator, window, missing
-volume and owner. Reject unbounded labels. Require cost, retention, sampling,
+volume and owner. Reject unbounded metric labels. Keep permitted correlation
+IDs in traces or structured logs. Require cost, retention, sampling,
 safety, rollout, verification and retirement ownership. Alerts need impact,
 uncertainty, owner and first action without assuming cause.
 
