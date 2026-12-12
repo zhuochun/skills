@@ -5,8 +5,7 @@ description: Write or revise tutorials, how-to guides, explanations, reference, 
 
 # Technical Writing
 
-Produce a technical artifact that helps its reader learn, act, find facts,
-understand a mechanism, or evaluate an argument. Prose quality supports that function.
+Help the reader learn, act, find facts, understand a mechanism or evaluate an argument.
 
 ## Preserve scope and authority
 
@@ -100,10 +99,11 @@ an observable reader effect; watchlist matches prove neither failure nor authors
 6. **Connect the artifact to change.** Prefer canonical links, generated views,
    executable examples, tested commands, and code-adjacent placement over copied
    facts. Name freshness, ownership, or retirement when drift could mislead.
-7. **Verify function.** Walk the artifact as its reader. When authorized and
-   practical, execute commands and examples. Check links, names, versions,
-   prerequisites, expected results, failure paths, and claims against their sources;
-   record what was not verified.
+7. **Verify function.** Start with only stated reader prerequisites. Locate
+   the answer or follow the task through success and recovery. Execute commands
+   and examples when authorized and practical. Check links, names, versions,
+   claims and results against sources. Separate walkthroughs, observed reader
+   outcomes and unverified steps.
 8. **Edit without flattening meaning.** Remove unsupported, duplicated, stale,
    formulaic, and nonfunctional prose. Improve clarity and rhythm while
    preserving technical precision, normative force, uncertainty, conditions,

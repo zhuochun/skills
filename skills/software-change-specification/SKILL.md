@@ -5,7 +5,7 @@ description: Specify accepted software changes when implementers would otherwise
 
 # Software Change Specification
 
-Turn an intended change into a reviewable behavioral contract an implementer can follow without guessing. Specify the change, not the patch.
+Make intended behavior reviewable without prescribing the patch.
 
 ## Preserve authority and flow
 
@@ -43,7 +43,7 @@ Turn an intended change into a reviewable behavioral contract an implementer can
    before finalizing dependent behavior or readiness. UX includes changes to
    user-facing concepts, flows, information hierarchy, interaction states,
    feedback, access, or platform continuity, even without a new screen.
-5. **Probe with examples.** Start with positive and negative cases, then vary boundaries, order, identity, timing, retries, failures, permissions, direct entry points, and unsafe defaults. Collect disagreeing roles independently. Treat scenarios as probes until an owner resolves the rule; retain only representative acceptance cases. When credible abuse paths or security controls remain undecided, route them to `software-security-design` instead of inventing threat or control policy.
+5. **Probe with examples.** Pair success and rejection. Vary relevant order, identity, timing, retries, failure, permissions, entry paths and unsafe defaults. When two histories require different outcomes, identify what distinguishes them at decision time. If nothing does, keep the rule open for its owner. Collect conflicting views independently. Retain representative cases only after resolution. Route undecided threats or controls to `software-security-design`.
    Where the mechanism's fit is uncertain, include a case where it behaves as
    requested but the intended outcome remains unmet. Recover relevant data
    bounds, demand, and user-visible quality targets with their evidence;

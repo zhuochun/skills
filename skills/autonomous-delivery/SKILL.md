@@ -5,9 +5,8 @@ description: Carry one authorized software change through delivery and verificat
 
 # Autonomous Delivery
 
-Complete one requested software outcome and make the result easy to review.
-Own specialist coverage, continuity, integration, repair, cleanup, and the
-debrief while specialist skills retain their decisions and evidence contracts.
+Own delivery, integration, repair, cleanup and debrief for one outcome.
+Specialists retain their judgments and evidence contracts.
 
 ## Establish the execution boundary
 
@@ -62,10 +61,9 @@ recovery even for a “small fix”. For each material question:
 - **Unavailable** — disclose the gap without claiming specialist coverage.
   Pause only dependent work. Continue within competence and authority.
 
-Keep one short session note per material question linking owner, result and
-consequence or block. Recheck affected questions after new meaning, exceptions,
-costs or failure paths emerge. At closure mark incomplete any outcome still
-missing required judgment or evidence.
+Link each material question to its owner, result and consequence or block
+in session. Recheck after new meaning, exceptions, costs or failure paths.
+Mark dependent outcomes incomplete while required judgment or evidence is missing.
 
 ## Drive the change
 
@@ -82,9 +80,10 @@ missing required judgment or evidence.
    or diff containing the relationships that decide the choice.
 3. **Implement a coherent vertical slice.** Use `scoped-change-implementation`
    for behavior change or `behavior-preserving-refactoring` for pure structure.
-   The primary executor retains continuity while applying that workflow.
-   Include the integration, documentation, and authorized cleanup needed for
-   the outcome. Avoid speculative follow-ons or unrelated upgrades.
+   Keep one executor through integration, documentation and authorized cleanup.
+   Before expanding, identify how to detect and contain a wrong result.
+   If the next effect outruns available checks or recovery, strengthen evidence
+   or narrow the slice first. Avoid unrelated upgrades and speculative work.
 4. **Run the evidence loop.** Define expected results before observing the
    candidate. Start with the cheapest meaningful check, then run required
    repository and affected integration checks. Exercise the actual consumer
@@ -95,8 +94,9 @@ missing required judgment or evidence.
    Reopen only the affected decision and coverage; repair supported defects
    within authority, then rerun invalidated checks. Give required independent
    evaluators the contract, artifact, and raw evidence with the right to reject.
-6. **Close with a reviewable result.** Inspect the final diff, coverage, and
-   remaining state. Complete applicable findings and required independent
+6. **Close with a reviewable result.** Inspect final state, diff and coverage.
+   After concurrent edits reconcile against the current target and recheck
+   invalidated claims before relying on prior review. Complete applicable findings and required independent
    confirmation; the builder's account is not independent certification.
    Report delivered behavior, material decisions and assumptions, executed
    evidence and its limits, deviations, cleanup, residual risk, and the human
@@ -134,12 +134,11 @@ Use only rows supported by the affected path.
 | Missing verification methods or independent evidence | `software-verification` |
 | Concurrent workstreams need shared steering | `technical-program-orchestration` |
 
-Routine workload sizing stays with implementation. Investigate acquisition,
-processing, retained state, concurrency, and fanout only as the affected path
-requires. Label estimates; measure when uncertainty could reverse the choice.
-Do not invent scale targets, require every specialist, or create a document
-for each stage. Persist decisions and re-entry state when their later use needs
-it; keep a small uninterrupted fix in the session and final debrief.
+Routine workload sizing stays with implementation. Estimate acquisition, processing,
+retention, concurrency and fanout as relevant. Label estimates and measure
+when uncertainty could reverse the choice. Avoid invented targets, all-skill sweeps and per-stage documents. Persist
+decisions and re-entry state only for later use. Keep small uninterrupted fixes
+in session and debrief.
 
 ## Check closure
 

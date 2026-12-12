@@ -5,7 +5,7 @@ description: Support a human commander during outages, severe degradation, escal
 
 # Incident Response Coordination
 
-Reduce active harm and coordination load while preserving responder judgment. Maintain one operational picture, delegate bounded work, and protect responder attention.
+Reduce harm while protecting responder judgment and attention.
 
 ## Establish authority before agency
 
@@ -26,7 +26,7 @@ Reduce active harm and coordination load while preserving responder judgment. Ma
 2. **Stabilize before explaining.** Identify what is worsening, which promises can be safely narrowed, which actions bound blast radius, and which irreversible effects must stop. Prefer the safest credible mitigation that reduces harm while preserving recovery options. Do not delay mitigation solely to obtain a satisfying root cause.
 3. **Build one operational picture.** Maintain state, impact, last known good, recent changes, controls, facts, hypotheses, actions, decisions, owners, and times. Reconcile contradictions.
 4. **Create bounded workstreams.** Separate mitigation, diagnosis, dependency or data investigation, recovery preparation, and communications as needed. Give each an owner, objective, authority boundary, evidence request, update time, and stop or escalation condition. Stop duplicate or conflicting interventions.
-5. **Run a command loop.** At each update, assess change, impact, new evidence, blocks, due decisions, and whether severity or response shape should change. Reprioritize and communicate one direction.
+5. **Run a command loop.** Update impact, evidence, blocks, due decisions, severity and response shape. When reports conflict compare timestamps, affected slices and observers. Assign reconciliation without delaying safe stabilization. Reprioritize and communicate one direction.
 6. **Delegate diagnosis.** Route uncertain technical cause to `software-failure-diagnosis`. Keep competing hypotheses and discriminating evidence visible; a plausible repair does not prove cause.
 7. **Control mitigation risk.** Before consequential action, name effect, owner, scope, preconditions, authority, observation window, abort threshold, fallback, and irreversible effects. Use existing controls when possible; under urgency, record risk acceptance and take the narrowest safe action.
 8. **Protect communication bandwidth.** Assign communication owners and cadences. State confirmed impact, current response, uncertainty, and the next update; avoid unsupported cause claims and speculative restoration times.

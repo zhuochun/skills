@@ -302,7 +302,7 @@ each contract in a second checklist. Also check that:
 
 ## Completion record
 
-Use the entrypoint's Completion contract. Link the mode-specific record and
+Use **Close against the selected mode** in SKILL.md. Link the mode-specific record and
 the scenario, owner, change, verification, and gate-delta rows above instead
 of copying them into another report. Include only material remaining gaps:
 

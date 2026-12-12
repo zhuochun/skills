@@ -5,7 +5,7 @@ description: Rank architecture improvements across an existing portfolio before 
 
 # Architecture Improvement Assessment
 
-Rank what deserves focused architecture investment across a declared existing-software scope. Ground one portfolio in change, defect, test, runtime, data, and ownership evidence; do not redesign the estate or treat unfamiliarity as a defect.
+Rank one portfolio by structural friction and its consequences. Avoid estate-wide redesign and treating unfamiliarity as a defect.
 
 ## Preserve scope and authority
 
@@ -30,7 +30,7 @@ Choose a posture only while the decision remains which opportunity deserves inve
 2. **Build a bounded baseline.** Survey current structure and available change, defect, runtime, data, test, and ownership signals across the declared scope. Separate proven constraints and supported behavior from prior solution choices. Deepen history or other evidence where it can change candidate rank, constraints, or coverage confidence. Sample outside favored candidates and keep uninspected regions explicit; a promising hotspot does not establish portfolio coverage.
    For deterioration claims, identify comparable earlier and current states and
    the changes connecting them; without that evidence, report current risk.
-3. **Trace representative pressure.** Follow real features, fixes, and operational events across modules, services, delivery, and owners. Note coordinated edits, meaning search, interface leakage, and ownership transfers.
+3. **Trace recurring cost.** Follow real features, fixes and incidents through modules, services, delivery and owners. Locate coordinated edits, meaning search, leaks and handoffs. Where evidence permits compare frequency and effort over the horizon with migration and upkeep. Label estimates.
 4. **Find mechanisms.** Look for missing domain concepts, shallow modules, duplicated knowledge, scattered change, hidden state, dependencies or effects, unstable boundaries, framework leakage, and remote failure that cannot be tested credibly.
 5. **Challenge and reconcile.** For counterview work, compare the current shape with the simplest credible counterfactual and one materially different branch when supported. Recover relevant decisions, binding constraints, changed assumptions, and any accountable reopening.
    Distinguish departure from valid constraints, accumulated cost, and justified

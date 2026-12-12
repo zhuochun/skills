@@ -85,6 +85,19 @@ This is a preference, not permission to take another owner's decision. A
 low-level control is stronger only when its claim and oracle are accepted and
 its maintenance cost is justified.
 
+For a repeated procedure compare successful and failed traces. Separate stable
+inputs, steps, outputs and failure conditions from choices that still need
+judgment. Reuse an existing command first. When savings justify upkeep, encode
+the stable part in a tested, versioned helper within existing authority. Return
+evidence locations and explicit errors. Send unfamiliar inputs back for judgment
+without guessing or silently retrying effects.
+
+For expensive reads, try a scoped path or symbol query before returning full
+content. Preserve exact locations, omissions and access failures. Check a case
+where a distant caller or subtle branch changes the answer. Compare matched
+task outcomes, reopens, tool output, cached and fresh tokens, latency and human
+correction. Reject a cheaper path that hides required evidence.
+
 ### Trial against source, contrast, and guardrail
 
 | Evidence role | Question | Case | Result and validity limit |

@@ -5,8 +5,7 @@ description: Evaluate software architecture against quality scenarios or discove
 
 # Software Risk Assessment
 
-Identify which conditions threaten a promised outcome and what evidence would
-change the decision. Work read-only. Use either entry point or combine them.
+Work read-only. Choose either entry point or combine them to assess threats to a promised outcome.
 
 - **Architecture risk assessment.** Start with stakeholder drivers, a proposal,
   an ADR, or a vague quality claim. Apply the scenario workflow below. Compare
@@ -37,7 +36,7 @@ further investigation cannot change the ranking, decision, or next check.
 3. **Write scenarios.** Specify source, stimulus, environment, affected artifact, expected response, and measure. Include use, growth, change, failure, recovery, and exploration.
 4. **Prioritize.** Rank by stakeholder importance and risk to the required response. For architecture choices, identify uncertain or hard-to-reverse commitments. Where applicable, weigh exposure within the decision horizon and difficulty of detection or recovery. Explain uncertainty separately.
 5. **Describe the architecture.** Make elements, relationships, scope, data ownership, and deployment meaning traceable.
-6. **Trace scenarios.** Follow each high-priority scenario through modules, services, connectors, processes, data, infrastructure, controls, teams, and operational procedures.
+6. **Trace scenarios.** Follow each priority scenario through modules, services, connectors, processes, data, infrastructure, controls, teams and operating procedures. Where recovery shares a dependency with normal operation, combine its loss with the initiating fault. Identify the remaining operational response.
 7. **Identify findings.** Record risks, non-risks, sensitivity points, tradeoff points, assumptions, and unknowns. Explain which architectural parameter controls the response.
 8. **Compare options.** When options exist, weight consequences by current drivers. Use available models or prototype evidence to narrow them.
 9. **Plan evidence and decisions.** Name evidence that could falsify material scenario judgments and assign evidence owners. Record consequential decisions and accepted consequences.

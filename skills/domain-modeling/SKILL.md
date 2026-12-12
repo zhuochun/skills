@@ -5,7 +5,7 @@ description: Model domain meaning and bounded contexts when terminology conflict
 
 # Domain Modeling
 
-Build a problem-specific model that clarifies important decisions, rules, and behavior. Treat modeling as a learning loop across work, examples, code, data, operations, and change—not a universal taxonomy.
+Model the decisions that real work makes difficult. Revise the model as evidence changes.
 
 ## Preserve context and authority
 
@@ -43,8 +43,9 @@ Read [references/modeling-artifacts.md](references/modeling-artifacts.md) only w
 - For materially different candidates show one self-contained text comparison
   of concepts, actions, state, invariants, authority and translation. Mark
   proposals, evidence, unchanged behavior, exclusions and unresolved decisions.
-- Follow a transformation and a duplicate through any identity rule. Show what
-  persists, what creates another identity and where the key fails.
+- Test identity against a duplicate and a relevant edit, reorder, split or return.
+  Ask the affected roles which occurrence, content, subject or version persists.
+  Show where keys collide or change and who decides disputed continuity.
 - Reconcile local language with expert work, code, data and operations.
   Test a foreign translation by its outcome. Keep disputed classifications,
   affected perspectives and revision authority visible. Leave legal, privacy,

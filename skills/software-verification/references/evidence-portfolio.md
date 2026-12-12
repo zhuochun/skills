@@ -74,6 +74,20 @@ Select broad journeys for risks narrower checks cannot credibly exercise.
 
 For model repair, require representative implementation traces to remain possible and explicit safety invariants to exclude prohibited traces. Treat disagreement as evidence about the model, implementation, invariant, instrumentation, or harness; do not automatically weaken either check.
 
+## History-dependent behavior
+
+When operations pass alone but their order matters, start with a property
+that a plausible defect would violate. For example, after deletion a delayed
+update must not revive a record unless the contract permits restoration.
+
+Model only the state needed to predict legal commands, observable outcomes
+and effects independently of the implementation. Exercise short histories
+through the supported interface. Compare after each step, including rejected
+actions and the next usable state. For wider search generate valid sequences,
+record seed and schedule, then shrink while preserving preconditions and the
+same failure. Keep the smallest replay. Separate model errors from product
+failures. A sequential model alone cannot establish concurrent correctness.
+
 ## Agent and tool-using systems
 
 - Define business-grounded cases and separate control activation, execution trajectory, artifact or output result, and customer or business outcome claims.
@@ -81,6 +95,20 @@ For model repair, require representative implementation traces to remain possibl
 - For a consequential semantic judge, retain blind reviewer labels, inter-rater disagreement and resolution, per-class held-out errors, and rubric-reopen triggers; do not coerce genuine unknowns into pass or fail.
 - Bind results to relevant model, prompt, policy, context, tool, harness, environment, and task-set versions. Feed reviewed production failures and corrections back into named regression cases.
 - When deciding whether to retain a model-invoked component, include trigger negatives and a with-or-without ablation; a plausible component is not yet an earned one.
+
+For repeated attempts choose the claim before running. Use `pass@k` for at
+least one success within k tries when a reliable selector can find it.
+Use `pass^k` for all k succeeding when each attempt matters. With three passes
+in four comparable attempts, six of six unordered pairs include a pass and
+three of six pass twice. Report attempts and failures per task. Do not pool
+unlike tasks, count correlated retries as independent or infer reliability from
+a selected winner.
+
+For consequential pairwise model judgments, repeat representative pairs in
+both orders with fresh calls and fixed rubric. Map verdicts to answer identity.
+Compare switches toward each slot against repeated fixed-order variability.
+Retain ties and abstentions. A single flip cannot isolate position bias.
+Escalate unstable decisions to independent adjudication or limit the claim.
 
 ## Strategy matrix
 

@@ -5,9 +5,7 @@ description: Design change-level security requirements, secure defaults and assu
 
 # Software Security Design
 
-Turn security concerns into an inspectable design contract that ordinary
-delivery work can implement and verify without inventing threat or control
-policy.
+Make security decisions explicit enough to implement and verify without inventing policy.
 
 ## Preserve authority and proportionality
 
@@ -87,8 +85,9 @@ policy.
     scope and limits, material threats and claims, safe evidence channel,
     required findings disposition, and confirmation gate. If the reviewer or
     channel is unavailable, leave that assurance gate unresolved.
-11. **Report the design disposition.** Use the Completion contract below and
-    select one defined disposition.
+11. **Report the design disposition.** Trace each protected outcome to a
+    control owner and falsifiable evidence obligation or explicit gap.
+    Select one disposition below.
 
 Use dispositions precisely:
 

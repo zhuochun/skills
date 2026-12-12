@@ -5,7 +5,7 @@ description: Test which customer problem and solution direction merit investment
 
 # Product Opportunity Discovery
 
-Reduce uncertainty about the customer, problem, behavior, value mechanism, and solution direction before commitment becomes expensive. Discovery is a decision loop, not validation for a favored idea.
+Find what could change the investment decision before committing to a solution.
 
 ## Preserve authority and evidence integrity
 
@@ -42,7 +42,9 @@ relevant steps; an advisory result does not require building or running a probe.
 10. **Run and update when authorized.** Preserve method, context, deviations, raw evidence location, and counterexamples. Compare results without moving thresholds after observation. Update the opportunity model as well as the solution; a failed solution can expose a badly framed opportunity.
 11. **Make a bounded disposition.** Recommend learn more, narrow, reframe, compare another solution, pivot, stop, seek prioritization, or proceed to an accountable investment decision. State what the evidence supports, what it cannot establish, and what changed from the prior view. Do not call a direction validated or proven merely because one probe was encouraging.
 
-Read [references/experiment-inference.md](references/experiment-inference.md) when designing or interpreting a quantitative product experiment. Keep interviews, small usability probes, and feasibility questions on their own evidence paths.
+For quantitative experiments, including post-treatment learning claims, use
+[references/experiment-inference.md](references/experiment-inference.md).
+Skip it for interviews, small usability probes and feasibility questions.
 
 ## Compose without losing ownership
 

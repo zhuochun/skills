@@ -5,9 +5,7 @@ description: Plan migration to an accepted replacement when data, traffic, consu
 
 # Migration Planning
 
-Turn an accepted target and preserved obligations into survivable intermediate
-states. Keep transition operation correct while state, traffic, consumers, or
-authority moves, then end the old state deliberately.
+Preserve supported obligations through each state until the old path can retire.
 
 ## Use precise terms
 
@@ -69,9 +67,9 @@ authority moves, then end the old state deliberately.
    validate, repair, and declare completion.
 4. **Model explicit transition states.** Define the allowed versions,
    representations, reads, writes, deletes, validation, visibility, routing,
-   and authority in each state. Use intermediate delete-only, write-only,
-   shadow, dual-maintained, backfilled, or fenced states only when their
-   invariants justify them.
+   and authority in each state. Interrupt a handoff after one side advances.
+   Trace the next read, write and retry from a stale participant. Keep only
+   intermediate states justified by an invariant.
 5. **Classify irreversible effects.** Identify data loss/transformation,
    messages, money movement, security changes, client semantics, and downstream
    facts rollback cannot undo. Separate reversal, repair, and compensation.

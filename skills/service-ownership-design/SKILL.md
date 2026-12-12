@@ -5,7 +5,7 @@ description: Assess whether a team can sustainably own a production service thro
 
 # Service Ownership Design
 
-Evaluate the operating system around ownership. Responsibility fails when authority, platform support, feedback, capacity, or specialist stewardship does not move with it.
+Check whether authority, support, feedback, capacity and specialist stewardship follow responsibility.
 
 ## Preserve organizational safety
 
@@ -28,8 +28,9 @@ full model comparison only when the operating model is open.
    a person or team, and the decision their answer changes.
 3. Identify what the receiving team needs to obtain or demonstrate. Check
    access, alert routing, authority, and recovery against an actual duty.
-   Distinguish reported practice from demonstrated capability. Request a
-   walkthrough or evidence where needed. Keep credentials out of the record.
+   Ask the receiver to walk a rare case without relying on departing staff
+   when capability is unclear. Separate reported, rehearsed and demonstrated
+   readiness. Keep credentials out of the record.
 4. Recommend transfer conditions by duty. Identify blockers, temporary cover,
    escalation, exit evidence, and work that can wait with an owner and revisit
    trigger. Mark missing owners and unresolved authority. Leave acceptance

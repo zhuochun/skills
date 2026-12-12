@@ -5,7 +5,7 @@ description: Restructure software while preserving supported behavior, compatibi
 
 # Behavior-Preserving Refactoring
 
-Change structure without hiding support-policy decisions. Preserve valuable behavior in small green steps, replacing rather than duplicating old ownership.
+Transfer ownership in small green steps. Keep support decisions visible.
 
 ## Preserve behavior and authority
 
@@ -23,7 +23,7 @@ Change structure without hiding support-policy decisions. Preserve valuable beha
 
 1. **Frame the pressure.** Name repeated change, leaked knowledge, ownership confusion, meaning-search, test pain, or consolidation need. State the improvement and stable behavior.
 2. **Build the commitment set.** Use accepted specifications or owner decisions unless evidence exposes an uncovered case or contradiction. Reconcile docs, interfaces, consumers, tests, production, incidents, and code. Mark behavior **preserve**, **explicit retirement decision required**, or **unresolved**. Stop only for an unauthorized consequential support or compatibility choice; name competing outcomes and the smallest decision without encoding either.
-3. **Establish a trusted baseline.** Reuse credible snapshot-matched evidence or run the fastest existing behavior signal. Without seams, characterize through the broadest owned boundary that exercises valuable behavior. Control nondeterminism only enough for repeatability without changing the mechanism.
+3. **Establish a trusted baseline.** Reuse snapshot-matched evidence or run the fastest credible behavior check. Without seams characterize the broadest owned boundary exercising valuable behavior. For risky replacements compare old and new on identical histories in isolation. Control only incidental nondeterminism. Investigate divergence against commitments before treating either output as correct.
 4. **Choose the next seam.** Consume `deep-module-design` when available; otherwise bound one hidden decision, coherent behavior, state owner, resource, or effect. Do not extract interfaces merely around classes, phases, or mocks. Inline a wrong abstraction and observe variation before re-extracting genuinely shared knowledge.
 5. **Refactor green to green.** Make one structural move, run the narrow trusted signal, and keep green or undo. Prefer reviewable, reversible rename, move, inline, extract, value, redirection, or interface narrowing.
 6. **Transfer ownership.** Move behavior, state, representation, and lifecycle together when they form one decision boundary. For coexistence, name the authority, synchronization/comparison rule, and exit. Never leave two decision owners.

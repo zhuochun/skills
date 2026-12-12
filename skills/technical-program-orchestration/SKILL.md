@@ -5,7 +5,7 @@ description: Coordinate one accepted technical outcome across concurrent or inte
 
 # Technical Program Orchestration
 
-Steer one multi-workstream outcome while each workstream drives its frontier. Optimize for verified end-to-end progress, early integration, and reduced waiting—not task volume or reporting.
+Steer one integrated outcome. Let workstream drivers advance local work while reducing waits.
 
 ## Preserve authority and working flow
 
@@ -44,7 +44,7 @@ Read [references/program-orchestration.md](references/program-orchestration.md) 
 6. **Design concurrency and integration.** Separate independent work from apparent parallelism sharing decisions, state, environments, reviewers, or integration. Prefer tracer paths, early consumer integration, and risk-retiring increments.
 7. **Drive the frontiers.** Drivers advance local frontiers; the program intervenes at its limiting coordination gap by clarifying contracts, routing decisions, removing waits, splitting or resequencing work, limiting work in progress, or narrowing scope. Keep authorized local decisions local.
 8. **Route specialist judgments.** Use `decision-facilitation` for contested closure, `migration-planning` for technical transition and authority transfer, `controlled-release-design` for exposure, `observability-design` for measurement, and `software-verification` for claims and oracles. Link, do not copy, owned plans.
-9. **Run the evidence control loop.** At each review, compare integrated evidence with the outcome and assumptions. Refresh workstream and program frontiers; re-evaluate dominant or coupled constraints; and stop, split, resequence, escalate, or narrow work. Preserve why forecasts, commitments, topology, or the constraint model changed.
+9. **Reassess the constraint.** At each review compare integrated evidence with the outcome and assumptions. If integration stalls despite local progress, check waiting handoffs and other constraints before adding work. Refresh local and program frontiers and dominant or coupled constraints. Stop, split, resequence, escalate or narrow work. Explain changes to forecasts, commitments, topology or constraints.
 10. **Close deliberately.** Verify the integrated outcome, consumer adoption, operational ownership, remaining risk, cleanup, and support transition. Close or hand off every workstream, retire temporary coordination, and route accumulated architectural learning to `retrospective-architecture-review` only when foundational design should be reconsidered.
 
 ## Test convergence

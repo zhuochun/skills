@@ -5,7 +5,7 @@ description: Design controlled exposure through flags, canaries, dark launches, 
 
 # Controlled Release Design
 
-Turn release from a binary event into governed exposure with observable outcomes, bounded populations, safe controls, and a defined end to temporary machinery.
+Bound exposure and define how it ends.
 
 ## Preserve authority
 
@@ -24,7 +24,7 @@ Turn release from a binary event into governed exposure with observable outcomes
 6. **Select exposure steps.** Choose internal users, shadow traffic, opt-in tenants, representative cohorts, regional or cell slices, percentage ramps, or other units based on what isolates consequence and produces useful evidence.
 7. **Define promotion evidence.** Name business outcomes, correctness, service, capacity, operational-load, and control-health evidence for promote, hold, or abort. Cite keys and labels; leave signal semantics to `observability-design` and methods to `software-verification`.
 8. **Write phase contracts.** Give each phase entry criteria, action, observation window, success, hold, abort, recovery, communication, and owner. Reference evidence contracts. Promotion is an accountable evidence-based decision, not elapsed time.
-9. **Design retreat.** Define stop-exposure, kill-switch, rollback, traffic reduction, fail-forward, repair, or compensation paths. Verify that control, observation, credentials, and communications remain available during the targeted failure.
+9. **Design retreat.** Walk stop-exposure, traffic reduction, kill, rollback, fail-forward, repair or compensation through the targeted failure. Remove the impaired dependency from the walkthrough. Verify the owner can still authenticate, act, observe the effect and communicate.
 10. **Plan completion.** Define full-adoption evidence, flag and branch removal, stale-client handling, metric and dashboard retirement, documentation updates, deadline, and cleanup verification.
 
 Read [references/controlled-release-design.md](references/controlled-release-design.md) only when release needs formal flag-state, control-topology, phase, or completion contracts.

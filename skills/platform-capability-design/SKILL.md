@@ -5,13 +5,13 @@ description: Design or review an internal platform capability for repeated engin
 
 # Platform Capability Design
 
-Design user leverage, not an infrastructure catalog or central ticket queue. Preserve runtime, cost, failure, quota, ownership, and compliance semantics.
+Preserve runtime, cost, failure, quota, ownership and compliance semantics in self-service.
 
 ## Platform capability workflow
 
 1. **Identify repeated work.** Name users, jobs, delays, errors, cognitive load, support demand, and workarounds. Prefer observed evidence.
 2. **Define the capability boundary.** State the outcome the platform owns, what remains with users, the underlying services it composes, and where lower-level access remains legitimate.
-3. **Segment variation.** Separate common needs from domain-specific, high-risk, expert, legacy, or exploratory cases. Standardize only where convergence compounds leverage.
+3. **Segment variation.** Group recurring exceptions by unmet need. Test whether one supported operation removes several workarounds. Preserve escapes for domain-specific, expert, high-risk, legacy and exploratory needs where standardization adds burden.
 4. **Design around intent.** Use stable organization and domain language. Keep consequential cost, latency, quotas, failure, retries, consistency, location, and traceability visible.
 5. **Design self-service.** Cover discovery, provisioning, configuration, policy feedback, deployment, observation, support, change, and retirement. Remove routine platform-team work.
 6. **Layer controls.** Prefer explainable guidance and early feedback; use safe defaults and templates for repeated learning; reserve hard guardrails for unacceptable risk. Give every block a reason and remediation path.

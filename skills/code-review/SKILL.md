@@ -5,7 +5,7 @@ description: Review a working tree, commit, branch, pull request or proposed dif
 
 # Code Review
 
-Judge the change, not its narrative or activity volume. Recover enough intent and surrounding behavior to find consequential, local, actionable disagreements.
+Find consequential, actionable disagreements between intent and changed behavior.
 
 ## Preserve reviewer independence and scope
 
@@ -43,8 +43,8 @@ Judge the change, not its narrative or activity volume. Recover enough intent an
      a realistic path and consequence.
 4. **Check locality and ownership.** Determine whether knowledge, state, representation, and effects have clear owners or a new rule spreads through flags, helpers, layers, and consumers. Flag dual authority, hidden dependencies, pass-through abstractions, speculative generality, and repeated unsafe invariants; recommend proportionate durable enforcement for recurring consequential findings.
 5. **Check meaning and maintainability.** Evaluate whether names, interfaces, tests, layout, and rationale let the next maintainer recover purpose and constraints. Distinguish necessary complexity from noise, and current readability from likely future change amplification.
-6. **Evaluate evidence, not volume.** Map each changed behavior, `SEC-*` requirement, and failure promise to evidence that would fail if it broke. Before reporting a gap, construct a realistic uncovered counterexample. Confirm failure-path tests reject unexpected success and cannot satisfy themselves with an assertion or sentinel. Match checks to snapshot, environment, method, risk, and falsifiable behavior; challenge tautologies, implementation-coupled tests, stale snapshots, clean scanners with unexercised paths, and unrun claims. Rerun broadly or use `software-verification` only when evidence is invalid, incomplete, suspicious, or inadequate.
-7. **Challenge independently.** Seek counterexamples at changed boundaries and mixed states. Use repository tools when safe and read-only, but do not create findings from generic preference, style already enforced by tooling, or hypothetical architecture unrelated to the change.
+6. **Evaluate evidence.** For each changed behavior, `SEC-*` requirement or failure promise, find evidence that would reject a realistic broken variant. Show an uncovered example before reporting a gap. Check failure tests reject unexpected success and cannot catch their own assertion or sentinel. Check snapshot, environment, method, risk and actual execution. Challenge tautologies, tests tied to internals and unexercised scanner paths. Rerun broadly or use `software-verification` only for suspect or inadequate evidence.
+7. **Try to refute the finding.** Seek counterexamples at changed boundaries and in mixed states. Trace the smallest input or history that reaches the suspected defect. Compare base and candidate under the same conditions when available. Check upstream guards and downstream recovery before asserting impact. Use only safe read-only tools. Drop unreachable examples, taste and unrelated speculation.
 8. **Report both judgments together.** Rank actionable findings by consequence, reach, reversibility and confidence. Then give assumptions, checks and residual risks. If none qualify, say so within the inspected scope.
 
 ## Calibrate and structure findings

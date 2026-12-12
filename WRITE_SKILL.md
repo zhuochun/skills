@@ -136,6 +136,19 @@ decision, its confidence or limits, or a required evidence obligation. Discovery
 still needs bounded reconnaissance; reviews still need counterevidence. Do not
 turn an early plausible answer into permission to skip either.
 
+For a direct answer, give the result and material limit. For ordinary work,
+follow the core workflow. Expand for consequential uncertainty or required
+coverage. Avoid three separate templates. Test the smallest realistic case
+that could disprove the result. Reuse earlier evidence only while its claim,
+subject and conditions still match.
+
+For recurring mechanical work, prefer a tested repository command with
+inspectable failure over repeated reasoning. Bound broad tool output before
+loading it. Retain source locations and inspect decisive evidence directly.
+When evaluating efficiency compare matched outcomes, errors, interventions,
+tool output, cached and uncached input, elapsed time and rework as relevant.
+A shorter prompt alone establishes only a smaller prompt.
+
 - Keep a description near 45–55 words. Include the owned action or artifact,
   strongest triggers, and nearest exclusion or route. Exceed this range only
   when shortening would make activation or ownership materially ambiguous.

@@ -5,8 +5,7 @@ description: Specify a user experience when implementers would otherwise invent 
 
 # Experience Design Specification
 
-Specify how people understand and accomplish a bounded task. Produce a usable
-design proposal whose choices, evidence, and unresolved dependencies are visible.
+Show how people complete the task and where the proposal still depends on decisions.
 
 ## Preserve scope and authority
 
@@ -81,9 +80,10 @@ design proposal whose choices, evidence, and unresolved dependencies are visible
    forms, composite controls, dynamic feedback, or responsive layouts. Apply the
    target platform's access conventions for native experiences; do not claim
    conformance from a specification or screenshot.
-9. **Challenge the design.** Walk representative success and failure scenarios
-   through the proposal. Ask whether a problem comes from the task framing,
-   conceptual model, presentation, or implementation. Keep designer walkthroughs
+9. **Challenge the design.** Walk success and failure. Interrupt a consequential action
+   after submission but before confirmation. On return, can the user tell what
+   happened and resume safely? Locate friction in framing, concepts, presentation
+   or implementation. Keep designer walkthroughs
    distinct from observed user evidence. Name the smallest next observation that
    could overturn a consequential assumption; route its execution when needed.
    Exercise the context changes that threaten the proposed behavior, such as

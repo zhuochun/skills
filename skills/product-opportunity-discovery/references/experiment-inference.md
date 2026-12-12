@@ -20,6 +20,15 @@ test recipe. Design and interpretation do not authorize customer exposure.
   metrics, and slices. Repeated ordinary significance checks do not preserve a
   fixed-horizon guarantee.
 
+## Check claims about lasting effects
+
+When lift persists after treatment ends, compare what each group actually
+receives. Equal flags can hide different recommendations, subscriptions or
+profiles written during exposure. Check assignment continuity and who returned.
+If retained state or selective return can explain the gap, report the observed
+difference and withhold attribution to learning. Seek a comparison with equivalent
+current experiences and credible cohort continuity before inferring learning.
+
 ## Make the result decision-usable
 
 Report effect magnitude, uncertainty, practical decision threshold, guardrails,

@@ -5,8 +5,7 @@ description: Diagnose repository task paths for coding agents, bootstrap a worki
 
 # Agentic Environment Engineering
 
-Make representative work discoverable, executable, verifiable and resumable.
-Treat `AGENTS.md` as routing. Test the actual path from intake to handoff.
+Test whether agents can find, run, verify and resume real work from intake to handoff. Treat `AGENTS.md` as routing.
 
 ## Select mode and authority
 
@@ -31,26 +30,23 @@ deployment or release acceptance.
 
 ## Own the repository environment
 
-- **Information architecture:** effective instruction precedence, task-to-authority
-  placement, consumption rules, and freshness across current intent, domain and architecture
-  knowledge, executable contracts, observed implementation, derived views, and history. Make
-  accepted responsibilities, interfaces, dependencies, boundaries, and rationale findable
-  from the work. Keep plausible competing authorities visible until resolved.
-- **Execution environment:** accepted runtime setup and one stable agent-facing path per
-  recurring setup, development, focused-check, broader-verification, build, diagnosis, or
-  maintenance intent. For running products, include repeatable operation and useful failure
-  artifacts for the relevant workflow.
-- **Evidence and control environment:** fixed verification wiring, hooks, non-deployment CI,
-  permissions, and automation bounded by resource budgets, pause paths, retries, cleanup,
-  stop conditions, and accountable review capacity. Connect accepted architecture boundaries
-  to proportionate executable checks and material behavior to focused and broader tests.
-  Enable unattended operation only after its artifact, command, and evidence loop are stable.
+- **Information.** Define instruction precedence, placement, use and freshness.
+  Route tasks to current intent, domain and architecture decisions, contracts,
+  observed implementation, derived views and history. Expose competing authorities.
+  Make responsibilities, interfaces, dependencies, boundaries and rationale findable.
+- **Execution.** Provide accepted runtime setup and one stable path per recurring
+  setup, development, focused check, broader verification, build, diagnosis or
+  maintenance task. For running products include repeatable operation and failure artifacts.
+- **Controls.** Wire accepted architecture boundaries and behavior to proportionate
+  checks, focused and broader tests, hooks and non-deployment CI. Bound automation
+  by permissions, resources, review capacity, pauses, retries, stops and cleanup.
+  Require stable artifacts, commands and evidence before unattended operation.
   Enforce hard rules or label them advisory.
-- **Learning environment:** repository-level intake, trial, promotion, supersession,
-  rollback, and reopening paths for accepted corrections.
+- **Learning.** Support intake, trial, promotion, supersession, rollback and
+  reopening for accepted corrections.
 
-Recommend repository placement without choosing product, domain, application, service,
-deployment, or data architecture. Route missing semantic or structural decisions to their owners.
+Recommend placement. Route product, domain, application, service, deployment
+and data decisions to their owners.
 
 ## Bootstrap through evidence and recommendations
 
@@ -76,8 +72,8 @@ an evidence-backed no-op; an `AGENTS.md` edit alone is not completion.
 
 ## Renew from accepted corrections
 
-Bind an accepted correction to episode evidence. Classify the mechanism and trial the
-smallest reusable change. A changed control cannot be its own sole proof.
+Bind an accepted correction to episode evidence. Classify the mechanism. For repeated work consider a tested
+command for stable steps. Trial the smallest reusable change. A changed control cannot be its own sole proof.
 
 Read [references/renewal.md](references/renewal.md) for qualification, trials, promotion,
 dispositions, and reopening. An evidence-backed non-promotion outcome completes evaluation.
@@ -106,7 +102,7 @@ active mode; a route is not completion. Read-only diagnosis ends with its owned 
 1. **Establish scope and authority.** Inspect Git state, effective instructions, accepted constraints, and existing systems of record. Preserve unrelated work.
 2. **Bind representative evidence.** Select diagnostic task paths, accepted Bootstrap workflows, grounded Retrofit scenarios, or the Renew episode.
    Trace its work-state, information, runtime, command, evidence, and control owners; preserve baseline failures and reuse sufficient current evidence.
-   Expand inspection when an unresolved mechanism, dependency, or guardrail can change the repair or its verification.
+   For broad searches return locations first. Inspect exact evidence for unresolved mechanisms, dependencies and guardrails.
    Bootstrap still needs the complete representative setup-to-verification path; narrow Renew episodes need no fresh repo-wide inventory.
 3. **Diagnose the earliest gap.** Separate an environment defect from missing product,
    domain, architecture, compatibility, or release authority.

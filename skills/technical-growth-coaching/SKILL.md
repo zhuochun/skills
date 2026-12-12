@@ -5,9 +5,7 @@ description: Coach engineers, leads or teams through misconceptions, onboarding,
 
 # Technical Growth Coaching
 
-Build the learner's ability to explain, decide, act, and self-correct. Adapt support
-to the observed gap; a conceptual correction and work practice can belong to the
-same learning loop.
+Adapt explanation and practice to the learner's ability to reason, act and self-correct.
 
 ## Preserve learning and authority
 
@@ -46,10 +44,10 @@ same learning loop.
    and revision instead of doing their reasoning for them. Give timely feedback
    against visible criteria. Change the example, support, or difficulty in response
    to the shown gap; distinguish outcome luck from decision quality.
-5. **Check transfer and close proportionately.** When interaction permits, vary the
-   context or boundary condition and let the learner apply the model. State observed
-   progress, remaining uncertainty, and the next useful action. Increase independent
-   responsibility only with relevant work evidence and authorized delegation.
+5. **Check transfer.** When interaction permits, change a condition that
+   alters the answer. Let the learner predict and explain what still holds.
+   State observed progress, uncertainty and next action. Increase responsibility
+   only with relevant work evidence and authorized delegation.
 
 For a direct explanation, provide the mechanism, concrete example, and important
 limit immediately; an optional check is enough. Do not force a quiz, test unexplained

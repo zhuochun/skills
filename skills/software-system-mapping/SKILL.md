@@ -5,7 +5,7 @@ description: Map existing software across features, code, runtime and ownership.
 
 # Software System Mapping
 
-Build the smallest trustworthy map needed for the next decision. The subject may be a module, service, subsystem, platform, codebase, or end-to-end capability; avoid exhaustive documentation.
+Map only what the next decision needs, from module to platform or end-to-end capability.
 
 ## Choose depth
 
@@ -68,7 +68,7 @@ facilitated walkthrough.
 
 1. **Frame orientation.** State subject, purpose, decision, scope, horizon, environments, and stop condition.
 2. **Identify architectural purpose.** Describe the subject's responsibility or promise, users and callers, critical workflows, outputs, invariants or expectations, and explicitly unsupported behavior in domain language.
-3. **Locate entry points.** Find source roots, boundaries, build/test commands, deploy units, processes, endpoints, subscriptions, jobs, configuration, schemas, and canonical docs.
+3. **Locate entry points.** Locate relevant source roots, build and test commands, deployment units, processes, endpoints, subscriptions, jobs, configuration, schemas and canonical docs. For broad scans list paths first (`git grep -l -F -e TERM -- SCOPE` covers tracked files). Narrow by symbol, then read definitions and callers. Check relevant generated and untracked sources.
 4. **Trace critical paths.** Follow at least one representative success path and the path relevant to the user's change or concern through its consumer-visible outcome. At each boundary, preserve decision-relevant inputs, outputs, filters, gates, authority or durable-state changes, and external effects. At a runtime or library boundary, record scheduling, cancellation, resource ownership, isolation, backpressure, or introspection semantics only when they change the path.
 5. **Map authority and contracts.** Identify who owns each durable fact, write path, API or event contract, compatibility promise, security boundary, and irreversible effect.
 6. **Reconcile structure.** Compare docs with code, configuration, tests, topology, traces, traffic, queues, and incidents. Preserve latent paths absent from samples.
@@ -76,21 +76,18 @@ facilitated walkthrough.
 8. **Map change and verification surfaces.** Identify change history, build and release paths, flags, dynamic configuration, migrations, consumers, version skew, test and verification boundaries, rollback limits, and temporary compatibility machinery.
 9. **Map ownership and support.** Record code, product, data, runtime, on-call, dependency, approval, and escalation ownership. Distinguish nominal ownership from demonstrated authority and access.
 10. **Close scenario paths.** Walk normal and decision-changing change, degraded, failure, or recovery paths to the next usable state or explicit unknown. Include derived state and controls only when consequential.
-11. **Challenge coverage and rank next probes.** Distinguish a verified absence from a surface that was not inspected. Turn only gaps that can change the named decision into explicit unknowns and the cheapest next observations or experts. Stop when the decision can proceed to focused design or evaluation.
+11. **Rank next probes.** For decision-changing gaps name the cheapest observation or expert. Never infer absence from truncated results or missing inspection. Stop once focused design or evaluation can proceed.
 
 Read [references/architecture-surface-map.md](references/architecture-surface-map.md) only when a scope-specific fast path, evidence-ranking rubric, scenario-walk form, or durable map is needed, or focused follow-up ownership is unclear.
 
 ## Check the map against the decision
 
-For material cross-surface paths use one self-contained text map. Trace critical
-steps across meaning, code, interfaces, data, runtime and owners to the consumer
-outcome and next usable state. Show resource semantics and controls affecting
-completion, containment or recovery. Align steps across views and branches.
-Distinguish data and effect authority from transport, touchpoint and screen owners.
+Use one self-contained text map for material cross-surface paths. Align steps
+across views and branches. Show meaning, interfaces, data, code, runtime and
+owners. Include resources and controls affecting completion, containment or
+recovery. Separate data and effect authority from transport, touchpoint and screen owners.
 
-Reconcile declared, executable, reported and observed evidence. Mark recency,
-confidence, contradictions, access gaps and relevant uninspected surfaces.
-Give each important claim an owner or next probe. For missing links name the probe.
-Health or absence requires an exercised path, observer and coverage. Repository
-layout and quiet windows cannot exclude rare paths. Stop at orientation without
-scoring readiness, validating value or correctness, ranking opportunities or redesigning.
+For important claims mark confidence and owner or next probe. Flag conflicts,
+access gaps and relevant uninspected surfaces. Name a probe for missing links.
+Health or absence needs an exercised path, observer and coverage. Layout and
+quiet windows cannot exclude rare paths. Leave value and correctness unvalidated.

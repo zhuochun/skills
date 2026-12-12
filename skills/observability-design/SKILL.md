@@ -5,9 +5,7 @@ description: Design signals, dashboards, alerts, SLOs and correlation for operat
 
 # Observability Design
 
-Design the evidence and navigation needed to operate a change, or audit whether
-the deployed signal-to-decision-to-action loop works. Produce measurement
-contracts and runtime counterexamples, not a telemetry shopping list.
+Design measurement contracts or test operational decisions against runtime evidence.
 
 ## Preserve authority and data safety
 
@@ -43,9 +41,10 @@ paging, diagnosis, routing, or recovery behavior is the subject.
    unit, population, window, success and failure, missing volume, aggregation,
    dimensions, decision, and owner. Missing contracts are findings; do not
    invent and certify replacements inside the audit.
-2. **Test health orientation.** Check whether an unfamiliar responder can
-   start from a small customer-proximate surface and reach affected slices,
-   dependencies, recent changes, evidence, and owners.
+2. **Test health orientation.** Replay a representative symptom from the customer
+   view without revealing the diagnosis. Can an unfamiliar responder find
+   affected slices, dependencies, changes, evidence and owners? Distinguish
+   an analyst walkthrough from observed responder success.
 3. **Compare deployed and observed meaning.** Preserve runtime counterexamples,
    stale topology, hidden asynchronous delay, retry or fanout behavior, and
    collapsed cohorts. Distinguish intended, deployed, observed, and inferred

@@ -5,12 +5,10 @@ description: Design or execute software verification for architecture tests, cov
 
 # Software Verification
 
-Own the claim-to-evidence lifecycle without changing acceptance criteria after
-results are visible. Verification can guide execution or challenge a completed
-candidate; it does not approve release, cutover, risk, or support policy.
-Testing is one verification method. Routine test writing and feedback may stay
-with the implementation owner; use this skill for missing evidence strategy,
-disputed coverage or oracles, fixed-claim execution, or an independent verdict.
+Fix acceptance criteria before seeing results. Routine tests and feedback may
+stay with implementation. Own verification strategy, disputed coverage or oracles,
+fixed-claim execution and independent verdicts. Leave release, cutover, risk and
+support policy to their owners.
 
 ## Select the mode and independence
 
@@ -94,6 +92,7 @@ test classification or suite scope needs design, or a durable strategy matrix
 is needed. A fixed sufficient contract proceeds to
 execution without a new method survey merely because it crosses a boundary.
 Preserve required calibration, negative controls, and fresh evidence obligations.
+For missing sequence coverage see **History-dependent behavior** there.
 For agent or tool-system evaluation, use the reference's **Agent and tool-using
 systems** section to frame or check the contract. In particular, retention decisions
 require trigger negatives and a with-or-without ablation. A fixed contract is not

@@ -5,7 +5,7 @@ description: Diagnose unexplained bugs, regressions, intermittent failures, wron
 
 # Software Failure Diagnosis
 
-Reduce uncertainty before changing behavior. Build the smallest safe evidence loop that distinguishes plausible causes; distributed, temporal, or production-only failures may resist local reproduction.
+Distinguish plausible causes before changing behavior.
 
 ## Preserve diagnostic integrity and authority
 
@@ -21,9 +21,9 @@ Reduce uncertainty before changing behavior. Build the smallest safe evidence lo
 2. **Preserve and orient.** Capture logs, traces, errors, screenshots, profiles, dumps, request identifiers, configuration, dependency state, and recent relevant changes. Trace the owning path through entry point, decisions, state, effects, and observable result before collecting broad new telemetry.
 3. **Build the tightest safe loop.** Reproduce through a supported seam and minimize without removing the mechanism. Amplify intermittent failures with repetition, controlled scheduling, stress, seeds, or replay. For production-only cases, use bounded comparison; local non-reproduction disproves nothing.
 4. **Establish comparison and timeline.** Compare good and bad versions, requests, hosts, cohorts, configurations, data, dependency paths, or time windows. Reconstruct relevant state transitions and causal order; wall-clock proximity alone is not causation in concurrent or distributed systems.
-5. **Write competing hypotheses.** Rank a small set; for each state a discriminating prediction, evidence for and against, and cheapest safe rank-changing observation. Include environmental, data, dependency, concurrency, configuration, and observer effects when plausible.
+5. **Contrast predictions.** Rank plausible causes with evidence for and against. Include environment, data, dependencies, concurrency, configuration and observer effects where relevant. Find the cheapest safe observation where rivals predict different results.
 6. **Choose the measurement view.** Use logs for decisions, traces for paths, state diffs for transitions, profiles for resource attribution, timelines for scheduling, distributions for tails, and outside-in probes for visible latency. Connect the view to the symptom.
-7. **Test one discrimination at a time.** Prefer direct state inspection, targeted instrumentation, bisection, differential execution, replay, or focused experiments over broad logging. Record hypothesis updates and observer effects.
+7. **Test one distinction.** Before a probe say which result would demote each rival. Use direct inspection, instrumentation, bisection, differential execution or replay. If both predictions fit, keep both live and change the probe. Record observer effects and ranking changes.
 8. **Explain causality.** Identify initiating condition, faulty mechanism, enabling conditions, and propagation to impact. State distinguishing evidence, uncertainty, and generalization limits.
 9. **Make the failure durable.** Preserve the smallest faithful reproduction, failing input, seed, trace, profile, or query that future work can run. If no durable reproduction is possible, preserve the observation recipe, required environment, confidence limits, and evidence still needed.
 10. **Route action without broadening scope.** If a fix is authorized, hand the cause, counterevidence, supported contract, and regression seam to `scoped-change-implementation`. Route missing seams to `deep-module-design`, absent telemetry to `observability-design`, broader operational learning to `incident-learning`, and systemic architecture assumptions to the appropriate evaluation skill.
@@ -32,9 +32,8 @@ Read [references/diagnosis-record.md](references/diagnosis-record.md) only when 
 
 ## Try to disprove the cause
 
-Name the observation that separates rival explanations before collecting more
-telemetry. Vary one discriminating factor at a time. Preserve timing, distributed
-state, data and production conditions. A local non-reproduction cannot rule them out.
+Vary one factor while preserving timing, distributed state, data and production
+conditions that enable the failure.
 
 For multi-component or state divergence compare expected and observed causal
 paths and order in one self-contained text view. Mark inference and unknowns.

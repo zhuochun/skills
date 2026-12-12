@@ -5,10 +5,8 @@ description: Design an end-to-end software capability, application architecture 
 
 # Software System Design
 
-Choose how the parts work together to deliver an application outcome. Own the
-technical synthesis: connect responsibilities, state, interfaces, and execution
-so each part's assumptions have a provider and the complete operation has an owner.
-This applies within one application as well as across services.
+Own technical synthesis within one application or across services. Identify who
+satisfies each assumption and who owns the complete operation.
 
 ## Bound the design and authority
 
@@ -32,13 +30,12 @@ This applies within one application as well as across services.
 
 ## Design the complete operation
 
-Use required repository guidance and the relevant behavior and implementation owners
-as the starting evidence. Before expanding the search, identify the unresolved
-assumption and how its answer could change the candidate. Search targeted sections;
-reuse inspected evidence unless it is incomplete, contradictory, or stale. Keep the
-current candidate, decisive facts, and open questions salient instead of repeatedly
-loading whole documents. This does not permit skipping required evidence or treating
-an unexamined dependency as irrelevant.
+Start with required guidance and behavior and implementation owners.
+For a broad question, request matching paths or counts before content.
+Inspect exact sections around decisive symbols, including contrary cases.
+Reuse facts unless incomplete, stale or disputed. Expand only for required
+coverage or an assumption that could change the candidate. Keep unexamined
+dependencies explicit.
 
 1. **Recover the outcome and constraints.** Identify the actor or caller, operation,
    intended result, preserved invariants, current design, lifetime, and reversal cost.

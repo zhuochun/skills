@@ -5,7 +5,7 @@ description: Decide whether to keep, split, merge or strengthen deployable servi
 
 # Service Boundary Design
 
-Produce an evidence-backed boundary decision, not a service-count opinion. Keep context, service, team, data authority, and failure domain distinct.
+Separate context, service, team, data authority and failure domain.
 
 ## Preserve authority
 
@@ -22,9 +22,9 @@ Produce an evidence-backed boundary decision, not a service-count opinion. Keep 
 ## Gather evidence
 
 Start with required repository guidance, the affected workflow, its state owner, and
-the proposed enforcement change. Name the unresolved assumption before expanding
-investigation; read evidence that could change the boundary decision. Use targeted
-sections and reuse inspected facts unless incomplete, contradictory, or stale.
+the proposed enforcement change. For broad searches return paths first, then
+inspect the exact callers and write sites. Expand for a named assumption that
+could change the boundary. Reuse current facts unless incomplete or disputed.
 
 Inspect history for disputed intent or change coupling, runtime evidence for load or
 failure claims, and organizational evidence for operating ownership. Prefer observed

@@ -5,8 +5,7 @@ description: Build a disposable runnable prototype to answer one UI, interaction
 
 # Disposable Prototyping
 
-Build the smallest software artifact that can change one design decision. Keep
-it available for hands-on learning without treating its code as maintained.
+Keep one design question runnable without committing to maintenance.
 
 ## Preserve authority and lifecycle
 
@@ -62,9 +61,9 @@ or fixed verification contracts to `software-verification`, and unexplained fail
 4. **Bound the artifact.** Put it near the target seam, label it as a prototype,
    and provide one command or URL. Keep state in memory and stub mutations and external effects. If
    persistence is the question, use a resettable scratch store, never authoritative data.
-5. **Build the selected branch.** Preserve the tested mechanism, expose the
-   relevant state or alternatives, and remove completeness that does not
-   improve the observation.
+5. **Build the selected branch.** Keep the mechanism and relevant state visible.
+   When comparing alternatives, hold the task and data steady. Leave unrelated
+   details unfinished so polish cannot decide the comparison.
 6. **Establish runnability.** Launch the artifact and exercise enough paths to
    prove the observation surface works. Add only checks that keep harness defects
    from invalidating the result; do not build a production test suite.

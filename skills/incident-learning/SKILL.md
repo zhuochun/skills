@@ -5,7 +5,7 @@ description: Facilitate postmortems and debriefs after incidents, near misses or
 
 # Incident Learning
 
-Reconstruct system and organizational behavior from what was knowable at the time. Produce a richer operating model and durable follow-through, not a morality story.
+Reconstruct what was knowable at the time and what could improve the system.
 
 ## Protect participants and evidence
 
@@ -19,7 +19,7 @@ Reconstruct system and organizational behavior from what was knowable at the tim
 1. **Frame the review.** State the event, impact, review purpose, participants, evidence window, and known limitations. Separate restoration status from learning status.
 2. **Build an evidence timeline.** Record observable events, alerts, changes, communications, decisions, and recovery. Preserve conflicting accounts until reconciled.
 3. **Recover perspectives.** Ask what participants saw, expected, knew, attempted, communicated, and used as cues. Explain local rationality before judging outcomes.
-4. **Identify critical junctures.** Examine where information, authority, time, tooling, or coordination could have changed the path. Avoid a single linear cause chain.
+4. **Reconstruct critical junctures.** Hide later outcomes. Using the information, authority, tools, time and coordination available then, explain why the action made sense. Restore later evidence to locate interacting conditions and feasible alternatives.
 5. **Locate surprise and representation gaps.** Compare the system model responders relied on with what later evidence showed. Include dashboards that stayed green, hidden dependencies, stale runbooks, and misleading ownership.
 6. **Study what went right.** Identify expertise, redundancy, improvisation, escalation, tooling, or slack that kept the outcome from becoming worse. Preserve that capacity deliberately.
 7. **Examine systemic conditions.** Look for drift, competing goals, normal workarounds, latent conditions, protective controls that became failure paths, and organizational handoffs.

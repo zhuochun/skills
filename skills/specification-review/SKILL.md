@@ -5,8 +5,7 @@ description: Independently review a specification, RFC, requirements set or prop
 
 # Specification Review
 
-Judge whether a specification makes consequential intent clear enough for its
-next use. Find disagreements before they propagate; do not become the author.
+Test whether the next owner can act without guessing at consequential intent.
 
 ## Preserve reviewer independence and authority
 
@@ -66,10 +65,11 @@ next use. Find disagreements before they propagate; do not become the author.
    plausible abuse, direct-entry, fallback, and control-unavailable paths. Seek
    wording-compliant failures without pretending this integrity review is a
    complete security assessment.
-7. **Check evaluability.** Determine whether acceptance or decision claims are
-   observable and falsifiable enough for the next owner. Separate missing
-   oracles from missing evidence methods; route method design to
-   verification strategy and execution to `software-verification`.
+7. **Check evaluability.** Ask what observation would disprove each material
+   acceptance or decision claim. Where applicable try two implementations that
+   pass the wording yet give different user outcomes. Show the case and missing rule if the difference
+   matters. Distinguish missing observable criteria from missing methods.
+   Route strategy and execution to `software-verification`.
 8. **Route specialist judgment.** Keep product value and customer evidence with
    `product-opportunity-discovery`; domain meaning with `domain-modeling`;
    architecture fitness with `software-risk-assessment`; shared contract

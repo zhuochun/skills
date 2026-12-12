@@ -5,7 +5,7 @@ description: Prioritize framed product opportunities against outcomes, strategy,
 
 # Product Opportunity Prioritization
 
-Allocate scarce product attention and capacity through inspectable judgment. Prioritize opportunities before solutions, keep unlike bets out of one ranking, and do not let formulas impersonate strategy or authority.
+Allocate capacity across comparable opportunities before selecting solutions.
 
 ## Preserve authority and the decision boundary
 
@@ -26,7 +26,7 @@ Allocate scarce product attention and capacity through inspectable judgment. Pri
 6. **Build a feasible portfolio.** Reserve or expose capacity for obligations and enablement, then compare opportunity bets against the remainder. Check skills, dependencies, integration, technical risk, operations, and iteration. Neither ease nor difficulty establishes value. Treat effort as a cost or constraint; justify necessary complexity by the outcome it enables, including costs shifted to users, operators, or maintainers.
 7. **Compare portfolios and opportunity cost.** Explain intended outcomes, supporting strategy and evidence, horizon protection, displaced work, and reversal assumptions. Include a smaller portfolio and status quo when credible.
 8. **Close or escalate.** Surface disagreement about evidence, weights, constraints, and horizon. Apply the decision rule and record `selected`, `deferred`, `discovery-needed`, `incubated`, `rejected`, and `mandatory` work with rationale. If authority, strategy, capacity, or decisive evidence is missing, return a bounded escalation or discovery request.
-9. **Attach evidence-matched review.** Give material bets stable keys and labels with hypothesis, evidence window, owner, next decision, and early triggers for disconfirmation, risk, dependency, or constraint change. Review to continue, increase, pivot, incubate, stop, or reallocate.
+9. **Time the next decision.** Give each material bet a stable key, label, hypothesis, owner, evidence window and next decision. Set review when relevant evidence can mature. Reopen sooner for disconfirmation, risk, dependency or constraint changes. Name what would justify continuing, increasing, pivoting, incubating, stopping or reallocating.
 10. **Route the accepted direction.** Send weak opportunities to `product-opportunity-discovery`; ambiguous accepted changes to `software-change-specification`; multi-workstream outcomes to `technical-program-orchestration`; targets requiring material technical movement, controlled transition states, authority transfer, retireability, and retirement to `migration-planning`; shared-interface changes to `software-contract-evolution`; and clear bounded implementation to `scoped-change-implementation`. Prioritization does not take over those contracts.
 
 ## Keep prioritization and discovery connected

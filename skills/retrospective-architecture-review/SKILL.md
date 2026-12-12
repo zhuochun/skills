@@ -5,7 +5,7 @@ description: Reassess one completed software design after implementation, change
 
 # Retrospective Architecture Review
 
-Reconsider one selected design after real work materially changes what is known. Consolidate learning without discarding commitments or presupposing redesign.
+Reconsider one completed design when new evidence changes what is worth keeping.
 
 ## Require a material knowledge delta
 
@@ -39,7 +39,7 @@ Propose the scale and consequence classification. Let the accountable human conf
 2. **Diagnose pressure.** Find work consuming change time, rework, incidents, support, or understanding. Classify essential concepts, current constraints, transition, and accidental friction. Without durable pressure or learning, stop.
 3. **Recover learning.** Inspect code/structure, team understanding, and preserved intent through requirements, decisions, tests, history, workarounds, operations, incidents, support, and ownership. Stop when archaeology cannot change commitments, alternatives, or route.
 4. **Externalize commitments.** Record outcomes, invariants, contracts, support policy, failure semantics, consumer behavior, and validation methods. Reconcile declared, tested, observed, and inferred behavior; mark each **preserve**, **propose for explicit retirement**, or **unresolved**.
-5. **Interpret learning.** Distinguish stable variation from premature abstraction, domain friction from local mess, change rates from arbitrary boundaries, legitimate distinctions from duplication, and adaptation from accidental complexity. Place learning in names, boundaries, tests, defaults, rationale, or quarantine.
+5. **Interpret learning.** Match an original assumption to later evidence and the cost of keeping it. Distinguish stable variation from premature abstraction, domain friction from local mess, change rates from arbitrary boundaries, legitimate distinctions from duplication and adaptation from accidental complexity. Encode learning in names, boundaries, tests, defaults, rationale or quarantine.
 6. **Compare candidates.** Include the current or minimally consolidated design as a competent baseline and the simplest credible lower-complexity counterfactual. When an optional mechanism carries ongoing code, operational, cognitive, or proof cost but has no demonstrated contribution to the intended outcome, explicitly compare retaining it with disabling, quarantining, or removing it. Absence of reported failure proves neither benefit nor uselessness; identify the exposure, observation, or decision evidence that would separate the options. Compare materially different capabilities, not merely cleaner representations, against difficult workflows, commitments, change locality, meaning search, failures, operating cost, reversibility, migration economics, and remaining code, understanding, and intent debt.
 7. **Recommend the smallest justified route.** Choose **retain** when change will not repay its cost, **quarantine** to bound valuable disorder, or **prune** when obsolete surface can retire. Choose **reshape** for bounded ownership, model, state, interface, or flow change. Choose **rebuild** only when the foundational model differs, adaptation retains more accidental complexity, and durable commitments can judge a replacement.
 8. **Route follow-up.** Name only required design, decision, transition, release, observability, and verification skills. Consequential reshape or rebuild needs fresh evaluation with distinct evidence and executed verification; this review cannot certify its candidate.
