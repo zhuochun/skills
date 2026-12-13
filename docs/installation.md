@@ -48,6 +48,7 @@ On Windows, use `-LinkType Junction` if symbolic-link privileges are not availab
 
 | Package | Choose it for |
 | --- | --- |
+| [`core-profile`](../install/packages/core-profile.txt) | Three entry points for a known change, an unexplained failure or a read-only diff review. Each includes its own checklists. |
 | [`dev-base-profile`](../install/packages/dev-base-profile.txt) | Repository setup and routine software change, from diagnosis to verification. |
 | [`dev-profile`](../install/packages/dev-profile.txt) | Broader design, delivery, release, and operational feedback. |
 | [`product-bundles`](../install/packages/product-bundles.txt) | Product opportunities and domain framing. |

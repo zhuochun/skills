@@ -7,45 +7,44 @@ description: Review a working tree, commit, branch, pull request or proposed dif
 
 Find consequential, actionable disagreements between intent and changed behavior.
 
-## Preserve reviewer independence and scope
+## Establish scope and independence
 
-- Work read-only. Do not edit files, resolve findings, stage changes, publish comments, approve, merge, or release unless the user separately authorizes that action.
-- Establish the review range: working tree, staged changes, commit, branch against merge base, pull request, or named artifact. Preserve the exact base and head identities when available.
-- Recover intent, acceptance, non-goals, repository instructions, decisions, and evidence. Flag silent narrowing from canonical scope to an easier proxy; missing intent limits review rather than licensing invention.
-- Consume a supplied accepted contract, assurance posture, exact candidate snapshot, and evidence index without repeating the producer's framing. Challenge them when the diff or surrounding repository evidence contradicts the claim.
-- Inspect the artifact and enough surrounding code, tests, schemas, configuration, consumers, runtime, and history for context. Do not widen into codebase assessment.
-- Keep generation and judgment distinct. Independence requires fresh judgment, complete diff inspection, risk-path tracing, distinct evidence or criteria, and authority to reject—not a different label or automatic repetition of producer commands.
-- Judge **contract fit**—accepted intent and non-goals—and **engineering integrity**—correctness, repository constraints, evidence, and future change cost—separately before ranking all findings by consequence.
+- Work read-only. Editing, resolving findings, staging, publishing comments, approving, merging and releasing each require separate authority.
+- When the user supplies the entire change inline without a checkout, review that artifact directly. State the evidence limit and avoid searching unrelated directories.
+- Identify the requested range and exact base and head when available. Read the complete diff, including generated code, configuration, migrations and tests. Identify omissions and limit the verdict if coverage is incomplete.
+- Recover intent, accepted scope, non-goals, assurance requirements, repository instructions and prior evidence. Challenge any substitution of an easier proxy for the requested outcome.
+- Exercise fresh judgment with authority to reject. Trace consequential paths and seek evidence or criteria independent of the producer. Repeating producer commands alone cannot establish independence.
+- Inspect before asking. Batch independent questions and serialize dependent or sensitive ones. Keep unanswered material questions visible. When challenged, deepen counterexample search without negotiating findings or coaching the author.
 
-## Clarify without negotiating the review
+## Trace changed behavior
 
-- Inspect the diff, evidence, and intent before asking the author or owner. Surface material ambiguity, assumptions, evidence gaps, and limitations even without an interactive exchange.
-- Ask only decision-changing questions. Batch independent low-sensitivity questions; serialize when an answer changes interpretation or scope, needs follow-up, affects candor, or gates relevance.
-- When the user asks to grill, challenge, or stress-test the change, deepen counterexample search across behavior boundaries, invariants, failure paths, mixed states, and evidence validity. Do not turn the exchange into co-authoring the change, negotiating findings, or coaching the author toward answers that make the review pass.
-- Treat unanswered questions as explicit limitations or findings according to their demonstrated consequence; never invent intent to avoid a conditional review outcome.
+Compare base and candidate under the same conditions. Follow inputs through
+decisions, state, dependencies, outputs, effects and cleanup. Inspect enough
+surrounding code, history and consumers to test the claim. Stay within the
+change. Route broader scenarios to `software-risk-assessment`.
 
-## Review workflow
+## Select checks from observed behavior
 
-1. **Read the diff as a behavioral claim.** Summarize what it adds, removes, redirects, or makes authoritative. Trace important paths from input through decisions, trust boundaries, state, effects, outputs, and cleanup.
-2. **Check specification fit.** Compare implementation with requested outcomes, edge cases, support policy, and explicit constraints. Identify missing behavior, unintended behavior, scope creep, and requirements satisfied only superficially.
-3. **Check correctness and contracts.** Proportionately examine invariants, authorization, validation, data authority, compatibility, ordering, concurrency, retries, idempotency, failures, lifecycle, cleanup, security, privacy, and controls. For runtime changes, trace latency, capacity, dependency failure, cancellation, observability, control paths, and recovery.
-   - When the diff changes attacker-controlled input, protected data or effects,
-     identity or delegated authority, secrets, dependencies, tenant boundaries,
-     privilege, or security defaults, trace plausible bypass paths. Follow input
-     through parsers and interpreters to its sink; check actor, action, resource,
-     tenant, and context authorization at the effect-owning boundary; inspect
-     direct and fallback paths, sensitive output and logs, dependency or build
-     authority, configuration exposure, control failure, and accepted `SEC-*`
-     claims where applicable.
-   - Route a missing threat, security requirement, secure-default, or control
-     decision to `software-security-design`. Report implementation defects here;
-     do not invent the missing policy or call generic concern a finding without
-     a realistic path and consequence.
-4. **Check locality and ownership.** Determine whether knowledge, state, representation, and effects have clear owners or a new rule spreads through flags, helpers, layers, and consumers. Flag dual authority, hidden dependencies, pass-through abstractions, speculative generality, and repeated unsafe invariants; recommend proportionate durable enforcement for recurring consequential findings.
-5. **Check meaning and maintainability.** Evaluate whether names, interfaces, tests, layout, and rationale let the next maintainer recover purpose and constraints. Distinguish necessary complexity from noise, and current readability from likely future change amplification.
-6. **Evaluate evidence.** For each changed behavior, `SEC-*` requirement or failure promise, find evidence that would reject a realistic broken variant. Show an uncovered example before reporting a gap. Check failure tests reject unexpected success and cannot catch their own assertion or sentinel. Check snapshot, environment, method, risk and actual execution. Challenge tautologies, tests tied to internals and unexercised scanner paths. Rerun broadly or use `software-verification` only for suspect or inadequate evidence.
-7. **Try to refute the finding.** Seek counterexamples at changed boundaries and in mixed states. Trace the smallest input or history that reaches the suspected defect. Compare base and candidate under the same conditions when available. Check upstream guards and downstream recovery before asserting impact. Use only safe read-only tools. Drop unreachable examples, taste and unrelated speculation.
-8. **Report both judgments together.** Rank actionable findings by consequence, reach, reversibility and confidence. Then give assumptions, checks and residual risks. If none qualify, say so within the inspected scope.
+Before judging an affected path, read each matching reference. Recheck after
+tracing the path and whenever new evidence changes which conditions apply.
+Skip unrelated checks. A reference never expands the task or permissions.
+
+- Existing records, changed defaults, public formats or mixed versions → [contracts](references/shared/contracts.md).
+- Overlapping writes, retries, cancellation or interrupted effects → [effects](references/shared/effects.md).
+- Growing data, fanout, repeated work or latency concerns → [workload](references/shared/workload.md).
+- Changed input handling, identity, sensitive output, privileges, dependencies or security controls → [trust](references/shared/trust.md).
+- Failure promises, control claims or checks that could pass despite a defect → [verification](references/shared/verification.md).
+
+## Test both judgments
+
+1. **Contract fit.** Compare behavior with acceptance examples, constraints and supported edge cases. Identify omitted outcomes, accidental changes and nominal compliance that leaves the user's task unsolved.
+2. **Engineering integrity.** Check ownership, invariants, error handling, runtime signals and recovery. Trace how the next realistic change would propagate through names, flags, helpers, tests and consumers. Show the cost of duplicated authority, unsafe repeated rules or hidden dependencies. Prefer durable enforcement for recurring obligations.
+3. **Evidence.** For each behavioral promise and SEC-* requirement, identify a realistic wrong variant and the observation that rejects it. Check revision, environment and actual execution. Demonstrate an uncovered example before claiming a gap. Use safe read-only checks. Expand or involve `software-verification` only when evidence is inadequate.
+4. **Refutation.** Try the smallest triggering input or history. Check upstream guards, downstream recovery and conflicting evidence. Drop unreachable, pre-existing or speculative issues and matters of taste. Separate missing policy from demonstrated defects.
+
+Report both judgments together. Rank findings by consequence, reach,
+reversibility and confidence. If none qualify, say so within the inspected
+scope. State assumptions, checks and residual risks.
 
 ## Calibrate and structure findings
 
@@ -56,7 +55,3 @@ Find consequential, actionable disagreements between intent and changed behavior
 - Lower confidence instead of inflating severity. A high-consequence question without a demonstrated path is residual risk or an evidence gap, not automatically critical.
 - Include severity, confidence, tightest file and line, changed behavior or assumption, evidence or counterexample, impact, why current evidence misses it, and the smallest repair direction.
 - Separate evidence the reviewer executed from checks merely claimed and not independently run.
-
-Apply the same scrutiny to generated code and tests. Exclude unrelated pre-existing
-issues. Tie structural findings to changed behavior or future change cost.
-Release approval stays with its owner.

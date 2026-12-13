@@ -69,8 +69,13 @@ by the existing prose. A decoding failure is not a skill-contract failure.
 ## Keep distribution current
 
 The repository root is the `bicrement` Codex plugin, and [`skills/`](skills/)
-is the only source of skill content. Do not copy skills into Marketplace
-directories. Update the strict-semver `version` in
+is the installable tree. Edit workflows and private references there.
+Edit shared checks in [src/references](src/references). Link them directly
+from a workflow using a relative Markdown link to `references/shared/contracts.md`.
+Run `python scripts/sync_references.py` and commit the generated copies
+alongside the sources. Run again with `--check` to detect drift without writing.
+Keep shared checks self-contained. Inspect and remove obsolete copies explicitly.
+Do not copy skills into Marketplace directories. Update the strict-semver `version` in
 [`plugin.json`](.codex-plugin/plugin.json) only when files under `skills/` change,
 including skill additions, removals, renames, instructions, references, scripts,
 assets, or agent metadata. Changes limited to repository documentation,
