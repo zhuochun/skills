@@ -1,6 +1,7 @@
 interface:
-  display_name: "Autonomous Delivery"
-  short_description: "Deliver changes with the required specialist judgments"
-  default_prompt: "Use $autonomous-delivery to complete this change: check specialist coverage, apply or reuse needed judgments, integrate their results, implement, verify, and debrief; continue routine choices within authority and pause only dependent work for unresolved consequential judgment or uncovered actions."
+  display_name: "Deliver"
+  short_description: "Coordinate delivery, migrations and rollout"
+  default_prompt: "Use $autonomous-delivery to plan this migration and identify the evidence required before retiring the old path."
+
 policy:
   allow_implicit_invocation: false

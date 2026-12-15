@@ -48,11 +48,20 @@ class SkillReferenceTests(unittest.TestCase):
         self.assertEqual(check(self.skills), ([], 1))
 
     def test_literal_exception_is_scoped(self):
-        self.write("agentic-environment-engineering/references/renewal.md", "@no-op@")
+        self.write("engineering-learning/references/environment/renewal.md", "@no-op@")
         self.write("source-skill/references/guide.md", "@no-op@")
         errors, _ = check(self.skills)
         self.assertEqual(len(errors), 1)
         self.assertIn("source-skill/references/guide.md:1", errors[0])
+
+    def test_guide_must_ship_in_the_same_package(self):
+        self.write("source-skill/references/guide.md",
+                   "[local](../SKILL.md) [missing](gone.md) "
+                   "[neighbor](../../disposable-prototyping/SKILL.md)")
+        errors, _ = check(self.skills)
+        self.assertEqual(len(errors), 2)
+        self.assertIn("gone.md", errors[0])
+        self.assertIn("disposable-prototyping", errors[1])
 
     def test_frontmatter_and_directory_must_agree(self):
         self.write("source-skill/SKILL.md", "---\nname: wrong-skill\n---\n")

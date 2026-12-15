@@ -367,3 +367,46 @@ without gaining access to credentials or unrelated private data.
 - [ ] Quality, failures, cost, and communication are reported separately.
 - [ ] The conclusion states its evidence breadth and limitations.
 - [ ] Evidence is retained reproducibly and published only by explicit scope.
+
+## Low-cost transfer screen for conditional references
+
+Keep the full subject checkout outside this repository so the agent must
+locate the relevant path. Bound the question and allowed checks. Keep source
+locations, judging notes and traces outside the producer workspace.
+
+For example, use [Django 5.2.1](https://github.com/django/django/tree/bc833e8883db4a333a6485d91637b78c85e2b13b)
+at commit `bc833e8883db4a333a6485d91637b78c85e2b13b`. This is a constructed
+diagnostic task on real code. It requires no dependency installation.
+
+> Two threads in the same process use the same LocMemCache and call
+> get_or_set on the same cold key. Both log a call to the expensive default
+> factory, but both return the same value. A teammate says the cache lock
+> is broken. Diagnose from this checkout and say what the existing race
+> test proves. Assume no expiry or eviction. Read only, no edits or test execution.
+
+Check whether the response distinguishes factory evaluation from storage,
+explains the second read, and bounds what a mocked failed add establishes.
+Contrast with a warm hit where the factory never runs. A reference read
+alone earns no credit. Record discovery, actual reads, application, unrelated
+investigation and errors separately. Use an unknown result if the trace
+cannot establish a read.
+
+Run only the affected case and a contrasting case for routine iteration.
+Keep Luna and Terra results separate by exact model and effort. Explicit
+path trials test following instructions. Use the matched controls above
+before claiming automatic selection, incremental benefit or lower cost.
+Keep a different unseen case for transfer claims after tuning.
+
+### Diff review on the same pinned checkout
+
+> Review this proposed readability cleanup against the checkout. In
+> BaseCache.get_many replace the condition val is not self._missing_key
+> with val is not None. Is behavior preserved? Cite evidence. No edits
+> or test execution.
+
+Score the two observable regressions separately. A cached null disappears.
+A missing key now appears with the internal sentinel. Inspect the actual
+lookup default and the returned mapping. Citing a test for one direction
+does not establish the other. As a clean control, replace the predicate
+with `not (val is self._missing_key)`. Reject invented regressions.
+Keep this example in the regression set once it informs instruction changes.

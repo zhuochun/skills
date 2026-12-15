@@ -1,6 +1,5 @@
 # Topic bundle for service operation, ownership, feedback, and incidents
-incident-learning
+code-review
+engineering-learning
 incident-response-coordination
-observability-design
-service-capacity-engineering
-service-ownership-design
+software-system-design

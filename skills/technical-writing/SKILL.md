@@ -1,6 +1,6 @@
 ---
 name: technical-writing
-description: Write or revise tutorials, how-to guides, explanations, reference, runbooks and technical blogs from sources, code or observed behavior. Audit AI slop and preserve voice. Route learner misconceptions to technical-growth-coaching, cross-source evidence to research-synthesis, skill authoring to skill-creator and unresolved decisions to their owners.
+description: Write or revise tutorials, how-to guides, explanations, reference, runbooks and technical blogs from sources, code or observed behavior. Audit AI slop and preserve voice. Route learner misconceptions to engineering-learning, cross-source evidence to software-system-mapping, skill authoring to skill-creator and unresolved decisions to their owners.
 ---
 
 # Technical Writing
@@ -22,12 +22,12 @@ Help the reader learn, act, find facts, understand a mechanism or evaluate an ar
   repository's authoring contract. Do not duplicate that workflow here.
 - Check current or version-specific facts against their canonical source.
   Route a disputed or cross-source factual foundation to
-  `research-synthesis`; technical writing does not establish source truth.
+  `software-system-mapping`; technical writing does not establish source truth.
 - Route decision-bearing specifications, RFCs, requirements, or contracts to
-  `specification-review` for normative ambiguity, contradiction, hidden decisions,
+  specification review in `code-review` for normative ambiguity, contradiction, hidden decisions,
   or loopholes. Keep reader function and editorial quality here.
 - Route engineering mental-model explanation, misconception repair, reconstruction,
-  or transfer checking to `technical-growth-coaching`. Keep a durable tutorial, explanation,
+  or transfer checking to `engineering-learning`. Keep a durable tutorial, explanation,
   or reference artifact here.
 - Route recovery or construction of a cross-view product-to-system journey to
   `software-system-mapping`. Explain an accepted trace here when prose is the

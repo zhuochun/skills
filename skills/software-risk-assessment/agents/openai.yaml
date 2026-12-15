@@ -1,7 +1,0 @@
-interface:
-  display_name: "Software Risk Assessment"
-  short_description: "Assess architecture tradeoffs and latent software risks"
-  default_prompt: "Use $software-risk-assessment to assess consequential scenarios or discover latent risks, rank findings, and identify what would change each judgment."
-
-policy:
-  allow_implicit_invocation: false

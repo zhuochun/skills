@@ -1,7 +1,0 @@
-interface:
-  display_name: "Service Capacity Engineering"
-  short_description: "Model capacity and design overload defenses"
-  default_prompt: "Use $service-capacity-engineering to model this service capacity, assess bottlenecks and headroom, and design overload behavior."
-
-policy:
-  allow_implicit_invocation: false

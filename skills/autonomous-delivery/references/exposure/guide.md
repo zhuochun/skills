@@ -1,0 +1,38 @@
+# Controlled Release Design
+
+Bound exposure and define how it ends.
+
+## Preserve authority
+
+- Design by default; do not create flags, expose cohorts, replay traffic, deploy, change production, or abort without authorization.
+- Identify the product decision owner, technical owner, operator, observer, approver where required, and cleanup owner.
+- Apply privacy, fairness, security, contractual, and regulatory constraints to cohort selection and telemetry.
+- Treat a flag as control over future execution, not automatic reversal of effects that already escaped.
+
+## Design workflow
+
+1. **Define the contract.** State behavior, populations, outcomes, acceptable harm, exposure unit, duration, and distinctions among deployment, availability, experiment assignment, and permanent enablement.
+2. **Classify effects and reversibility.** Identify reads, writes, schema or contract changes, messages, money movement, notifications, security decisions, and other effects that disablement cannot undo. Define compensation or fail-forward where rollback is false.
+3. **Choose control topology.** Decide where exposure is assigned and enforced. Prefer one propagated authority when independent evaluation could conflict; use local gates only for local controls.
+4. **Specify flag semantics.** Define states, defaults, targeting, precedence, propagation and caching, unavailable-control behavior, authorization, audit, owner, expiry, and client visibility or influence.
+5. **Design coexistence.** Define old, mixed, and new producer-consumer behavior, including retries, duplication, delay, and compatibility. Inherit data and effect authority; route disputed semantics to their owner and undefined movement or authority transfer to [migration planning](../migration/guide.md).
+6. **Select exposure steps.** Choose internal users, shadow traffic, opt-in tenants, representative cohorts, regional or cell slices, percentage ramps, or other units based on what isolates consequence and produces useful evidence.
+7. **Define promotion evidence.** Name business outcomes, correctness, service, capacity, operational-load, and control-health evidence for promote, hold, or abort. Cite keys and labels; leave signal semantics to observability design in `software-system-design` and methods to verification in `code-review`.
+8. **Write phase contracts.** Give each phase entry criteria, action, observation window, success, hold, abort, recovery, communication, and owner. Reference evidence contracts. Promotion is an accountable evidence-based decision, not elapsed time.
+9. **Design retreat.** Walk stop-exposure, traffic reduction, kill, rollback, fail-forward, repair or compensation through the targeted failure. Remove the impaired dependency from the walkthrough. Verify the owner can still authenticate, act, observe the effect and communicate.
+10. **Plan completion.** Define full-adoption evidence, flag and branch removal, stale-client handling, metric and dashboard retirement, documentation updates, deadline, and cleanup verification.
+
+Read [controlled-release-design.md](controlled-release-design.md) only when release needs formal flag-state, control-topology, phase, or completion contracts.
+
+## Compose with migration planning
+
+Use alone for ordinary deployment-exposure separation. Within [migration planning](../migration/guide.md), inherit movement, transitions, invariants, compatibility, effects, data authority, and recovery; own assignment, exposure states, cohorts, promotion, hold, abort, kill controls, and flag retirement.
+
+## Test the release decision
+
+For multiple actors or states, show one self-contained text view linking the
+authoritative assignment unit to enforcement, old/mixed/new behavior, promotion
+and retreat. Challenge percentage ramps with concentrated tenants, regions,
+workflows and dependencies. Hold without representative traffic and decision-changing
+evidence. Require an authorized, audited abort path independent of the impairment.
+Name who verifies removal of temporary code, flags and cohort telemetry.

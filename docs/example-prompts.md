@@ -1,61 +1,64 @@
 # Example prompts
 
-Pick one, then replace the subject, evidence, and limits with your own. Say
-whether you want a read-only result or an authorized change. If installed
-through the Codex plugin, use the `bicrement` namespace as in the first example.
+Use the standalone invocation below. With the Codex plugin, prefix the
+name with the plugin namespace, as in `$bicrement:code-review`.
 
-## Orient to a service
-
-```text
-Use $bicrement:software-system-mapping to trace one merchant order from
-submission to fulfillment. Show the key files, data and service boundaries,
-and one failure path. Separate confirmed behavior from gaps. Do not edit files.
-```
-
-## Examine a risk before a handover
+## Understand
 
 ```text
-Use $software-risk-assessment to assess whether the new on-call team can detect
-and contain a backlog before users are affected. Trace the operating and
-recovery paths, call out what the current evidence cannot prove, and name one
-check and its owner. Do not treat this as handover approval.
+Use $software-system-mapping. Trace one checkout request to its final state change. Identify confirmed steps and gaps.
 ```
 
-## Diagnose then fix a regression
+## Decide
 
 ```text
-Use $autonomous-delivery to fix duplicate saves in this repo. Reproduce or
-otherwise establish the cause before editing. Keep this repair within the
-existing save contract. Add a check that fails on duplicate writes, run it
-through the actual save path, and tell me what remains unverified. Do not deploy.
+Use $decision-facilitation. Which of these two upgrades should we fund, if either? Explain what would reverse your recommendation.
 ```
 
-## Test an idea without committing to production behavior
+## Design
 
 ```text
-Use $disposable-prototyping to test whether users can recover a lost edit.
-Build the smallest runnable prototype that exercises edit, failure, retry,
-and reset. Give me one way to run it and tell me what the result cannot prove.
-Leave production behavior alone.
+Use $software-system-design. Specify account closure for subscribers who still need invoices. Separate settled rules from open decisions.
 ```
 
-## Improve the repo's agent workflow
+## Change
 
 ```text
-Use $agentic-environment-engineering to retrofit the path for a small bug fix.
-Start with one recent example. Find where an agent missed a source of truth
-or got weak feedback. Make the smallest supported improvement, then walk the
-same path again. Keep other setup and workflows unchanged.
+Use $scoped-change-implementation. Extract the duplicate parsing logic without changing supported inputs or errors. Verify equivalence.
 ```
 
-## Independently challenge a proposed change
+## Diagnose
 
 ```text
-Use $specification-review on the attached import specification. Find ambiguity
-around retries, duplicates, and partial failure. Give each finding a concrete
-case that two implementers might handle differently. Do not rewrite or
-approve the specification.
+Use $software-failure-diagnosis. After restarts, concurrent requests duplicate work. Trace why and tell me what evidence would disprove your explanation. Do not edit.
 ```
 
-See the [catalog](catalog.md) for other starting points or the
-[composition guide](composition-guide.md) for multi-skill work.
+## Review
+
+```text
+Use $code-review. Can the on-call team take over this service? Check overlooked paths and identify questions for the current owner.
+```
+
+## Deliver
+
+```text
+Use $autonomous-delivery. Plan the storage migration. Describe coexistence, recovery and retirement evidence. Do not deploy.
+```
+
+## Learn
+
+```text
+Use $engineering-learning. Reconstruct this near miss. Explain what surprised us and suggest one way to test an improvement.
+```
+
+## Respond
+
+```text
+Use $incident-response-coordination. Organize the current outage evidence and prepare a stabilization handoff. Do not issue commands or send messages.
+```
+
+## Write
+
+```text
+Use $technical-writing. Turn these confirmed recovery steps into a runbook. Mark any unverified command.
+```

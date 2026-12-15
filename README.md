@@ -1,8 +1,9 @@
-# Bicrement: skills for product and software work
+# Bicrement 2.0
 
-Start with the decision, artifact, or action you need. Each skill gives your
-agent a workflow and tells it what evidence to check, what it owns, and when
-to stop or ask you.
+Choose one of [eight workflows](docs/catalog.md) to understand, decide,
+design, change, diagnose, review, deliver or learn. Live incident response
+and technical writing have dedicated entries. Each installation includes
+the specialist guides its workflow can open. No build step is needed.
 
 ## Install and try one skill
 

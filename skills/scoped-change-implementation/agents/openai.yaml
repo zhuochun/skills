@@ -1,6 +1,6 @@
 interface:
-  display_name: "Scoped Change Implementation"
-  short_description: "Implement scoped changes in coherent slices"
+  display_name: "Change"
+  short_description: "Implement, refactor or prototype within scope"
   default_prompt: "Use $scoped-change-implementation to implement this authorized change in coherent slices, check outcome and workload fit, verify each step, and surface evidence requiring an owner decision without silently changing accepted behavior."
 
 policy:

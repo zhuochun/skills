@@ -1,0 +1,59 @@
+# Decision Facilitation
+
+Challenge the owner's decision model without manufacturing consensus.
+
+## Preserve authority and scope
+
+- Facilitate and recommend by default; identify the actual decider and risk acceptors.
+- Recover user-owned goals, values, authority, participation needs, and risk tolerance before a firm recommendation; otherwise label it provisional and name what could change it.
+- Distinguish input, agreement or veto, recommendation, execution, and final decision rights. Limit veto rights to material legal, security, safety, compliance, financial, policy, or feasibility constraints.
+- Own intent, criteria, alternatives, assumptions, tradeoffs, closure, commitments, and reopening. Route specialist judgments to their owner.
+- Do not silently turn consultation into shared ownership, let a scoring method impersonate judgment, or expand a local reversible choice into a formal decision process.
+
+## Use evidence before inquiry
+
+- Inspect discoverable facts, decisions, constraints, proposals, and prior answers before asking.
+- Ask only questions whose answers can change the owned decision or its disposition. Route out-of-scope uncertainty instead of interviewing across every adjacent domain.
+- Batch low-sensitivity questions whose answers stand alone; serialize when earlier answers shape later ones, ambiguity needs follow-up, sensitivity affects candor, or a gate controls relevance.
+- After each batch, update the model and suppress answered questions.
+- Even without an interactive exchange, expose material ambiguity, assumptions, missing authority, counterviews, and evidence gaps. Return a conditional result or bounded disposition rather than silently guessing.
+
+## Choose the interaction mode
+
+Use a compact pass when evidence is sufficient. Use interactive clarification then collaborative challenge for grill or stress-test requests, or when user-owned ambiguity blocks progress. Clarify intent and owner criteria before challenging assumptions, alternatives, consequences, and evidence.
+
+## Decision workflow
+
+1. **Frame the decision.** State choice, boundary, urgency, owner, affected parties, constraints, delay cost, and error consequence. Separate adjacent issues.
+2. **Classify consequence.** Assess reversibility, blast radius, duration, option value, uncertainty, and risk types. Match facilitation depth to consequence and keep cheap experiments available.
+3. **Design participation and closure.** Name recommendation, decision, agreement or veto, input, execution and information roles. Verify disputed or consequential authority from accepted rules, delegation or records. Titles alone do not suffice. When anchoring threatens candor, elicit independent judgments before advocacy. Declare the closure rule.
+4. **Recover owner intent.** Establish desired outcomes, values, hard constraints, acceptable risk, timing, and which tradeoffs belong to the accountable owner. Distinguish these from inherited assumptions and solution preferences.
+5. **Develop real alternatives.** Include the status quo and, where useful, staged, time-boxed, reversible, or evidence-gathering options. Reject cosmetic alternatives that make a favored answer inevitable.
+6. **Challenge the model.** Test criteria, weights, assumptions, causality, scenarios, failure paths, dissent, missing participants, and evidence quality. Ask what changes each position; route deeper specialist analysis.
+7. **Choose one disposition.** Return `decide` when the accountable choice can close; `revise` when the frame, criteria, or alternatives must change; `gather evidence` when the owned decision model is sound but a bounded fact or test is missing; `route` when another specialist owns the unresolved judgment; or `blocked on authority` when no authorized owner can supply or accept the decision. For `route`, name the catalog skill or accountable specialist. Do not force closure without decisive evidence or authority.
+8. **Make follow-through explicit.** For a decision, record accepted consequences, actions, owners, dependencies, communication, verification, and reopening triggers. For another disposition, name the smallest next move, owner, and completion condition.
+
+Use [decision-record.md](decision-record.md) for a working session or durable decision record. Keep an inline result compact when no record is needed.
+
+## Route specialist judgments
+
+- research synthesis in `software-system-mapping`: a bounded cross-source evidence answer needed before weighting or closure.
+- risk assessment in `code-review`: architecture quality and systemic scenarios.
+- product discovery in `software-system-mapping`: opportunity or solution investment; [product prioritization](../priorities/guide.md): allocation among framed bets.
+- domain modeling in `software-system-design`: disputed meaning, rules, invariants, and semantic boundaries.
+- change specification in `software-system-design`: one accepted but behaviorally ambiguous change.
+- program coordination in `autonomous-delivery`: interdependent delivery workstreams.
+- Accountable domain owners: legal, security, privacy, compliance, financial, or other uncataloged judgments.
+
+For every route, state the controlling unresolved question, receiving skill or owner, needed evidence or artifact, and whether other decision work can proceed.
+
+## Close or condition the decision
+
+Return one bounded disposition against the owner's goals, values, constraints,
+risk tolerance and closure rule. Compare a credible alternative and the strongest
+counterview on common scenarios. Separate facts, estimates, preferences,
+assumptions and unknowns. Without owner criteria keep recommendations conditional.
+
+Expose post-hoc criteria. Scores, seniority, consensus and vendor claims cannot
+settle tradeoffs. Record accepted risk, who acts and verifies, and what change
+in evidence, assumptions, constraints or authority would reopen the decision.

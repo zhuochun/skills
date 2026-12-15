@@ -1,7 +1,0 @@
-interface:
-  display_name: "Service Ownership Design"
-  short_description: "Assess handover readiness and service ownership"
-  default_prompt: "Use $service-ownership-design to assess service ownership or handover readiness, including authority gaps and transition conditions."
-
-policy:
-  allow_implicit_invocation: false

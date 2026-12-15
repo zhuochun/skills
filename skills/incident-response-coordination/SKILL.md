@@ -1,6 +1,6 @@
 ---
 name: incident-response-coordination
-description: Support a human commander during outages, severe degradation, escalation or confused live response. Coordinate stabilization, workstreams, communications, evidence and recovery handoff. Risky mitigation requires explicit delegation or a tested, pre-authorized bounded runbook. Leave postmortems to incident-learning.
+description: Support a human commander during outages, severe degradation, escalation or confused live response. Coordinate stabilization, workstreams, communications, evidence and recovery handoff. Risky mitigation requires explicit delegation or a tested, pre-authorized bounded runbook. Leave postmortems to engineering-learning.
 ---
 
 # Incident Response Coordination
@@ -32,7 +32,7 @@ Reduce harm while protecting responder judgment and attention.
 8. **Protect communication bandwidth.** Assign communication owners and cadences. State confirmed impact, current response, uncertainty, and the next update; avoid unsupported cause claims and speculative restoration times.
 9. **Manage responder capacity.** Track time in role, cognitive load, handoffs, critical expertise, and single-person dependencies. Rotate or add support before fatigue becomes another failure path. Make handoffs include current state, active hazards, authority, and next decisions—not a raw transcript.
 10. **Enter recovery deliberately.** Define restoration and stability criteria, monitoring, degraded behavior, temporary controls, data repair, customer follow-up, owner, and retreat. Quiet alerts do not prove recovery; the commander closes.
-11. **Preserve evidence and route learning.** Retain decisions, actions, counterevidence, control behavior, successful adaptations, and unresolved questions. After restoration, use `incident-learning`; do not conduct blame analysis or redesign during live response.
+11. **Preserve evidence and route learning.** Retain decisions, actions, counterevidence, control behavior, successful adaptations, and unresolved questions. After restoration, use incident learning in `engineering-learning`; do not conduct blame analysis or redesign during live response.
 
 ## Maintain a compact live view
 
