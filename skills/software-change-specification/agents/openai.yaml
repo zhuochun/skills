@@ -1,7 +1,0 @@
-interface:
-  display_name: "Software Change Specification"
-  short_description: "Turn software changes into implementable contracts"
-  default_prompt: "Use $software-change-specification to specify this accepted but ambiguous change, connect the requested mechanism to its outcome and operating constraints, reuse accepted experience decisions, compose experience-design-specification for consequential UX gaps, and preserve unresolved owner decisions in readiness."
-
-policy:
-  allow_implicit_invocation: true

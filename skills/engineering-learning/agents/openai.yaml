@@ -1,0 +1,7 @@
+interface:
+  display_name: "Learn"
+  short_description: "Improve engineering practice from real outcomes"
+  default_prompt: "Use $engineering-learning to reconstruct the incident, test competing explanations and propose a measurable improvement."
+
+policy:
+  allow_implicit_invocation: true

@@ -396,3 +396,17 @@ Keep Luna and Terra results separate by exact model and effort. Explicit
 path trials test following instructions. Use the matched controls above
 before claiming automatic selection, incremental benefit or lower cost.
 Keep a different unseen case for transfer claims after tuning.
+
+### Diff review on the same pinned checkout
+
+> Review this proposed readability cleanup against the checkout. In
+> BaseCache.get_many replace the condition val is not self._missing_key
+> with val is not None. Is behavior preserved? Cite evidence. No edits
+> or test execution.
+
+Score the two observable regressions separately. A cached null disappears.
+A missing key now appears with the internal sentinel. Inspect the actual
+lookup default and the returned mapping. Citing a test for one direction
+does not establish the other. As a clean control, replace the predicate
+with `not (val is self._missing_key)`. Reject invented regressions.
+Keep this example in the regression set once it informs instruction changes.

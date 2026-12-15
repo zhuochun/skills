@@ -1,0 +1,108 @@
+# Software System Design
+
+Own technical synthesis within one application or across services. Identify who
+satisfies each assumption and who owns the complete operation.
+
+## Bound the design and authority
+
+- Start from the request, repository instructions, behavior, contracts, decisions,
+  and operating evidence. No prior specification or mapping invocation is required.
+  Preserve accepted behavior and constraints; distinguish them from proposed solutions.
+- Work read-only against the target. A design request does not authorize code,
+  configuration, data, infrastructure, or production changes. Use the existing
+  conversation or design surface; write durable records only with record authority.
+- Mark material claims confirmed, inferred, assumed, proposed, or unresolved.
+  Do not invent workloads, runtime guarantees, service levels, support policy, or
+  accepted risk. Ask only questions that can change the design; unresolved decisions
+  block dependent conclusions, not independently useful analysis.
+- Use the smallest scope containing the interacting decisions. Keep a ready change
+  with its executor and a single module/interface question with [module design](../module/guide.md).
+  When the existing design already fits, explain its extension point and preserved
+  invariants, then stop without adding architecture or a new design document.
+- Keep module, semantic context, data authority, deployable service, failure domain,
+  and team ownership distinct. File count or crossing several layers does not by
+  itself justify a system redesign, service split, or full specialist workflow.
+
+## Design the complete operation
+
+Start with required guidance and behavior and implementation owners.
+For a broad question, request matching paths or counts before content.
+Inspect exact sections around decisive symbols, including contrary cases.
+Reuse facts unless incomplete, stale or disputed. Expand only for required
+coverage or an assumption that could change the candidate. Keep unexamined
+dependencies explicit.
+
+1. **Recover the outcome and constraints.** Identify the actor or caller, operation,
+   intended result, preserved invariants, current design, lifetime, and reversal cost.
+   Separate hard constraints from preferences and unknowns. Inspect available evidence
+   before asking; bound a new repository's design by the requested capabilities rather
+   than speculative future systems.
+2. **Trace responsibility and completion.** Follow input, decisions, state, effects,
+   and result through the current or candidate path. Locate the component with enough
+   knowledge to establish application success. Distinguish acceptance, transport delivery,
+   durable handoff, applied effects, and completed work whenever those differ.
+3. **Form the smallest viable candidate.** Start from the existing extension point or
+   simplest arrangement that satisfies the requested outcome. Establish why additional
+   capability is needed before exploring its implementation. Assign each invariant,
+   mutable fact, resource, and lifecycle a responsible component. Define the decision-bearing interface assumptions:
+   who provides what, under which conditions, and what callers observe on failure.
+   Connect state/data flow, control flow, and runtime placement; expose dependencies
+   instead of leaving orchestration or recovery between boxes. Reuse accepted specialist
+   decisions and resolve their interactions here rather than merely listing routes.
+4. **Challenge composition.** Trace representative success, change, and failure cases
+   through the complete candidate. For stateful interactions, carry the resulting state
+   from one action into the next: check identities, versions, preconditions, and who
+   supplies them. A valid isolated action does not establish a valid sequence.
+   Check whether local guarantees survive handoffs,
+   retries, concurrency, partial effects, restart, and repair where relevant. Lower-level
+   reliability may improve performance without establishing application correctness.
+   Include resource exhaustion and recovery progress when the operating envelope matters.
+5. **Compare the consequential alternative.** Include the current or simplest viable
+   arrangement. Weight tradeoffs by local outcome, consistency, latency, changeability,
+   operating burden, and reversal cost rather than counting advantages. Use rough
+   workload/resource estimates when they can eliminate an option; retain assumptions
+   and uncertainty. Add a cache, queue, replica, shared abstraction, or separate runtime
+   only when its benefit justifies its additional state, contracts, and failure paths.
+6. **Recommend and expose the evidence gap.** Return the candidate, decisive rationale,
+   preserved commitments, and unresolved decisions. Identify the smallest prototype,
+   measurement, or representative implementation slice that could falsify the important
+   assumption. Reopen affected decisions when later evidence contradicts them. Proposed
+   design, accepted decision, implemented behavior, and verified outcome remain distinct.
+
+Read the relevant section of [composition-probes.md](composition-probes.md)
+when an unresolved completion, interface/lifecycle, or recovery-capacity assumption
+needs a deeper trace. Crossing several components alone does not require the reference.
+
+## Compose by missing judgment
+
+- [change specification](../specification/guide.md) owns ambiguous desired behavior; [domain modeling](../domain/guide.md)
+  owns disputed meaning and invariants; [interaction design](../experience/guide.md) owns user
+  flows and interaction decisions. Preserve their accepted results and expose conflicts.
+- [module design](../module/guide.md) owns a focused module/interface decision. [service boundaries](../service/guide.md)
+  owns a keep/split/merge or stronger data, deployment, and failure-enforcement decision.
+  Route a separate unresolved boundary judgment to them, then integrate its implications
+  into the complete path. Do not silently supersede their decisions or require both.
+- [security design](../security/guide.md) owns threat and control choices; [contract evolution](../evolution/guide.md)
+  owns compatibility and retirement policy. Name security and coexistence obligations
+  here without inventing those policies. migration planning in `autonomous-delivery` owns a material transition
+  between accepted current and target states; a plausible target is not a migration plan.
+- risk assessment in `code-review` independently challenges consequential quality scenarios.
+  Use distinct evaluation when uncertainty or consequence warrants it; self-challenge
+  is not independent approval. verification in `code-review` owns evidence methods and verdicts;
+  disposable prototype in `scoped-change-implementation` owns authorized disposable runnable probes.
+- After design acceptance, keep implementation with `scoped-change-implementation` or
+  refactoring in `scoped-change-implementation`. Route portfolio ranking to architecture prioritization in `decision-facilitation` and
+  reconsideration of a completed design from later learning to architecture retrospective in `engineering-learning`.
+
+## Test the recommendation end to end
+
+Reuse or draw one self-contained text flow, table or comparison of responsibilities,
+state, interfaces and execution. Mark current, proposed, preserved and unresolved
+elements. For each consequential assumption show provider, condition and failure
+impact or mark it unresolved. Locate the evidence of complete success beyond
+intermediate acknowledgments.
+
+Explain fit and tradeoffs. Recommend the candidate, retain the current design
+or name blocking decisions and next evidence. Withhold readiness across missing
+behavior, security, compatibility, data or recovery decisions. Leave acceptance,
+residual risk, production fitness and release to their owners.

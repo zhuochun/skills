@@ -1,16 +1,26 @@
 ---
 name: scoped-change-implementation
-description: Implement an authorized bounded feature, integration, configuration change or causally supported fix in vertical slices. Preserve unrelated work, behavior and controls. Route unexplained symptoms to software-failure-diagnosis, structural changes alone to behavior-preserving-refactoring and disposable experiments to disposable-prototyping.
+description: Implement one authorized change, repair a confirmed cause, refactor without changing behavior or build an explicitly disposable prototype. Keep production and experimental work separate. Diagnose unexplained symptoms with software-failure-diagnosis first. Leave unresolved product meaning to software-system-design and independent evaluation to code-review.
 ---
 
 # Scoped Change Implementation
 
-Deliver maintained behavior in small, verifiable slices.
+Choose one execution mode. Confirm edit authority first. For the following
+requests open the linked guide before inspecting implementation options and
+follow its workflow and stop conditions instead of the maintained change steps.
+
+- Improve structure while keeping observable behavior fixed → [refactoring](references/refactor/guide.md).
+- Build an isolated throwaway experiment to answer a question → [disposable prototype](references/prototype/guide.md).
+
+Keep prototypes isolated and disposable. Do not promote one without separate
+authorization. Refactoring preserves supported behavior. For a mixed change
+keep one primary executor and use only the relevant preservation checks.
+For a bounded behavior change or known repair, continue below.
 
 ## Establish the authorized change
 
 - Confirm authorization before editing. Discussion, planning, assessment, diagnosis or review alone is read-only. An explicit skill invocation does not grant edit authority.
-- Own one bounded implementation. Diagnose unexplained symptoms through `software-failure-diagnosis` first. Route pure restructuring to `behavior-preserving-refactoring` and experiments to `disposable-prototyping`.
+- Own one bounded implementation. Diagnose unexplained symptoms through `software-failure-diagnosis` first.
 - Inspect local instructions, existing work, tests, supplied decisions and user examples. Preserve unrelated work, non-goals, CHG-* and SEC-* keys, labels and open decisions.
 - Recover the user's task separately from the requested mechanism. State the observable difference, preserved behavior and consequential assumptions. Ask only when missing intent can change implementation or acceptance.
 - Keep routine choices moving. Obtain explicit authority and safeguards before external writes, production experiments, releases, destructive actions or irreversible migrations.
@@ -24,8 +34,8 @@ differ. If inputs cannot distinguish them, stop that part and name the missing
 signal. Never guess or weaken an invariant.
 
 Preserve accepted behavior. Route unresolved product, compatibility, data or
-recovery decisions to `software-change-specification` and missing security
-policy to `software-security-design`. Continue independent authorized work.
+recovery decisions to change specification in `software-system-design` and missing security
+policy to security design in `software-system-design`. Continue independent authorized work.
 
 ## Select checks from observed behavior
 
@@ -44,7 +54,7 @@ Skip unrelated checks. A reference never expands the task or permissions.
 1. Choose the simplest solution that fits the actual workload and accepted constraints. Use existing owners for rules, state and effects. Encode important recurring obligations in types, boundaries or tests. Avoid parallel sources of authority.
 2. Select a check that would fail for a plausible wrong implementation. Prefer a deterministic failing test when practical. For failure cases reject unexpected success and check the promised error, final state and effects.
 3. Implement through existing repository conventions. Preserve authorization, preview, version guards, recovery and stop controls. Keep secrets out of code and output.
-4. Run the narrow check, then affected integration, build, static and required repository checks. For material SEC-* requirements execute a corresponding negative or abuse case, or mark that claim unverified and identify the blocker. Reuse evidence only while its subject and conditions match. Repair or safely revert your failing slice before expanding. Route unresolved assurance methods to `software-verification`.
+4. Run the narrow check, then affected integration, build, static and required repository checks. For material SEC-* requirements execute a corresponding negative or abuse case, or mark that claim unverified and identify the blocker. Reuse evidence only while its subject and conditions match. Repair or safely revert your failing slice before expanding. Route unresolved assurance methods to verification in `code-review`.
 5. If evidence or feedback reveals an unmet need, workaround or unexpected cost, pause affected expansion and investigate. Show where the implementation can pass while the user's task fails. Compare simpler alternatives under identical constraints. Reopen only the contradicted decision. Preserve accepted semantics pending authorized revision. Use `decision-facilitation` for contested tradeoffs.
 6. Remove temporary instrumentation and superseded paths when authorized and their exit conditions hold. Account for material edits and deviations.
 

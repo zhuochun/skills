@@ -1,7 +1,0 @@
-interface:
-  display_name: "Architecture Improvement Assessment"
-  short_description: "Rank architecture investment opportunities"
-  default_prompt: "Use $architecture-improvement-assessment to find and rank which structural improvements deserve investment across this software scope. State which prior architecture decisions remain binding and which assumptions are challengeable. Ground deterioration claims in comparable history and distinguish justified evolution from harmful divergence."
-
-policy:
-  allow_implicit_invocation: false

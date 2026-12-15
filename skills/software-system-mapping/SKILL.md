@@ -1,93 +1,38 @@
 ---
 name: software-system-mapping
-description: Map existing software across features, code, runtime and ownership. Use for service orientation, feature inventories or tracing and comparing end-to-end journeys. Reconcile repository and runtime evidence. Answer simple lookups directly. Route risk, product discovery and design judgments to their owners.
+description: Map a system, trace a feature, investigate customer problems or synthesize research across sources. Use for onboarding, handover inventories, current behavior and opportunity discovery. Separate observed facts from hypotheses. Leave risk judgments to code-review, unexplained failures to software-failure-diagnosis and choice among alternatives to decision-facilitation.
 ---
 
-# Software System Mapping
+# Understand
 
-Map only what the next decision needs, from module to platform or end-to-end capability.
+Identify what the reader needs to do next and what evidence can support it.
+Stay read-only unless the user requests an artifact. Respect the allowed source
+boundary. If sources disagree, preserve both accounts until evidence resolves them.
 
-## Choose depth
+## Choose the work
 
-- When one discoverable owner, file, symbol, command, call path, or test answers the request, perform only that lookup; do not produce a map or load the reference.
-- Continue to the mapping workflow only when the decision depends on relationships across multiple applicable surfaces or when the relevant path or authority remains unclear.
+If one file, owner, command, symbol, test or call path answers the question,
+perform only that lookup and stop. Skip the guides and broader mapping steps.
 
-For a feature inventory or capability map, read
-[feature catalog](references/feature-catalog.md). Apply the mapping workflow
-at catalog depth. Trace representative or consequential journeys as needed.
+Before the first substantive decision, open the guide matching the requested
+result. Resolve links relative to this file. When a second question arises,
+reuse sufficient evidence and open another guide only for the unresolved
+part. Recheck the selection when new facts change the task.
 
-## Use a cross-view journey when the path is the subject
+- Trace a request, feature inventory, dependency or inherited service → [system map](references/mapping/guide.md).
+- Reconcile claims across papers, talks, reports or supplied sources → [research synthesis](references/research/guide.md).
+- Investigate customer pain, demand or an untested opportunity before selecting a solution → [product discovery](references/discovery/guide.md).
 
-For one actor-visible outcome, use the same evidence model across the journey.
-For an existing feature review, start directly with the flow. Compare its
-promise and invariants with recovered behavior through completion or recovery.
-Report discrepancies, disputed expectations, and untested branches. When the
-question concerns feature impact, follow consequential calls, events, and state
-changes to downstream consumers and outcomes. Mark any unverified link.
+Use the selected guide's evidence and stop conditions. Other skills are
+optional. If one is unavailable, identify the missing decision or evidence
+and complete the independent work within scope.
 
-- Name the mode as **supplied**, **recovered**, **expected**, or **comparison**.
-  Expected paths remain proposed unless an accountable source accepted them.
-- Bound the journey by primary actor, starting trigger and state, observable
-  completion, audience, and the question the walkthrough must answer.
-- Number material steps. Use stable `JNY-*` keys and recheckable `EVD-*`
-  evidence only when several representations must align, expected and observed
-  paths are compared, or a durable or consequential trace will be reused.
-- At each step, connect only applicable experience touchpoints, operational
-  work, domain transition, system interaction, data or effect authority,
-  interface, owner, visible result, and resulting state. Mark absent views
-  rather than inventing them.
-- Preserve waiting, retry, duplicate delivery, partial completion, manual
-  intervention, cancellation, compensation, and recovery when they change
-  what participants can observe or do.
-- Route customer need or value to `product-opportunity-discovery`, disputed
-  meaning to `domain-modeling`, end-to-end technical design to `software-system-design`,
-  boundary or contract decisions to their design owner, and runnable experiments
-  to `disposable-prototyping`.
-- Route migration states, authority transfer, and cutover behavior to
-  `migration-planning`; leave operating and recovery policy with its
-  accountable owner. Do not use one bounded journey to decide
-  alternative-futures scenarios.
+## Work to the requested outcome
 
-Read
-[references/cross-view-journey-artifacts.md](references/cross-view-journey-artifacts.md)
-when producing a matrix, diagram, durable expected-versus-observed overlay, or
-facilitated walkthrough.
+1. Sample the available scope before following the most familiar path. Identify omissions that could reverse the answer.
+2. Trace a representative example to its observable result. For a repository, include concrete files, state owners and consumers. For research, connect each material claim to the underlying evidence and limitations.
+3. Seek an exception, competing explanation or neglected population. Distinguish an infrequent path from an obsolete one.
+4. Return the smallest useful map or synthesis. Mark confirmed facts, inferences and gaps. Give the next discriminating check where evidence runs out.
 
-## Preserve scope and authority
-
-- Inspect read-only by default. Do not change code, configuration, alerts, ownership, deployments, or production state unless explicitly authorized.
-- Start with the immediate decision and time budget; do not turn a feature check into an unbounded study.
-- Name subject and boundary. Mark surfaces not applicable, unknown, or outside scope instead of forcing a service template.
-- Route consequential scenario judgment and latent risk discovery to
-  `software-risk-assessment`. Route verification of fixed claims to
-  `software-verification`.
-- Label evidence observed, executable, declared, reported, or inferred; record recency and disagreements. Trace ownership and live state to actual authority, not placement or naming.
-- Do not declare the architecture fit, safe, ready, compliant, or transferable from orientation evidence alone. Do not rank improvement investments or propose a redesign before routing focused judgment to its owner.
-
-## Mapping workflow
-
-1. **Frame orientation.** State subject, purpose, decision, scope, horizon, environments, and stop condition.
-2. **Identify architectural purpose.** Describe the subject's responsibility or promise, users and callers, critical workflows, outputs, invariants or expectations, and explicitly unsupported behavior in domain language.
-3. **Locate entry points.** Locate relevant source roots, build and test commands, deployment units, processes, endpoints, subscriptions, jobs, configuration, schemas and canonical docs. For broad scans list paths first (`git grep -l -F -e TERM -- SCOPE` covers tracked files). Narrow by symbol, then read definitions and callers. Check relevant generated and untracked sources.
-4. **Trace critical paths.** Follow at least one representative success path and the path relevant to the user's change or concern through its consumer-visible outcome. At each boundary, preserve decision-relevant inputs, outputs, filters, gates, authority or durable-state changes, and external effects. At a runtime or library boundary, record scheduling, cancellation, resource ownership, isolation, backpressure, or introspection semantics only when they change the path.
-5. **Map authority and contracts.** Identify who owns each durable fact, write path, API or event contract, compatibility promise, security boundary, and irreversible effect.
-6. **Reconcile structure.** Compare docs with code, configuration, tests, topology, traces, traffic, queues, and incidents. Preserve latent paths absent from samples.
-7. **Map operations where applicable.** Record customer health, diagnostics, alerts, logs, traces, runbooks, capacity, failures, recovery controls, and failure-time reachability. For in-process subjects, trace failure and diagnostics through the containing runtime.
-8. **Map change and verification surfaces.** Identify change history, build and release paths, flags, dynamic configuration, migrations, consumers, version skew, test and verification boundaries, rollback limits, and temporary compatibility machinery.
-9. **Map ownership and support.** Record code, product, data, runtime, on-call, dependency, approval, and escalation ownership. Distinguish nominal ownership from demonstrated authority and access.
-10. **Close scenario paths.** Walk normal and decision-changing change, degraded, failure, or recovery paths to the next usable state or explicit unknown. Include derived state and controls only when consequential.
-11. **Rank next probes.** For decision-changing gaps name the cheapest observation or expert. Never infer absence from truncated results or missing inspection. Stop once focused design or evaluation can proceed.
-
-Read [references/architecture-surface-map.md](references/architecture-surface-map.md) only when a scope-specific fast path, evidence-ranking rubric, scenario-walk form, or durable map is needed, or focused follow-up ownership is unclear.
-
-## Check the map against the decision
-
-Use one self-contained text map for material cross-surface paths. Align steps
-across views and branches. Show meaning, interfaces, data, code, runtime and
-owners. Include resources and controls affecting completion, containment or
-recovery. Separate data and effect authority from transport, touchpoint and screen owners.
-
-For important claims mark confidence and owner or next probe. Flag conflicts,
-access gaps and relevant uninspected surfaces. Name a probe for missing links.
-Health or absence needs an exercised path, observer and coverage. Layout and
-quiet windows cannot exclude rare paths. Leave value and correctness unvalidated.
+A feature inventory cannot certify handover readiness. Pass that question to
+`code-review`. Keep research findings separate from decisions to invest.

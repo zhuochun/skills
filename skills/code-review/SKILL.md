@@ -1,16 +1,32 @@
 ---
 name: code-review
-description: Review a working tree, commit, branch, pull request or proposed diff read-only for contract fit, correctness, evidence and maintenance cost. Include generated code, migrations and configuration. Route architecture scenarios to software-risk-assessment and portfolio diagnosis to architecture-improvement-assessment.
+description: Review a diff, pull request or fixed specification, assess handover or latent risks, design service ownership models or verify claims with discriminating evidence. Stay read-only for reviews. Require separate authority for mutating checks. Route software design to software-system-design and implementation to scoped-change-implementation.
 ---
 
 # Code Review
 
-Find consequential, actionable disagreements between intent and changed behavior.
+## Choose the judgment
+
+Keep reviews read-only. Inspect only the supplied scope. Require separate
+authority for any state-changing verification. Preserve independence and
+report evidence limits. Never approve release or accept risk on the owner's behalf.
+
+When the requested result matches a row below, open its guide before investigation.
+Use that procedure and its output criteria. The rest of this file applies to
+diffs. A draft mentioned as the contract for a diff needs no separate review.
+
+- Challenge a fixed draft, acceptance criteria or change specification → [specification review](references/spec/guide.md).
+- Design or execute a check of a stated claim, or judge evidence sufficiency → [verification](references/evidence/guide.md).
+- Assess a risk scenario or search for latent risks without a diff → [risk assessment](references/risk/guide.md).
+- Design a service ownership model or assess whether a team can accept operational responsibility → [operational readiness](references/handover/guide.md).
+
+For a diff, continue below. When the complete change is supplied inline and
+no repository inspection is requested, use only that evidence and the skill
+references. Skip repository discovery, Git commands and directory scans.
 
 ## Establish scope and independence
 
 - Work read-only. Editing, resolving findings, staging, publishing comments, approving, merging and releasing each require separate authority.
-- When the user supplies the entire change inline without a checkout, review that artifact directly. State the evidence limit and avoid searching unrelated directories.
 - Identify the requested range and exact base and head when available. Read the complete diff, including generated code, configuration, migrations and tests. Identify omissions and limit the verdict if coverage is incomplete.
 - Recover intent, accepted scope, non-goals, assurance requirements, repository instructions and prior evidence. Challenge any substitution of an easier proxy for the requested outcome.
 - Exercise fresh judgment with authority to reject. Trace consequential paths and seek evidence or criteria independent of the producer. Repeating producer commands alone cannot establish independence.
@@ -18,10 +34,15 @@ Find consequential, actionable disagreements between intent and changed behavior
 
 ## Trace changed behavior
 
-Compare base and candidate under the same conditions. Follow inputs through
-decisions, state, dependencies, outputs, effects and cleanup. Inspect enough
+Compare base and candidate under the same conditions. When a filter or guard
+changes, check both directions even after finding one regression. Evaluate
+the old and new condition on values accepted only before and only after.
+Trace each reachable difference to its public effect and report both when
+material. If a direction is impossible, use the invariant that rules it out.
+
+Follow inputs through decisions, state, dependencies, outputs, effects and cleanup. Inspect enough
 surrounding code, history and consumers to test the claim. Stay within the
-change. Route broader scenarios to `software-risk-assessment`.
+change. Route broader scenarios to [risk assessment](references/risk/guide.md).
 
 ## Select checks from observed behavior
 
@@ -29,7 +50,7 @@ Before judging an affected path, read each matching reference. Recheck after
 tracing the path and whenever new evidence changes which conditions apply.
 Skip unrelated checks. A reference never expands the task or permissions.
 
-- Existing records, changed defaults, public formats or mixed versions → [contracts](references/shared/contracts.md).
+- Existing records, absence versus explicit values, changed defaults, public formats or mixed versions → [contracts](references/shared/contracts.md).
 - Overlapping writes, retries, cancellation or interrupted effects → [effects](references/shared/effects.md).
 - Growing data, fanout, repeated work or latency concerns → [workload](references/shared/workload.md).
 - Changed input handling, identity, sensitive output, privileges, dependencies or security controls → [trust](references/shared/trust.md).
@@ -39,7 +60,7 @@ Skip unrelated checks. A reference never expands the task or permissions.
 
 1. **Contract fit.** Compare behavior with acceptance examples, constraints and supported edge cases. Identify omitted outcomes, accidental changes and nominal compliance that leaves the user's task unsolved.
 2. **Engineering integrity.** Check ownership, invariants, error handling, runtime signals and recovery. Trace how the next realistic change would propagate through names, flags, helpers, tests and consumers. Show the cost of duplicated authority, unsafe repeated rules or hidden dependencies. Prefer durable enforcement for recurring obligations.
-3. **Evidence.** For each behavioral promise and SEC-* requirement, identify a realistic wrong variant and the observation that rejects it. Check revision, environment and actual execution. Demonstrate an uncovered example before claiming a gap. Use safe read-only checks. Expand or involve `software-verification` only when evidence is inadequate.
+3. **Evidence.** For each behavioral promise and SEC-* requirement, identify a realistic wrong variant and the observation that rejects it. Check revision, environment and actual execution. Demonstrate an uncovered example before claiming a gap. Use safe read-only checks. Expand or involve [verification](references/evidence/guide.md) only when evidence is inadequate.
 4. **Refutation.** Try the smallest triggering input or history. Check upstream guards, downstream recovery and conflicting evidence. Drop unreachable, pre-existing or speculative issues and matters of taste. Separate missing policy from demonstrated defects.
 
 Report both judgments together. Rank findings by consequence, reach,

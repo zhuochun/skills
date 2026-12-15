@@ -21,9 +21,9 @@ EXTERNAL_SKILLS = {"skill-creator"}
 
 # Hyphenated non-skill literals allowed only in their owning Markdown file.
 LITERALS = {
-    "agentic-environment-engineering/references/renewal.md": {"no-op", "task-local"},
-    "controlled-release-design/references/controlled-release-design.md": {"opt-in"},
-    "product-opportunity-prioritization/SKILL.md": {"discovery-needed"},
+    "engineering-learning/references/environment/renewal.md": {"no-op", "task-local"},
+    "autonomous-delivery/references/exposure/controlled-release-design.md": {"opt-in"},
+    "decision-facilitation/references/priorities/guide.md": {"discovery-needed"},
     "technical-writing/references/slop-language-watchlists.md": {
         "cutting-edge", "ever-evolving", "game-changer", "must-visit",
         "state-of-the-art", "world-class",
@@ -76,6 +76,14 @@ def check(skills):
         rel = path.relative_to(skills).as_posix()
         for number, line, _ in prose_lines(path.read_text(encoding="utf-8")):
             where = f"skills/{rel}:{number}"
+            for _, href in LINK.findall(line):
+                target = unquote(href.split("#", 1)[0])
+                if not target or target.startswith(("https://", "http://")):
+                    continue
+                resolved = (path.parent / target).resolve()
+                package = (skills / Path(rel).parts[0]).resolve()
+                if not resolved.is_relative_to(package) or not resolved.is_file():
+                    problems.append(f"{where}: missing or nonlocal skill file '{target}'")
             for invocation in INVOCATION.finditer(line):
                 problems.append(f"{where}: '{invocation[0]}' uses $ in prose; cite the skill without $")
             for span in SPAN.finditer(line):

@@ -19,4 +19,4 @@ estimates and unknowns. Repository size says little about request volume.
 
 Keep the bounded solution when adequate. State what workload would invalidate
 the conclusion. Route consequential capacity decisions to
-`service-capacity-engineering`.
+capacity engineering in `software-system-design`.

@@ -8,8 +8,9 @@ external clients. Separate known consumers from unknown coverage.
   can coexist, including during rollback. Check rejected inputs and silent
   reinterpretation. Reverting code may leave incompatible writes behind.
 - Trace missing, null, default and unknown values through parsing, storage
-  and output. An absent status on a suspended account cannot safely mean
-  active solely because new accounts start active.
+  and output. When absence uses a distinct internal marker, evaluate the
+  marker and a stored null separately. Check for both leaked internal values
+  and discarded valid data.
 - Find the historical signal that distinguishes states with different
   obligations. If it is unavailable, identify the missing rule or evidence.
   Preserve established behavior pending an accountable decision.

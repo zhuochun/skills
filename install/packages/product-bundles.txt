@@ -1,8 +1,6 @@
 # Topic bundle for product opportunity and domain framing
-disposable-prototyping
-domain-modeling
-experience-design-specification
-product-opportunity-discovery
-product-opportunity-prioritization
+code-review
+decision-facilitation
+scoped-change-implementation
+software-system-design
 software-system-mapping
-specification-review

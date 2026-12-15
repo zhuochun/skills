@@ -70,6 +70,12 @@ by the existing prose. A decoding failure is not a skill-contract failure.
 
 The repository root is the `bicrement` Codex plugin, and [`skills/`](skills/)
 is the installable tree. Edit workflows and private references there.
+For a new decision within a workflow, add a guide under its references
+directory and link it from the entry point with an observable trigger.
+Keep unusual authority and early exits visible before the affected steps.
+Link further detail relative to the guide. Keep file links inside the package.
+Check that the model selects, reads and applies the guide on a realistic case
+and skips it when the trigger is absent.
 Edit shared checks in [src/references](src/references). Link them directly
 from a workflow using a relative Markdown link to `references/shared/contracts.md`.
 Run `python scripts/sync_references.py` and commit the generated copies

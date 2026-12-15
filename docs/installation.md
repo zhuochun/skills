@@ -54,11 +54,12 @@ On Windows, use `-LinkType Junction` if symbolic-link privileges are not availab
 | [`product-bundles`](../install/packages/product-bundles.txt) | Product opportunities and domain framing. |
 | [`operational-bundles`](../install/packages/operational-bundles.txt) | Service ownership, operations, and incident work. |
 | [`leadership-bundles`](../install/packages/leadership-bundles.txt) | Technical leadership, decisions, coordination, and growth. |
-| [`security-bundles`](../install/packages/security-bundles.txt) | Secure design, delivery, review, and verification. |
+| [`security-bundles`](../install/packages/security-bundles.txt) | Secure design, implementation, review and verification. |
 | `all` | Every current skill. |
 
-Profiles cover their normal workflows. Add a specialist only when an unusual
-task needs one. See the [catalog](catalog.md) for the individual skills.
+Each skill includes its specialist guides and applicable shared checks.
+Keep the entire directory when copying a skill. No build or separate
+reference package is required. See the [catalog](catalog.md) for the routes.
 
 ## Update, diagnose, or remove
 

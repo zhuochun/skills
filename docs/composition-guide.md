@@ -18,21 +18,27 @@ to distinguish similar requests.
   the work to completion and bring in specialists as needed. It doesn't take
   over their judgments or approve its own release.
 
-## Common routes
+## Examples
 
-| Situation | Start here | Add only if needed |
-| --- | --- | --- |
-| Unsure which customer problem to solve | `product-opportunity-discovery` | `product-opportunity-prioritization` when competing bets need allocation. |
-| Understand an unfamiliar service | `software-system-mapping` | `software-risk-assessment` for a concrete risk question; `service-ownership-design` before accepting an operating handover. |
-| Accepted change, unclear behavior | `software-change-specification` | `domain-modeling` for disputed rules, `experience-design-specification` for unsettled user interaction, or `specification-review` to challenge a fixed draft. |
-| Test a design idea before committing | `disposable-prototyping` | Return the observation to the decision owner; use `scoped-change-implementation` only after maintained behavior is accepted. |
-| Unexplained bug or regression | `software-failure-diagnosis` | `scoped-change-implementation` once the cause is supported and repair is authorized; `software-verification` for a consequential claim. |
-| Several possible structural improvements | `architecture-improvement-assessment` | `software-system-design` for the selected end-to-end design, or `deep-module-design` for a single seam. |
-| Need to deploy a change gradually | `controlled-release-design` | `migration-planning` if obligations must move and the old state must become retireable; `software-contract-evolution` if consumers move at different rates. |
-| Need evidence before accepting a change | `code-review` for the diff | `software-verification` to design or execute a discriminating check. Keep the verdict independent when risk warrants it. |
-| Production incident or its aftermath | `incident-response-coordination` while active | `incident-learning` after recovery; `agentic-environment-engineering` to trial a reusable repo change from accepted evidence. |
+**Inherited service.** Ask `software-system-mapping` for a feature inventory
+and a representative journey. Give `code-review` the map and unresolved
+questions for a handover assessment. Investigate quiet but consequential
+paths. The same reviewer can assess risk and ownership, but those judgments
+are not independent of one another.
 
-A small task should stop when its evidence answers the question. A larger task
-can keep moving on safe, independent work while an accountable owner decides an
-unresolved, consequential question. Do not convert a proposed decision into an
-accepted contract just to keep the workflow moving.
+**Ambiguous change.** Use `software-system-design` to settle behavior. Open
+the interaction guide only for unresolved user choices. Ask `code-review`
+to challenge the fixed draft independently. Pass accepted claims and
+remaining limits to `scoped-change-implementation`.
+
+**Regression.** Use `software-failure-diagnosis` to identify a distinguishing
+observation. If the repair is already authorized, transfer the cause,
+counterevidence and regression check to `scoped-change-implementation`.
+Stop after diagnosis for an explanation-only request.
+
+**Delivery.** Use `autonomous-delivery` to keep one accountable executor.
+An exposure plan controls who sees a change. A migration plan also needs
+evidence that every supported obligation has moved before retirement.
+
+Stop when the requested result is supported. If a necessary decision or
+permission is missing, name it and continue only the independent work.

@@ -1,21 +1,9 @@
 # Composition-closed profile for repository setup and bounded local software change workflows
-agentic-environment-engineering
-architecture-improvement-assessment
-behavior-preserving-refactoring
 code-review
 decision-facilitation
-deep-module-design
-disposable-prototyping
-domain-modeling
-experience-design-specification
-research-synthesis
-retrospective-architecture-review
+engineering-learning
 scoped-change-implementation
-software-change-specification
-software-contract-evolution
 software-failure-diagnosis
 software-system-design
 software-system-mapping
-software-verification
-specification-review
 technical-writing

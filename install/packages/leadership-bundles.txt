@@ -1,6 +1,6 @@
 # Topic bundle for technical leadership, coordination, ownership, and growth
+autonomous-delivery
+code-review
 decision-facilitation
+engineering-learning
 incident-response-coordination
-service-ownership-design
-technical-growth-coaching
-technical-program-orchestration

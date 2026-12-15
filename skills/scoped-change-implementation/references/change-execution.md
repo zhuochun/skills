@@ -4,7 +4,7 @@ Adapt these forms in the current task or repository artifact. Do not create a ha
 
 ## Compact fallback change contract
 
-Use this when no richer `software-change-specification` result is needed. When
+Use this when no richer change specification in `software-system-design` result is needed. When
 one exists, cite its `CHG-*` keys and plain-language labels rather than copying
 the specification into this execution record.
 
@@ -59,5 +59,5 @@ resumption, recheck the worktree, canonical decisions, and evidence validity.
 | Claim key and label | Method executed | Environment and inputs | Result | Evidence location | Limitation or remaining gap |
 | --- | --- | --- | --- | --- | --- |
 
-Use only results actually observed. `software-verification` owns planned
+Use only results actually observed. verification in `code-review` owns planned
 evidence, fixed oracles, and broader independent execution.

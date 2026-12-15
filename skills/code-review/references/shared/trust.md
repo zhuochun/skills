@@ -15,5 +15,5 @@ the protected effect. Include service identities and delegated calls.
 
 Link applicable SEC-* requirements to observable negative cases. Keep the
 smallest concrete path and consequence. Report unresolved policy separately
-to `software-security-design`. These checks confer no permission to exercise
+to security design in `software-system-design`. These checks confer no permission to exercise
 live systems or change policy.

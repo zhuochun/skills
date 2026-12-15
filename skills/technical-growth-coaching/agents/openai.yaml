@@ -1,7 +1,0 @@
-interface:
-  display_name: "Technical Growth Coaching"
-  short_description: "Clarify engineering models and develop capability"
-  default_prompt: "Use $technical-growth-coaching to diagnose my engineering learning gap, choose useful explanation or practice, and test transfer while preserving my reasoning."
-
-policy:
-  allow_implicit_invocation: false

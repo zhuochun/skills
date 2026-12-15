@@ -18,20 +18,20 @@ boundary; a platform is a shared enabling capability. These are not levels on
 one size ladder. A migration transfers supported obligations from an old state;
 a program coordinates concurrent or interdependent workstreams toward one outcome.
 
-## Which skill owns the next decision?
+## Which result do you need?
 
-| If you are choosing between... | Ask what is missing |
+| Situation | Boundary |
 | --- | --- |
-| Mapping, risk assessment, architecture improvement, and retrospective review | `software-system-mapping` explains what exists. `software-risk-assessment` judges a scenario or latent risk. `architecture-improvement-assessment` ranks structural opportunities before target selection. `retrospective-architecture-review` reopens one completed design in light of material later evidence. |
-| Domain modeling, system design, service boundaries, and module design | `domain-modeling` settles meaning and rules. `software-system-design` connects responsibilities, state, and interfaces end to end. `service-boundary-design` examines deployment, data authority, and failure boundaries. `deep-module-design` concerns one interface or knowledge seam. |
-| Discovery, prioritization, and prototyping | `product-opportunity-discovery` tests whether a problem and direction are worth pursuing. `product-opportunity-prioritization` allocates across framed bets. `disposable-prototyping` builds one runnable learning artifact, not production behavior. |
-| Change specification, UX specification, implementation, and refactoring | `software-change-specification` makes accepted but ambiguous behavior testable. `experience-design-specification` settles the user experience. `scoped-change-implementation` delivers an authorized behavior change. `behavior-preserving-refactoring` improves structure without changing supported behavior. |
-| Specification review, code review, and verification | `specification-review` challenges a decision-bearing draft. `code-review` challenges a diff against intent and risk. `software-verification` owns claims, oracles, and evidence. The author checking their own work is useful but isn't independent review. |
-| Diagnosis, response, and learning | `software-failure-diagnosis` establishes the cause of an unexplained symptom. `incident-response-coordination` organizes an active response. `incident-learning` examines the restored incident for durable improvement. |
-| Compatibility, rollout, and migration | `software-contract-evolution` governs independently changing consumers and producers. `controlled-release-design` governs exposure. `migration-planning` governs moving obligations and making the old state retireable. |
-| Change execution, program coordination, and decision closure | `autonomous-delivery` integrates one authorized change; `technical-program-orchestration` coordinates truly interdependent workstreams; `decision-facilitation` helps an accountable owner close a decision. |
-| Repository environment, platform, and operating ownership | `agentic-environment-engineering` owns how agents find, run, verify, and learn within a repository. `platform-capability-design` owns a shared service or enabling capability. `service-ownership-design` assesses whether a team can sustainably operate a service. |
-| Research, writing, and coaching | `research-synthesis` reconciles source evidence. `technical-writing` turns accepted knowledge into a reader-ready artifact. `technical-growth-coaching` helps a learner develop and test judgment. |
+| Inheriting a service | `software-system-mapping` inventories behavior. `code-review` evaluates risks, access, staffing and ownership readiness. Actual transfer stays with the people responsible. |
+| Choosing a direction | `software-system-mapping` investigates the problem. `decision-facilitation` compares bets. `software-system-design` specifies the chosen behavior. |
+| Testing an idea | `scoped-change-implementation` isolates a disposable prototype. Its result can inform a decision. Adoption needs separate authorization. |
+| Assessing a draft | `code-review` challenges a fixed proposal. `software-system-design` owns revisions to its meaning. Keep the evaluator independent when required. |
+| Fixing a symptom | `software-failure-diagnosis` establishes cause. `scoped-change-implementation` owns the repair once authorized. Known-cause repairs can start there. |
+| Changing structure | `decision-facilitation` ranks opportunities. `software-system-design` designs the selected boundary. `scoped-change-implementation` preserves observable behavior during a refactor. |
+| Demonstrating correctness | Ordinary checks stay with implementation. `code-review` owns independent challenge or a separate verification contract. Executing a check and judging its adequacy are distinct tasks. |
+| Transition | `software-system-design` handles mixed client versions. `autonomous-delivery` handles migration, exposure and retirement. A plan grants no execution authority. |
+| Outage | `incident-response-coordination` supports stabilization. `engineering-learning` reconstructs surprises after recovery and handles near misses. |
+| Sharing knowledge | `software-system-mapping` synthesizes sources. `technical-writing` produces a reader artifact. `engineering-learning` develops the learner's own judgment. |
 
 ## Keep decisions and evidence attributable
 
